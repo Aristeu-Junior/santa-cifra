@@ -83,6 +83,8 @@ window.SantaCifra = window.SantaCifra || {};
       C: r('2Sm 5, 1-3', 'Tu serás o pastor do meu povo Israel.', 'Sl 121 (122)', '121', 'Que alegria quando me disseram: Vamos à casa do Senhor!', 'Cl 1, 12-20', 'Ele nos libertou do poder das trevas e nos transferiu para o Reino do seu Filho.', 'Lc 23, 35-43', 'Jesus, lembra-te de mim quando entrares no teu Reino!', ['esperanca', 'bom-pastor'])
     },
     'sao-jose': r('2Sm 7, 4-5a.12-14a.16', 'Firmarei para sempre o trono da tua descendência.', 'Sl 88 (89)', '88', 'Eis que a sua descendência durará eternamente!', 'Rm 4, 13.16-18.22', 'Esperando contra toda esperança, Abraão creu.', 'Mt 1, 16.18-21.24a', 'José fez como o anjo do Senhor lhe havia ordenado.', ['familia', 'vocacao', 'esperanca']),
+    'apresentacao-senhor': r('Ml 3, 1-4', 'Virá logo ao seu templo o Senhor que procurais, o Anjo da Aliança.', 'Sl 23 (24)', '23', 'O Rei da glória é o Senhor onipotente!', 'Hb 2, 14-18', 'Ele devia fazer-se em tudo semelhante aos irmãos para ser sumo sacerdote misericordioso.', 'Lc 2, 22-40', 'Meus olhos viram a vossa salvação: Luz para iluminar as nações!', ['luz', 'maria', 'esperanca']),
+    'catedra-sao-pedro': r('1Pd 5, 1-4', 'Apascentai o rebanho de Deus que vos foi confiado, tornando-vos modelos do rebanho.', 'Sl 22 (23)', '22', 'O Senhor é o pastor que me conduz, nada me faltará!', null, '', 'Mt 16, 13-19', 'Tu és Pedro, e sobre esta pedra edificarei a minha Igreja!', ['bom-pastor', 'vocacao', 'missao']),
     anunciacao: r('Is 7, 10-14; 8, 10', 'Eis que a virgem conceberá e dará à luz um filho: Emanuel.', 'Sl 39 (40)', '39', 'Eis que venho fazer, com prazer, a vossa vontade, Senhor!', 'Hb 10, 4-10', 'Eis que eu venho, ó Deus, para fazer a tua vontade.', 'Lc 1, 26-38', 'Faça-se em mim segundo a tua palavra!', ['maria', 'vocacao']),
     'santo-antonio': r('Is 61, 1-3a', 'O Espírito do Senhor me ungiu para evangelizar os pobres.', 'Sl 88 (89)', '88', 'Cantarei eternamente as misericórdias do Senhor!', '2Tm 4, 1-5', 'Proclama a palavra, insiste a tempo e fora de tempo.', 'Lc 10, 1-9', 'A messe é grande, mas os trabalhadores são poucos.', ['missao', 'palavra', 'vocacao']),
     'sao-joao-batista': r('Is 49, 1-6', 'O Senhor me chamou desde o ventre materno para ser luz das nações.', 'Sl 138 (139)', '138', 'Eu vos louvo e vos dou graças, ó Senhor, porque de modo admirável me formastes!', 'At 13, 22-26', 'João pregou antes da vinda de Jesus um batismo de conversão.', 'Lc 1, 57-66.80', 'O seu nome é João! O menino crescia e se fortalecia no espírito.', ['vocacao', 'conversao', 'luz']),
@@ -373,34 +375,37 @@ window.SantaCifra = window.SantaCifra || {};
     { ref: 'Sl 22 (23)', num: '22', refrain: 'O Senhor é o pastor que me conduz, nada me faltará!' },
     { ref: 'Sl 18 (19)', num: '18', refrain: 'Senhor, tens palavras de vida eterna!' },
     { ref: 'Sl 33 (34)', num: '33', refrain: 'Provai e vede quão suave é o Senhor!' },
-    { ref: 'Sl 102 (103)', num: '102', refrain: 'O Senhor é indulgente, bondoso e compassivo!' },
     { ref: 'Sl 118 (119)', num: '118', refrain: 'Feliz o homem sem pecado em seu caminho!' },
     { ref: 'Sl 121 (122)', num: '121', refrain: 'Que alegria quando me disseram: Vamos à casa do Senhor!' },
     { ref: 'Sl 62 (63)', num: '62', refrain: 'A minha alma tem sede de Vós, meu Deus!' },
-    { ref: 'Sl 144 (145)', num: '144', refrain: 'Bendirei vosso nome para sempre, meu Deus e meu Rei!' },
+    { ref: 'Sl 145 (146)', num: '145', refrain: 'Bendize, ó minha alma, ao Senhor!' },
     { ref: 'Sl 24 (25)', num: '24', refrain: 'A Vós, ó meu Senhor, elevo a minha alma!' },
     { ref: 'Sl 32 (33)', num: '32', refrain: 'Sobre nós venha, Senhor, a vossa graça!' },
     { ref: 'Sl 23 (24)', num: '23', refrain: 'É assim a geração dos que procuram o Senhor!' },
-    { ref: 'Sl 127 (128)', num: '127', refrain: 'Felizes os que temem o Senhor!' }
+    { ref: 'Sl 127 (128)', num: '127', refrain: 'Felizes os que temem o Senhor!' },
+    { ref: 'Sl 31 (32)', num: '31', refrain: 'Minha alma espera confiante no perdão do Senhor!' },
+    { ref: 'Sl 61 (62)', num: '61', refrain: 'Só em Deus a minha alma tem repouso!' },
+    { ref: 'Sl 39 (40)', num: '39', refrain: 'Eis que venho fazer, com prazer, a vossa vontade!' },
+    { ref: 'Sl 77 (78)', num: '77', refrain: 'O Senhor deu a comer o pão do céu!' }
   ];
 
   // ---------------------------------------------------------------------------
-  // 4. PALETAS CURADAS PARA SOLENIDADES E FESTAS MAIORES (29 CELEBRAÇÕES)
+  // 4. PALETAS CURADAS PARA SOLENIDADES, FESTAS MAIORES E DOMINGOS EMBLEMÁTICOS
   // ---------------------------------------------------------------------------
   const S = (id, altIds, why) => ({ id, altIds: altIds || [], why });
 
   const CURATED_CELEBRATION_REPERTOIRE = {
     natal: {
-      Entrada: S('cristaos-vinde-todos-adeste-fideles-natal', ['nasceu-nos-hoje-um-menino-natal-missa-noite', 'entao-e-natal-nasceu-jesus-em-belem'], 'Hino tradicional da Noite do Natal convidando os fiéis à adoração em Belém.'),
+      Entrada: S('nasceu-nos-hoje-um-menino-natal-missa-noite', ['entao-e-natal-nasceu-jesus-em-belem', 'vieram-apressados-os-pastores-padre-silvio-milanez'], 'Antífona tradicional da Noite do Natal anunciando o Menino nascido para nós.'),
       'Ato Penitencial': S('senhor-que-viestes-salvar', ['senhor-tende-piedade-de-nos-simples'], 'Súplica serena à misericórdia de Cristo que veio habitar entre nós.'),
       Glória: S('vinde-cristaos-vinde-a-porfia-natal', ['gloria-a-deus-nas-alturas-cnbb'], 'O canto dos anjos em Belém (“Glória a Deus nas alturas”) próprio do Natal.'),
       Salmo: S('hoje-nasceu-para-nos-o-salvador-salmo-95', ['salmo-97-hoje-nasceu-para-nos-o-salvador-natal'], 'Salmo 95/97 proclamando o nascimento do Salvador a toda a terra.'),
-      'Aclamação ao Evangelho': S('reginaldo-veloso-aleluia-eis-a-serva-do-senhor', ['aleluia-como-o-pai-me-amou'], 'Aclamação festiva ao Evangelho da Encarnação do Verbo.'),
+      'Aclamação ao Evangelho': S('frei-fabreti-aleluia-sois-a-luz-que-brilhara-para-os-gentios', ['aleluia-como-o-pai-me-amou'], 'Aclamação festiva celebrando a Luz que brilha para todas as nações no Natal.'),
       Ofertório: S('meu-coracao-e-para-ti-senhor', ['ofertas-singelas-pao-e-vinho'], 'Apresentação do pão e do vinho unidos ao Mistério da Encarnação.'),
-      Santo: S('santo-senhor-deus-do-universo', ['santo-dos-anjos-ze-vicente'], 'Aclamação do Sanctus unida ao coro dos anjos no Natal.'),
+      Santo: S('santo-senhor-deus-do-universo', ['santo-dos-anjos-dm'], 'Aclamação do Sanctus unida ao coro dos anjos em Belém.'),
       'Cordeiro de Deus': S('cordeiro-de-deus-sol-maior', ['cordeiro-de-deus-missal'], 'Agnus Dei sereno preparando a comunhão do Verbo feito carne.'),
       Comunhão: S('noite-feliz-stille-nacht-natal', ['verbum-panis-ministerio-amor-e-adoracao'], 'Contemplação eucarística da Noite Santa em que o Verbo se fez Pão.'),
-      Final: S('cristaos-vinde-todos-natal', ['a-escolhida-uma-entre-todas'], 'Despedida festiva anunciando a alegria do Natal de Cristo.')
+      Final: S('cristaos-vinde-todos-adeste-fideles-natal', ['cristaos-vinde-todos-natal'], 'Adeste Fideles encerrando com júbilo a Solenidade do Natal.')
     },
     'santa-maria-mae-deus': {
       Entrada: S('vieram-apressados-os-pastores-padre-silvio-milanez', ['entao-e-natal-nasceu-jesus-em-belem'], 'Os pastores contemplam Maria, José e o Menino na Oitava do Natal.'),
@@ -414,11 +419,22 @@ window.SantaCifra = window.SantaCifra || {};
       Comunhão: S('jose-acacio-santana-senhora-mae-da-vida-comunhao', ['noite-feliz-stille-nacht-natal'], 'Comunhão com Cristo, fruto bendito de Santa Maria, Mãe de Deus.'),
       Final: S('sub-tuum-praesidium-a-vossa-protecao-recorremos', ['salve-rainha-mae-de-misericordia'], 'Oração mariana mais antiga da Igreja (“À vossa proteção”) consagrando o novo ano.')
     },
-    'sagrada-familia': {
+    'sagrada-familia-A': {
       Entrada: S('cristaos-vinde-todos-adeste-fideles-natal', ['vieram-apressados-os-pastores-padre-silvio-milanez'], 'Acolhida natalina contemplando o lar de Jesus, Maria e José.'),
       'Ato Penitencial': S('senhor-que-viestes-salvar', ['pelo-irmao-que-nao-amei-piedade'], 'Pedido de perdão pelas faltas na convivência familiar e fraterna.'),
       Glória: S('gloria-a-deus-nas-alturas-cnbb', ['vinde-cristaos-vinde-a-porfia-natal'], 'Glória festivo da Festa da Sagrada Família.'),
-      Salmo: S('comunidade-recado-salmo-127', ['hoje-nasceu-para-nos-o-salvador-salmo-95'], 'Salmo 127 proclamando a bênção sobre os lares que temem o Senhor.'),
+      Salmo: S('comunidade-recado-salmo-127', [], 'Salmo 127 do Ano A proclamando a bênção sobre os lares que temem o Senhor.'),
+      'Aclamação ao Evangelho': S('aleluia-quando-estamos-unidos', ['aleluia-como-o-pai-me-amou'], 'Aclamação ressaltando a paz de Cristo que reina nos lares.'),
+      Ofertório: S('minha-familia-no-altar-pe-marcos-rogerio', ['sabes-senhor-o-que-temos'], 'Apresentação das famílias junto ao pão e ao vinho no altar.'),
+      Santo: S('santo-senhor-deus-do-universo', ['santo-solene-em-sol'], 'Sanctus da festa da Sagrada Família.'),
+      'Cordeiro de Deus': S('cordeiro-de-deus-sol-maior', ['cordeiro-de-deus-missal'], 'Cordeiro de Deus da paz doméstica e eucarística.'),
+      Comunhão: S('na-festa-de-um-casamento-pe-ney-brasil', ['cristo-quero-ser-instrumento-oracao-sao-francisco'], 'Comunhão de amor fraterno e unidade nas famílias cristãs.'),
+      Final: S('com-minha-mae-estarei-tradicional', ['santa-mae-maria-nessa-travessia'], 'Consagração final das famílias à proteção de Maria e José.')
+    },
+    'sagrada-familia': {
+      Entrada: S('vieram-apressados-os-pastores-padre-silvio-milanez', ['entao-e-natal-nasceu-jesus-em-belem'], 'Acolhida natalina contemplando o lar de Jesus, Maria e José.'),
+      'Ato Penitencial': S('senhor-que-viestes-salvar', ['pelo-irmao-que-nao-amei-piedade'], 'Pedido de perdão pelas faltas na convivência familiar e fraterna.'),
+      Glória: S('gloria-a-deus-nas-alturas-cnbb', ['vinde-cristaos-vinde-a-porfia-natal'], 'Glória festivo da Festa da Sagrada Família.'),
       'Aclamação ao Evangelho': S('aleluia-quando-estamos-unidos', ['aleluia-como-o-pai-me-amou'], 'Aclamação ressaltando a paz de Cristo que reina nos lares.'),
       Ofertório: S('minha-familia-no-altar-pe-marcos-rogerio', ['sabes-senhor-o-que-temos'], 'Apresentação das famílias junto ao pão e ao vinho no altar.'),
       Santo: S('santo-senhor-deus-do-universo', ['santo-solene-em-sol'], 'Sanctus da festa da Sagrada Família.'),
@@ -430,25 +446,71 @@ window.SantaCifra = window.SantaCifra || {};
       Entrada: S('cristaos-vinde-todos-adeste-fideles-natal', ['nasceu-nos-hoje-um-menino-natal-missa-noite'], 'Todos os povos, como os Magos, vêm adorar a Luz do mundo.'),
       'Ato Penitencial': S('senhor-que-viestes-salvar', ['senhor-tende-piedade-de-nos-simples'], 'Ato penitencial diante da manifestação luminosa de Cristo.'),
       Glória: S('gloria-a-deus-nas-alturas-cnbb', ['vinde-cristaos-vinde-a-porfia-natal'], 'Glória solene da Solenidade da Epifania do Senhor.'),
-      Salmo: S('salmo-97-hoje-nasceu-para-nos-o-salvador-natal', ['salmo-121-que-alegria-quando-ouvimos-que-nos-disseram'], 'Louvor à manifestação da salvação de Deus a todas as nações.'),
-      'Aclamação ao Evangelho': S('aleluia-como-o-pai-me-amou', ['frei-fabreti-aleluia-sois-a-luz-que-brilhara-para-os-gentios'], 'Aclamação exaltando a estrela que guiou os Magos e a luz para as nações.'),
+      'Aclamação ao Evangelho': S('frei-fabreti-aleluia-sois-a-luz-que-brilhara-para-os-gentios', ['aleluia-como-o-pai-me-amou'], 'Aclamação exaltando a estrela que guiou os Magos e a luz para as nações.'),
       Ofertório: S('bendito-sejais-senhor-deus-do-universo', ['ofertas-singelas-pao-e-vinho'], 'Como ouro, incenso e mirra, oferecemos o pão, o vinho e a vida.'),
       Santo: S('santo-dos-anjos-dm', ['santo-senhor-deus-do-universo'], 'Santo solene celebrando a glória universal de Deus.'),
       'Cordeiro de Deus': S('cordeiro-de-deus-missal', ['cordeiro-de-deus-sol-maior'], 'Agnus Dei solene da Epifania.'),
       Comunhão: S('noite-feliz-stille-nacht-natal', ['vos-sois-o-caminho-a-verdade-e-a-vida'], 'Adoração eucarística do Rei manifestado a todos os povos.'),
       Final: S('ide-pelo-mundo-anunciai-o-evangelho', ['sim-eu-quero-que-a-luz-de-deus'], 'Envio missionário levando a luz de Cristo às nações.')
     },
-    batismo: {
+    'batismo-B': {
       Entrada: S('toda-a-terra-te-exalta', ['senhor-quem-entrara-no-santuario'], 'A assembleia batizada exulta no Senhor no encerramento do Tempo do Natal.'),
       'Ato Penitencial': S('senhor-tende-piedade-de-nos-simples', ['senhor-que-viestes-salvar'], 'Recordação batismal da misericórdia de Deus Pai.'),
       Glória: S('gloria-a-deus-nas-alturas-cnbb', ['gloria-a-deus-nos-altos-ceus-cnbb'], 'Hino de louvor ao Pai que proclama Jesus seu Filho amado.'),
-      Salmo: S('ana-gabriela-leme-salmo-com-alegria-beberei-do-manancial-da-salvacao', ['salmo-103-enviai-o-vosso-espirito-senhor-pentecostes'], 'Cântico de Isaías 12 / Salmo 103 próprio da liturgia do Batismo do Senhor.'),
+      Salmo: S('ana-gabriela-leme-salmo-com-alegria-beberei-do-manancial-da-salvacao', [], 'Cântico de Isaías 12 oficial do Batismo do Senhor (Ano B).'),
       'Aclamação ao Evangelho': S('aleluia-como-o-pai-me-amou', ['aleluia-a-minha-alma-abrirei'], 'Os céus se abrem no Jordão e acolhemos a Palavra do Filho amado.'),
       Ofertório: S('meu-coracao-e-para-ti-senhor', ['sabes-senhor-o-que-temos'], 'Oferta da vida consagrada ao Pai pelo Batismo.'),
       Santo: S('santo-senhor-deus-do-universo', ['santo-solene-em-sol'], 'Sanctus festivo da Festa do Batismo do Senhor.'),
       'Cordeiro de Deus': S('cordeiro-de-deus-sol-maior', ['cordeiro-de-deus-missal'], 'Eis o Cordeiro de Deus proclamado junto ao Jordão.'),
       Comunhão: S('vejam-eu-andei-pelas-vilas', ['eu-vim-para-que-todos-tenham-vida'], 'Comunhão de quem foi lavado pela graça e enviado em missão.'),
       Final: S('sim-eu-quero-que-a-luz-de-deus', ['ide-pelo-mundo-anunciai-o-evangelho'], 'Compromisso missionário de viver a graça batismal no mundo.')
+    },
+    'batismo-C': {
+      Entrada: S('toda-a-terra-te-exalta', ['senhor-quem-entrara-no-santuario'], 'A assembleia batizada exulta no Senhor no encerramento do Tempo do Natal.'),
+      'Ato Penitencial': S('senhor-tende-piedade-de-nos-simples', ['senhor-que-viestes-salvar'], 'Recordação batismal da misericórdia de Deus Pai.'),
+      Glória: S('gloria-a-deus-nas-alturas-cnbb', ['gloria-a-deus-nos-altos-ceus-cnbb'], 'Hino de louvor ao Pai que proclama Jesus seu Filho amado.'),
+      Salmo: S('eliana-ribeiro-salmo-103', ['enviai-o-vosso-espirito-senhor-salmo-103'], 'Salmo 103 oficial do Batismo do Senhor (Ano C): Bendize, ó minha alma, ao Senhor!'),
+      'Aclamação ao Evangelho': S('aleluia-como-o-pai-me-amou', ['aleluia-a-minha-alma-abrirei'], 'Os céus se abrem no Jordão e acolhemos a Palavra do Filho amado.'),
+      Ofertório: S('meu-coracao-e-para-ti-senhor', ['sabes-senhor-o-que-temos'], 'Oferta da vida consagrada ao Pai pelo Batismo.'),
+      Santo: S('santo-senhor-deus-do-universo', ['santo-solene-em-sol'], 'Sanctus festivo da Festa do Batismo do Senhor.'),
+      'Cordeiro de Deus': S('cordeiro-de-deus-sol-maior', ['cordeiro-de-deus-missal'], 'Eis o Cordeiro de Deus proclamado junto ao Jordão.'),
+      Comunhão: S('batiza-me-senhor-no-teu-espirito-pe-marcelo', ['vejam-eu-andei-pelas-vilas'], 'Comunhão invocando a unção no Espírito Santo e no fogo (Lc 3, 16).'),
+      Final: S('sim-eu-quero-que-a-luz-de-deus', ['ide-pelo-mundo-anunciai-o-evangelho'], 'Compromisso missionário de viver a graça batismal no mundo.')
+    },
+    batismo: {
+      Entrada: S('toda-a-terra-te-exalta', ['senhor-quem-entrara-no-santuario'], 'A assembleia batizada exulta no Senhor no encerramento do Tempo do Natal.'),
+      'Ato Penitencial': S('senhor-tende-piedade-de-nos-simples', ['senhor-que-viestes-salvar'], 'Recordação batismal da misericórdia de Deus Pai.'),
+      Glória: S('gloria-a-deus-nas-alturas-cnbb', ['gloria-a-deus-nos-altos-ceus-cnbb'], 'Hino de louvor ao Pai que proclama Jesus seu Filho amado.'),
+      'Aclamação ao Evangelho': S('aleluia-como-o-pai-me-amou', ['aleluia-a-minha-alma-abrirei'], 'Os céus se abrem no Jordão e acolhemos a Palavra do Filho amado.'),
+      Ofertório: S('meu-coracao-e-para-ti-senhor', ['sabes-senhor-o-que-temos'], 'Oferta da vida consagrada ao Pai pelo Batismo.'),
+      Santo: S('santo-senhor-deus-do-universo', ['santo-solene-em-sol'], 'Sanctus festivo da Festa do Batismo do Senhor.'),
+      'Cordeiro de Deus': S('cordeiro-de-deus-sol-maior', ['cordeiro-de-deus-missal'], 'Eis o Cordeiro de Deus proclamado junto ao Jordão.'),
+      Comunhão: S('vejam-eu-andei-pelas-vilas', ['eu-vim-para-que-todos-tenham-vida'], 'Comunhão de quem foi lavado pela graça e enviado em missão.'),
+      Final: S('sim-eu-quero-que-a-luz-de-deus', ['ide-pelo-mundo-anunciai-o-evangelho'], 'Compromisso missionário de viver a graça batismal no mundo.')
+    },
+    'apresentacao-senhor': {
+      Entrada: S('cristo-luz-do-mundo-frei-telles-ramon', ['toda-a-terra-te-exalta'], 'Festa das Luzes: Cristo é a Luz que vem iluminar todas as nações no Templo.'),
+      'Ato Penitencial': S('senhor-que-viestes-salvar', ['senhor-tende-piedade-de-nos-simples'], 'Ato penitencial diante do Senhor que entra em seu templo santo.'),
+      Glória: S('gloria-a-deus-nas-alturas-cnbb', ['gloria-a-deus-nos-altos-ceus-cnbb'], 'Glória festivo da Festa da Apresentação do Senhor.'),
+      Salmo: S('irma-miria-t-kolling-salmo-responsorial-23-24', [], 'Salmo 23 (24) oficial: O Rei da glória é o Senhor onipotente!'),
+      'Aclamação ao Evangelho': S('frei-fabreti-aleluia-sois-a-luz-que-brilhara-para-os-gentios', ['aleluia-como-o-pai-me-amou'], 'Cântico de Simeão (Lc 2, 32): Sois a luz que brilhará para os gentios!'),
+      Ofertório: S('ofertas-singelas-pao-e-vinho', ['meu-coracao-e-para-ti-senhor'], 'Jesus é oferecido ao Pai no Templo com Maria e José.'),
+      Santo: S('santo-senhor-deus-do-universo', ['santo-solene-em-sol'], 'Sanctus da Festa da Apresentação do Senhor.'),
+      'Cordeiro de Deus': S('cordeiro-de-deus-missal', ['cordeiro-de-deus-sol-maior'], 'Agnus Dei da Apresentação do Senhor.'),
+      Comunhão: S('verbum-panis-ministerio-amor-e-adoracao', ['o-pao-da-vida-a-comunhao'], 'Os nossos olhos contemplam hoje a Salvação presente na Eucaristia.'),
+      Final: S('a-escolhida-uma-entre-todas', ['sim-eu-quero-que-a-luz-de-deus'], 'Despedida com Maria, que oferece o Filho ao Pai e segue na luz.')
+    },
+    'catedra-sao-pedro': {
+      Entrada: S('povo-de-reis-assembleia-santa-lucien-deiss', ['o-profeta-comunidade-recado'], 'A Igreja fundada sobre a confissão de Pedro celebra sua unidade apostólica.'),
+      'Ato Penitencial': S('senhor-tende-piedade-de-nos-simples', ['senhor-que-viestes-salvar'], 'Súplica de misericórdia pela fidelidade da Igreja ao Evangelho.'),
+      Glória: S('gloria-a-deus-nas-alturas-cnbb', ['gloria-eliana-ribeiro-liturgico'], 'Glória da Festa da Cátedra de São Pedro, Apóstolo.'),
+      Salmo: S('salmo-22-o-senhor-e-o-pastor-que-me-conduz-pe-jose-weber', ['o-senhor-e-meu-pastor-salmo-23'], 'Salmo 22 (23) oficial: O Senhor é o pastor que me conduz.'),
+      'Aclamação ao Evangelho': S('frei-fabreti-aleluia-tu-es-pedro', ['aleluia-como-o-pai-me-amou'], 'Tu és Pedro, e sobre esta pedra edificarei a minha Igreja (substituído na Quaresma).'),
+      Ofertório: S('eis-me-aqui-senhor-comunidade-shalom', ['sabes-senhor-o-que-temos'], 'Oferta do serviço pastoral e da unidade eclesial.'),
+      Santo: S('santo-dos-anjos-dm', ['santo-senhor-deus-do-universo'], 'Sanctus sóbrio da Festa da Cátedra de São Pedro.'),
+      'Cordeiro de Deus': S('cordeiro-de-deus-missal', ['cordeiro-de-deus-sol-maior'], 'Cordeiro de Deus apascentando o seu rebanho.'),
+      Comunhão: S('vejam-eu-andei-pelas-vilas', ['pelos-prados-e-campinas-verdejantes'], 'Comunhão com o Bom Pastor que confia suas ovelhas a Pedro.'),
+      Final: S('tu-es-a-razao-da-jornada-jose-acacio-santana', ['forca-de-paz-padre-zezinho'], 'Compromisso de caminhar na unidade da fé.')
     },
     cinzas: {
       Entrada: S('eis-o-tempo-de-conversao', ['escuta-senhor-a-voz-do-teu-povo-attende-domine'], 'Canto oficial da abertura da Quaresma chamando à conversão sincera.'),
@@ -459,7 +521,67 @@ window.SantaCifra = window.SantaCifra || {};
       Santo: S('santo-dos-anjos-dm', ['santo-senhor-deus-do-universo'], 'Sanctus em tom menor sóbrio, próprio do tempo quaresmal.'),
       'Cordeiro de Deus': S('cordeiro-de-deus-em-mi-menor-quaresma', ['cordeiro-de-deus-missal'], 'Agnus Dei solene em modo menor para a Quaresma.'),
       Comunhão: S('mudai-o-vosso-coracao-imposicao-das-cinzas', ['antes-da-morte-e-ressurreicao'], 'Canto oficial do rito da Imposição das Cinzas e da comunhão quaresmal.'),
-      Final: S('vitoria-tu-reinaras-o-cruz-tu-nos-salvaras', ['hino-campanha-da-fraternidade-2024-amizade-social'], 'Despedida austera na esperança da Cruz que salva.')
+      Final: S('hino-campanha-da-fraternidade-2013-juventude-eis-me-aqui', ['forca-de-paz-padre-zezinho'], 'Despedida austera no chamado à conversão e fraternidade quaresmal.')
+    },
+    'quaresma-1': {
+      Entrada: S('escuta-senhor-a-voz-do-teu-povo-attende-domine', ['eis-o-tempo-de-conversao'], 'Entrada quaresmal suplicando a graça de Deus na caminhada do deserto.'),
+      'Ato Penitencial': S('pecador-agora-e-tempo-quaresma-cnbb', ['eu-me-levanto-salmo-50-veloso'], 'Súplica de perdão diante das tentações vencidas por Cristo.'),
+      'Aclamação ao Evangelho': S('louvor-e-gloria-a-ti-senhor-quaresma', ['eugenio-jorge-louvor-e-gloria'], 'Aclamação quaresmal sem Aleluia (IGMR 62): não só de pão vive o homem.'),
+      Ofertório: S('estar-em-tuas-maos-o-pai', ['sabes-senhor-o-que-temos'], 'Oferta confiante de quem busca viver segundo a Palavra de Deus.'),
+      Santo: S('santo-dos-anjos-dm', ['santo-santo-senhor-deus-do-universo-coral-palestrina'], 'Sanctus em tom sóbrio próprio do Tempo da Quaresma.'),
+      'Cordeiro de Deus': S('cordeiro-de-deus-em-mi-menor-quaresma', ['cordeiro-de-deus-missal'], 'Agnus Dei quaresmal preparando a comunhão.'),
+      Comunhão: S('eugenio-jorge-sonda-me-senhor', ['antes-da-morte-e-ressurreicao'], 'Exame sereno do coração na presença de Jesus no deserto.'),
+      Final: S('forca-de-paz-padre-zezinho', ['devo-anunciar-as-cidades-dom-carlos-alberto-navarro'], 'Perseverança quaresmal sustentada pela Palavra de Deus.')
+    },
+    'quaresma-2': {
+      Entrada: S('o-povo-de-deus-no-deserto-andava', ['ouvi-o-senhor-o-clamor-do-vosso-povo-quaresma'], 'O povo peregrino sobe ao monte da Transfiguração com Abraão e os Apóstolos.'),
+      'Ato Penitencial': S('senhor-tende-piedade-de-nos-simples', ['tende-piedade-de-nos-senhor-quaresma'], 'Pedido de perdão abrindo os ouvidos à voz do Pai: Escutai-o!'),
+      'Aclamação ao Evangelho': S('eugenio-jorge-louvor-e-gloria', ['louvor-e-gloria-a-ti-senhor-quaresma'], 'Aclamação quaresmal sem Aleluia antes do Evangelho da Transfiguração.'),
+      Ofertório: S('sobe-a-jerusalem-waldeci-farias', ['estar-em-tuas-maos-o-pai'], 'Subida com Jesus ao Tabor na preparação para a Páscoa em Jerusalém.'),
+      Santo: S('santo-dos-anjos-dm', ['santo-senhor-deus-do-universo'], 'Sanctus contemplando a glória divina revelada no monte santo.'),
+      'Cordeiro de Deus': S('cordeiro-de-deus-em-mi-menor-quaresma', ['cordeiro-de-deus-missal'], 'Agnus Dei solene da Quaresma.'),
+      Comunhão: S('pe-joaozinho-mestre-bom-e-estarmos-aqui', ['antes-da-morte-e-ressurreicao'], 'Canto próprio da Transfiguração (Mt 17 / Mc 9 / Lc 9): Mestre, é bom estarmos aqui!'),
+      Final: S('tu-es-a-razao-da-jornada-jose-acacio-santana', ['ir-miria-kolling-quero-ouvir-teu-apelo'], 'Descer do monte fortalecidos para o seguimento fiel na Quaresma.')
+    },
+    'quaresma-3-A': {
+      Entrada: S('ouvi-o-senhor-o-clamor-do-vosso-povo-quaresma', ['o-povo-de-deus-no-deserto-andava'], 'Clamor do povo sedento em Meriba que prefigura o encontro junto ao poço.'),
+      'Ato Penitencial': S('tende-piedade-de-nos-senhor-quaresma', ['perdao-senhor-tantos-erros-cometi'], 'Confissão humilde diante de Jesus que conhece toda a nossa vida.'),
+      'Aclamação ao Evangelho': S('louvor-e-gloria-a-ti-senhor-quaresma', ['eugenio-jorge-louvor-e-gloria'], 'Aclamação quaresmal sem Aleluia acolhendo o Evangelho da Samaritana (Jo 4).'),
+      Ofertório: S('sabes-senhor-o-que-temos', ['venho-senhor-minha-vida-oferecer'], 'Entregamos nossa sede e nossa vida ao Senhor da água viva.'),
+      Santo: S('santo-dos-anjos-dm', ['santo-senhor-deus-do-universo'], 'Sanctus em tom menor para o escrutínio batismal.'),
+      'Cordeiro de Deus': S('cordeiro-de-deus-em-mi-menor-quaresma', ['cordeiro-de-deus-missal'], 'Agnus Dei quaresmal.'),
+      Comunhão: S('o-poco-juninho-cassimiro-frei-gilson', ['jorra-uma-fonte-de-graca-dom-carlos-alberto-navarro'], 'Canto exato da Samaritana (Jo 4): Jesus sentado à beira do poço esperando por nós.'),
+      Final: S('ir-miria-kolling-quero-ouvir-teu-apelo', ['forca-de-paz-padre-zezinho'], 'Compromisso batismal de adorar o Pai em espírito e verdade.')
+    },
+    'quaresma-3': {
+      Entrada: S('ouvi-o-senhor-o-clamor-do-vosso-povo-quaresma', ['escuta-senhor-a-voz-do-teu-povo-attende-domine'], 'Canto quaresmal suplicando a conversão e a fidelidade à Aliança.'),
+      'Ato Penitencial': S('tende-piedade-de-nos-senhor-quaresma', ['perdao-senhor-tantos-erros-cometi'], 'Súplica de perdão pelos pecados e resistência à voz de Deus.'),
+      'Aclamação ao Evangelho': S('louvor-e-gloria-a-ti-senhor-quaresma', ['eugenio-jorge-louvor-e-gloria'], 'Aclamação quaresmal sem Aleluia (IGMR 62).'),
+      Ofertório: S('venho-senhor-minha-vida-oferecer', ['estar-em-tuas-maos-o-pai'], 'Oferta de frutos dignos de conversão sobre o altar.'),
+      Santo: S('santo-dos-anjos-dm', ['santo-senhor-deus-do-universo'], 'Sanctus sóbrio quaresmal.'),
+      'Cordeiro de Deus': S('cordeiro-de-deus-em-mi-menor-quaresma', ['cordeiro-de-deus-missal'], 'Agnus Dei quaresmal.'),
+      Comunhão: S('antes-da-morte-e-ressurreicao', ['eis-me-aqui-senhor-frei-fabreti'], 'Comunhão com Cristo que purifica o templo e renova o coração.'),
+      Final: S('forca-de-paz-padre-zezinho', ['um-certo-dia-a-beira-mar-versao-completa-pe-zezinho'], 'Perseverança no caminho quaresmal rumo à Páscoa.')
+    },
+    'quaresma-4': {
+      Entrada: S('toda-a-terra-te-exalta', ['o-povo-de-deus-no-deserto-andava'], 'Domingo Laetare: alegria contida na proximidade da Páscoa e na luz de Cristo.'),
+      'Ato Penitencial': S('perdao-senhor-tantos-erros-cometi', ['misericordia-senhor-taize'], 'Súplica pela misericórdia do Pai que abraça o filho que retorna.'),
+      'Aclamação ao Evangelho': S('eugenio-jorge-louvor-e-gloria', ['louvor-e-gloria-a-ti-senhor-quaresma'], 'Aclamação quaresmal sem Aleluia: Eu sou a luz do mundo (Jo 9).'),
+      Ofertório: S('sobe-a-jerusalem-waldeci-farias', ['ofertas-singelas-pao-e-vinho'], 'Ação de graças pela luz, pelo perdão e pela reconciliação em Cristo.'),
+      Santo: S('santo-dos-anjos-dm', ['santo-senhor-deus-do-universo'], 'Sanctus do 4º Domingo da Quaresma.'),
+      'Cordeiro de Deus': S('cordeiro-de-deus-em-mi-menor-quaresma', ['cordeiro-de-deus-missal'], 'Cordeiro de Deus que nos reconcilia com o Pai.'),
+      Comunhão: S('pelos-prados-e-campinas-verdejantes', ['invade-minh-alma-walmir-alencar-vida-reluz'], 'Banquete de alegria com o Pai misericordioso e o Bom Pastor (Sl 22 / Lc 15).'),
+      Final: S('cidadao-do-infinito-pe-zezinho', ['tu-es-a-razao-da-jornada-jose-acacio-santana'], 'Esperança alegre de quem caminha das trevas para a luz de Cristo.')
+    },
+    'quaresma-5': {
+      Entrada: S('escuta-senhor-a-voz-do-teu-povo-attende-domine', ['ouvi-o-senhor-o-clamor-do-vosso-povo-quaresma'], 'Início do Tempo da Paixão: a assembleia contempla a entrega iminente do Senhor.'),
+      'Ato Penitencial': S('eu-me-levanto-salmo-50-veloso', ['pecador-agora-e-tempo-quaresma-cnbb'], 'Arrependimento sincero diante da cruz que se aproxima.'),
+      'Aclamação ao Evangelho': S('louvor-e-gloria-a-ti-senhor-quaresma', ['eugenio-jorge-louvor-e-gloria'], 'Aclamação quaresmal sem Aleluia contemplando a vitória de Cristo sobre a morte.'),
+      Ofertório: S('coral-palestrina-nossa-gloria-e-a-cruz', ['sobe-a-jerusalem-waldeci-farias'], 'Como o grão de trigo que morre na terra, oferecemos nossa vida com Cristo.'),
+      Santo: S('santo-dos-anjos-dm', ['santo-santo-senhor-deus-do-universo-coral-palestrina'], 'Sanctus solene da Paixão do Senhor.'),
+      'Cordeiro de Deus': S('cordeiro-de-deus-em-mi-menor-quaresma', ['cordeiro-de-deus-missal'], 'Agnus Dei em tom menor anunciando a entrega pascal.'),
+      Comunhão: S('santa-cruz-banda-arkanjos', ['antes-da-morte-e-ressurreicao'], 'União profunda com Cristo que se entrega por amor para dar vida ao mundo.'),
+      Final: S('devo-anunciar-as-cidades-dom-carlos-alberto-navarro', ['forca-de-paz-padre-zezinho'], 'Compromisso de vida nova e misericórdia no umbral da Semana Santa.')
     },
     ramos: {
       Entrada: S('hosana-ao-filho-de-davi-domingo-de-ramos-cnbb', ['os-filhos-dos-hebreus-procissao-de-ramos'], 'Antífona oficial da bênção e procissão do Domingo de Ramos.'),
@@ -470,13 +592,13 @@ window.SantaCifra = window.SantaCifra || {};
       Santo: S('santo-dos-anjos-dm', ['santo-santo-senhor-deus-do-universo-coral-palestrina'], 'Sanctus solene da Paixão do Senhor.'),
       'Cordeiro de Deus': S('cordeiro-de-deus-em-mi-menor-quaresma', ['cordeiro-de-deus-missal'], 'Cordeiro inocente imolado pela nossa paz.'),
       Comunhão: S('antes-da-morte-e-ressurreicao', ['santa-cruz-banda-arkanjos'], 'Memória da entrega eucarística na abertura da Semana Santa.'),
-      Final: S('vitoria-tu-reinaras-o-cruz-tu-nos-salvaras', [], 'Aclamação silenciosa e firme ao Cristo Rei crucificado.')
+      Final: S('forca-de-paz-padre-zezinho', ['um-certo-dia-a-beira-mar-versao-completa-pe-zezinho'], 'Acompanhando em silêncio e fidelidade o Senhor na Semana Santa.')
     },
     'quinta-santa': {
       Entrada: S('nos-nos-gloriamos-na-cruz-quinta-feira-santa', ['nos-gloriamos-na-cruz-de-nosso-senhor-quinta-feira-santa'], 'Antífona oficial de abertura da Missa da Ceia do Senhor (Gl 6, 14).'),
       'Ato Penitencial': S('senhor-tende-piedade-de-nos-simples', ['eu-confesso-a-deus-e-a-vos-irmaos'], 'Ato penitencial abrindo o Tríduo Pascal.'),
       Glória: S('gloria-a-deus-nas-alturas-cnbb', ['gloria-a-deus-nos-altos-ceus-cnbb'], 'Último Glória solene antes da Vigília Pascal, ao repique dos sinos.'),
-      Salmo: S('salmo-115-o-calice-por-nos-abençoado-quinta-feira-santa', ['salmo-115-o-calice-por-nos-abencoado'], 'Salmo 115 oficial da Ceia do Senhor: O cálice por nós abençoado é comunhão.'),
+      Salmo: S('salmo-115-o-calice-por-nos-abençoado-quinta-feira-santa', [], 'Salmo 115 oficial da Ceia do Senhor: O cálice por nós abençoado é comunhão.'),
       'Aclamação ao Evangelho': S('louvor-e-gloria-a-ti-senhor-quaresma', ['eugenio-jorge-louvor-e-gloria'], 'Aclamação quaresmal antes do Evangelho do Lava-Pés (sem Aleluia).'),
       Ofertório: S('eu-vos-dou-um-novo-mandamento-lava-pes', ['onde-ha-caridade-e-amor-ubi-caritas-quinta-santa', 'onde-ha-caridade-e-amor-ubi-caritas-lava-pes'], 'Canto próprio do Mandamento Novo, Lava-Pés e apresentação dos dons da caridade.'),
       Santo: S('santo-dos-anjos-dm', ['santo-senhor-deus-do-universo'], 'Sanctus solene da instituição da Eucaristia.'),
@@ -496,12 +618,12 @@ window.SantaCifra = window.SantaCifra || {};
       Glória: S('gloria-a-deus-nas-alturas-cnbb', ['gloria-a-deus-nos-altos-ceus-cnbb'], 'Glória solene entoado com o repique dos sinos após o silêncio da Quaresma.'),
       Salmo: S('este-e-o-dia-que-o-senhor-fez-para-nos-pascoa', ['este-e-o-dia-que-o-senhor-fez-salmo-117'], 'Grande Aleluia Pascal sobre o Salmo 117 proclamado antes do Evangelho.'),
       Sequência: S('victimae-paschali-laudes-sequencia-da-pascoa', ['cristo-ressuscitou-aleluia-sequencia-pascal'], 'Sequência oficial da Páscoa (Victimae Paschali Laudes).'),
-      'Aclamação ao Evangelho': S('aleluia-ressuscitei-o-pai-gilson-celerino', ['aleluia-como-o-pai-me-amou'], 'Retorno jubiloso do Aleluia na Noite Santa da Ressurreição.'),
+      'Aclamação ao Evangelho': S('aleluia-como-o-pai-me-amou', ['frei-fabreti-aleluia-jesus-vai-falar'], 'Retorno jubiloso do Aleluia na Noite Santa da Ressurreição.'),
       Ofertório: S('bendito-sejais-senhor-deus-do-universo', ['recebe-nossa-vida-alianca-misericordia'], 'Oferta da vida nova dos batizados no altar do Ressuscitado.'),
       Santo: S('santo-senhor-deus-do-universo', ['santo-solene-em-sol'], 'Sanctus festivo da Vigília das Vigílias.'),
       'Cordeiro de Deus': S('cordeiro-de-deus-missal', ['cordeiro-de-deus-sol-maior'], 'Cristo, nossa Páscoa, foi imolado!'),
       Comunhão: S('andavam-pensando-tao-tristes-emaus', ['ir-miria-kolling-os-olhos-jamais-contemplaram'], 'Os discípulos reconhecem o Ressuscitado na fração do pão.'),
-      Final: S('regina-caeli-rainha-do-ceu-alegrai-vos-pascoa', ['o-senhor-ressurgiu-aleluia'], 'Antífona mariana pascal: Rainha do Céu, alegrai-vos, Aleluia!')
+      Final: S('regina-caeli-rainha-do-ceu-alegrai-vos-pascoa', ['celebra-a-vitoria-walmir-alencar-vida-reluz'], 'Antífona mariana pascal: Rainha do Céu, alegrai-vos, Aleluia!')
     },
     pascoa: {
       Entrada: S('o-senhor-ressurgiu-aleluia', ['o-senhor-ressurgiu-aleluia-aleluia', 'por-sua-morte-a-morte-viu-o-fim-pascoa'], 'Canto tradicional de abertura do Domingo da Ressurreição.'),
@@ -509,24 +631,64 @@ window.SantaCifra = window.SantaCifra || {};
       Glória: S('gloria-a-deus-nas-alturas-cnbb', ['gloria-eliana-ribeiro-liturgico'], 'Hino de louvor festivo do Domingo da Páscoa.'),
       Salmo: S('este-e-o-dia-que-o-senhor-fez-para-nos-pascoa', ['este-e-o-dia-que-o-senhor-fez-salmo-117'], 'Salmo 117 próprio da Páscoa: Este é o dia que o Senhor fez para nós!'),
       Sequência: S('cristo-ressuscitou-aleluia-sequencia-pascal', ['victimae-paschali-laudes-sequencia-da-pascoa'], 'Sequência oficial do Domingo de Páscoa antes da aclamação.'),
-      'Aclamação ao Evangelho': S('aleluia-ressuscitei-o-pai-gilson-celerino', ['frei-fabreti-aleluia-jesus-vai-falar'], 'Aleluia pascal acolhendo a Palavra do Ressuscitado.'),
+      'Aclamação ao Evangelho': S('frei-fabreti-aleluia-jesus-vai-falar', ['aleluia-como-o-pai-me-amou'], 'Aleluia pascal acolhendo a Palavra do Ressuscitado.'),
       Ofertório: S('bendito-sejais-senhor-deus-do-universo', ['de-maos-estendidas-ofertamos-waldeci-farias'], 'Apresentação das oferendas na alegria da Páscoa.'),
       Santo: S('santo-senhor-deus-do-universo', ['santo-solene-em-sol'], 'Sanctus solene da Solenidade da Páscoa.'),
       'Cordeiro de Deus': S('cordeiro-de-deus-missal', ['cordeiro-de-deus-sol-maior'], 'Cordeiro Pascal que tira o pecado do mundo.'),
       Comunhão: S('andavam-pensando-tao-tristes-emaus', ['fica-conosco-senhor-padre-joao-carlos'], 'Encontro eucarístico com o Ressuscitado no caminho de Emaús.'),
-      Final: S('regina-caeli-rainha-do-ceu-alegrai-vos-pascoa', ['cristo-ressuscitou-aleluia-venceu-a-morte'], 'Regina Caeli celebrando com Maria a Ressurreição do Filho.')
+      Final: S('regina-caeli-rainha-do-ceu-alegrai-vos-pascoa', ['celebra-a-vitoria-walmir-alencar-vida-reluz'], 'Regina Caeli celebrando com Maria a Ressurreição do Filho.')
     },
     'divina-misericordia': {
       Entrada: S('o-senhor-ressurgiu-aleluia', ['por-sua-morte-a-morte-viu-o-fim-pascoa'], 'Abertura da Oitava da Páscoa e Domingo da Divina Misericórdia.'),
       'Ato Penitencial': S('frei-luiz-turra-ato-penitencial-tempo-pascal', ['kyrie-eleison-senhor-que-viestes-salvar-palestrina'], 'Súplica confiante à infinita misericórdia de Cristo ressuscitado.'),
       Glória: S('gloria-a-deus-nas-alturas-cnbb', ['gloria-a-deus-nas-alturas-shalom-capella'], 'Glória solene do encerramento da Oitava Pascal.'),
       Salmo: S('este-e-o-dia-que-o-senhor-fez-para-nos-pascoa', ['este-e-o-dia-que-o-senhor-fez-salmo-117'], 'Salmo 117: Dai graças ao Senhor, porque eterna é a sua misericórdia!'),
-      'Aclamação ao Evangelho': S('aleluia-ressuscitei-o-pai-gilson-celerino', ['aleluia-quando-estamos-unidos'], 'Aclamação pascal acolhendo o Evangelho da paz e do perdão (Jo 20).'),
+      'Aclamação ao Evangelho': S('aleluia-quando-estamos-unidos', ['aleluia-como-o-pai-me-amou'], 'Aclamação pascal acolhendo o Evangelho da paz e do perdão (Jo 20).'),
       Ofertório: S('recebe-nossa-vida-alianca-misericordia', ['sabes-senhor-o-que-temos'], 'Oferta da vida confiada à Divina Misericórdia.'),
       Santo: S('santo-senhor-deus-do-universo', ['santo-solene-em-sol'], 'Sanctus da Oitava da Páscoa.'),
       'Cordeiro de Deus': S('cordeiro-de-deus-shalom', ['cordeiro-de-deus-sol-maior'], 'Cordeiro de Deus misericordioso que nos doa a paz.'),
       Comunhão: S('fica-conosco-senhor-padre-joao-carlos', ['andavam-pensando-tao-tristes-emaus'], 'Comunhão com Jesus que mostra as chagas gloriosas a Tomé e à Igreja.'),
       Final: S('regina-caeli-rainha-do-ceu-alegrai-vos-pascoa', ['ide-pelo-mundo-anunciai-o-evangelho'], 'Envio na alegria da misericórdia e da paz pascal.')
+    },
+    'pascoa-3-A': {
+      Entrada: S('o-senhor-ressurgiu-aleluia-aleluia', ['por-sua-morte-a-morte-viu-o-fim-pascoa'], 'Alegria do 3º Domingo da Páscoa celebrando Cristo vivo entre os discípulos.'),
+      Glória: S('gloria-eliana-ribeiro-liturgico', ['gloria-a-deus-nas-alturas-cnbb'], 'Hino pascal de glória ao Ressuscitado.'),
+      'Aclamação ao Evangelho': S('frei-fabreti-aleluia-jesus-vai-falar', ['aleluia-como-o-pai-me-amou'], 'Senhor Jesus, explicai-nos as Escrituras e fazei arder o nosso coração!'),
+      Ofertório: S('bendito-sejais-senhor-deus-do-universo', ['ofertas-singelas-pao-e-vinho'], 'Apresentação do pão e do vinho reconhecendo o Senhor na fração do pão.'),
+      Comunhão: S('andavam-pensando-tao-tristes-emaus', ['fica-conosco-senhor-padre-joao-carlos'], 'Evangelho próprio do Ano A (Lc 24, 13-35): Os discípulos de Emaús reconhecem Jesus ao partir o pão.'),
+      Final: S('regina-caeli-rainha-do-ceu-alegrai-vos-pascoa', ['celebra-a-vitoria-walmir-alencar-vida-reluz'], 'Antífona mariana pascal celebrando o Ressuscitado.')
+    },
+    'pascoa-3': {
+      Entrada: S('o-senhor-ressurgiu-aleluia-aleluia', ['por-sua-morte-a-morte-viu-o-fim-pascoa'], 'Alegria do 3º Domingo da Páscoa celebrando o Cordeiro imolado e vivo.'),
+      Glória: S('gloria-eliana-ribeiro-liturgico', ['gloria-a-deus-nas-alturas-cnbb'], 'Glória festivo do Tempo Pascal.'),
+      'Aclamação ao Evangelho': S('frei-fabreti-aleluia-jesus-vai-falar', ['aleluia-como-o-pai-me-amou'], 'Abertura da inteligência para acolher as Escrituras do Ressuscitado.'),
+      Ofertório: S('bendito-sejais-senhor-deus-do-universo', ['de-maos-estendidas-ofertamos-waldeci-farias'], 'Apresentação dos dons no jubiloso Tempo Pascal.'),
+      Comunhão: S('fica-conosco-senhor-padre-joao-carlos', ['vejam-eu-andei-pelas-vilas'], 'Encontro pessoal com Cristo vivo que parte o pão conosco e nos envia em missão.'),
+      Final: S('regina-caeli-rainha-do-ceu-alegrai-vos-pascoa', ['ide-pelo-mundo-anunciai-o-evangelho'], 'Antífona mariana do Tempo Pascal.')
+    },
+    'pascoa-4': {
+      Entrada: S('por-sua-morte-a-morte-viu-o-fim-pascoa', ['toda-a-terra-te-exalta'], 'Domingo do Bom Pastor: louvor a Cristo que deu a vida pelas suas ovelhas.'),
+      Glória: S('gloria-a-deus-nas-alturas-cnbb', ['gloria-a-deus-nos-altos-ceus-cnbb'], 'Hino de glória ao Bom Pastor ressuscitado.'),
+      'Aclamação ao Evangelho': S('aleluia-como-o-pai-me-amou', ['aleluia-alegria-minha-gente-irma-custodia'], 'Eu sou o Bom Pastor, conheço as minhas ovelhas e elas me conhecem (Jo 10).'),
+      Ofertório: S('meu-coracao-e-para-ti-senhor', ['a-minha-vida-e-do-mestre-pe-marcelo-rossi'], 'Oferta de fidelidade e vocação no rebanho do Senhor.'),
+      Comunhão: S('pelos-prados-e-campinas-verdejantes', ['eu-vim-para-que-todos-tenham-vida'], 'Comunhão com o Bom Pastor que conduz às águas tranquilas e dá vida em plenitude (Jo 10, 10).'),
+      Final: S('regina-caeli-rainha-do-ceu-alegrai-vos-pascoa', ['celebra-a-vitoria-walmir-alencar-vida-reluz'], 'Saudação pascal a Maria na alegria do Domingo do Bom Pastor.')
+    },
+    'pascoa-5': {
+      Entrada: S('cristo-ressuscitou-aleluia-venceu-a-morte', ['toda-a-terra-te-exalta'], 'Abertura festiva celebrando a vitória da vida e da caridade pascal.'),
+      Glória: S('gloria-a-deus-nas-alturas-shalom-capella', ['gloria-a-deus-nas-alturas-cnbb'], 'Glória solene do 5º Domingo da Páscoa.'),
+      'Aclamação ao Evangelho': S('frei-telles-ramon-o-de-m-cantai-ao-senhor-aleluia', ['aleluia-quando-estamos-unidos'], 'Acolhida ao Evangelho da videira, do caminho e do mandamento novo.'),
+      Ofertório: S('muitos-graos-de-trigo', ['ofertas-singelas-pao-e-vinho'], 'Permanecendo em Cristo como os ramos na videira, produzimos frutos de amor.'),
+      Comunhão: S('vos-sois-o-caminho-a-verdade-e-a-vida', ['onde-reina-o-amor-ubi-caritas-taize'], 'Comunhão com Jesus Caminho, Verdade e Vida (Jo 14) e fonte de caridade fraterna.'),
+      Final: S('celebra-a-vitoria-walmir-alencar-vida-reluz', ['regina-caeli-rainha-do-ceu-alegrai-vos-pascoa'], 'Louvor final na certeza da nova Jerusalém onde Deus enxuga toda lágrima.')
+    },
+    'pascoa-6': {
+      Entrada: S('toda-a-terra-te-exalta', ['o-senhor-ressurgiu-aleluia-aleluia'], 'Exultação da Igreja que se prepara para Pentecostes na força do Ressuscitado.'),
+      Glória: S('gloria-a-deus-nas-alturas-cnbb', ['gloria-eliana-ribeiro-liturgico'], 'Glória festivo do 6º Domingo da Páscoa.'),
+      'Aclamação ao Evangelho': S('coral-palestrina-aleluia-eu-vos-escolhi-foi-do-meio-do-mundo', ['aleluia-como-o-pai-me-amou'], 'Eu vos escolhi do meio do mundo para dardes fruto duradouro (Jo 15, 16).'),
+      Ofertório: S('eis-me-aqui-senhor-comunidade-shalom', ['sabes-senhor-o-que-temos'], 'Oferta alegre no amor do Pai que nos promete o Espírito Defensor.'),
+      Comunhão: S('barco-a-vela-eliana-ribeiro', ['invade-minh-alma-walmir-alencar-vida-reluz'], 'Comunhão abrindo o coração à vinda iminente do Espírito Santo.'),
+      Final: S('pe-joaozinho-vento-do-espirito', ['regina-caeli-rainha-do-ceu-alegrai-vos-pascoa'], 'Caminhada na paz prometida por Jesus rumo à Ascensão e a Pentecostes.')
     },
     ascensao: {
       Entrada: S('cristo-ressuscitou-aleluia-venceu-a-morte', ['toda-a-terra-te-exalta'], 'Entrada festiva celebrando o Senhor elevado à glória do Pai.'),
@@ -553,53 +715,123 @@ window.SantaCifra = window.SantaCifra || {};
       Comunhão: S('batiza-me-senhor-no-teu-espirito-pe-marcelo', ['barco-a-vela-eliana-ribeiro', 'invade-minh-alma-walmir-alencar-vida-reluz'], 'Comunhão invocando o Espírito Santo para vivificar a comunidade.'),
       Final: S('pe-joaozinho-vento-do-espirito', ['regina-caeli-rainha-do-ceu-alegrai-vos-pascoa'], 'Envio missionário sob o sopro do Espírito Santo no Cenáculo.')
     },
-    trindade: {
+    'trindade-B': {
       Entrada: S('bendito-seja-deus-pai-santissima-trindade', ['deus-trino-padre-zeca'], 'Abertura oficial da Solenidade da Santíssima Trindade.'),
       'Ato Penitencial': S('jose-acacio-santana-tende-piedade-de-nos-santissima-trindade', ['senhor-que-viestes-salvar'], 'Kyrie trinitário invocando a piedade do Pai, do Filho e do Espírito Santo.'),
       Glória: S('gloria-a-deus-nas-alturas-cnbb', ['gloria-a-deus-nos-altos-ceus-cnbb'], 'Hino trinitário de louvor ao Pai, ao Cordeiro e ao Espírito.'),
-      Salmo: S('salmo-32-sobre-nos-venha-senhor-a-vossa-graca-pois-em-vo', ['irma-miria-t-kolling-salmo-responsorial-23-24'], 'Louvor ao Senhor, criador do universo, que nos escolheu como filhos.'),
-      'Aclamação ao Evangelho': S('aleluia-como-o-pai-me-amou', ['reginaldo-veloso-aleluia-deus-nosso-pai'], 'Glória ao Pai, ao Filho e ao Espírito Santo para acolher o Evangelho.'),
+      Salmo: S('salmo-32-sobre-nos-venha-senhor-a-vossa-graca-pois-em-vo', [], 'Salmo 32 oficial do Ano B da Santíssima Trindade.'),
+      'Aclamação ao Evangelho': S('reginaldo-veloso-aleluia-deus-nosso-pai', ['aleluia-como-o-pai-me-amou'], 'Glória ao Pai, ao Filho e ao Espírito Santo para acolher o Evangelho.'),
       Ofertório: S('frei-luiz-turra-ofertorio-da-trindade', ['bendito-sejais-senhor-deus-do-universo'], 'Ofertório oficial em louvor à Santíssima Trindade.'),
       Santo: S('santo-santo-senhor-deus-do-universo-coral-palestrina', ['santo-senhor-deus-do-universo'], 'Sanctus tríplice em adoração ao Deus Trino.'),
       'Cordeiro de Deus': S('cordeiro-de-deus-missal', ['cordeiro-de-deus-sol-maior'], 'Cordeiro de Deus sentado à direita do Pai.'),
       Comunhão: S('deus-e-amor-pe-zezinho', ['vejam-eu-andei-pelas-vilas'], 'Comunhão com o Deus que é Amor e comunhão trinitária.'),
       Final: S('te-deum-a-vos-o-deus-louvamos', ['ide-pelo-mundo-anunciai-o-evangelho'], 'Hino Te Deum em ação de graças à Santíssima Trindade.')
     },
-    'corpus-christi': {
+    trindade: {
+      Entrada: S('bendito-seja-deus-pai-santissima-trindade', ['deus-trino-padre-zeca'], 'Abertura oficial da Solenidade da Santíssima Trindade.'),
+      'Ato Penitencial': S('jose-acacio-santana-tende-piedade-de-nos-santissima-trindade', ['senhor-que-viestes-salvar'], 'Kyrie trinitário invocando a piedade do Pai, do Filho e do Espírito Santo.'),
+      Glória: S('gloria-a-deus-nas-alturas-cnbb', ['gloria-a-deus-nos-altos-ceus-cnbb'], 'Hino trinitário de louvor ao Pai, ao Cordeiro e ao Espírito.'),
+      'Aclamação ao Evangelho': S('reginaldo-veloso-aleluia-deus-nosso-pai', ['aleluia-como-o-pai-me-amou'], 'Glória ao Pai, ao Filho e ao Espírito Santo para acolher o Evangelho.'),
+      Ofertório: S('frei-luiz-turra-ofertorio-da-trindade', ['bendito-sejais-senhor-deus-do-universo'], 'Ofertório oficial em louvor à Santíssima Trindade.'),
+      Santo: S('santo-santo-senhor-deus-do-universo-coral-palestrina', ['santo-senhor-deus-do-universo'], 'Sanctus tríplice em adoração ao Deus Trino.'),
+      'Cordeiro de Deus': S('cordeiro-de-deus-missal', ['cordeiro-de-deus-sol-maior'], 'Cordeiro de Deus sentado à direita do Pai.'),
+      Comunhão: S('deus-e-amor-pe-zezinho', ['vejam-eu-andei-pelas-vilas'], 'Comunhão com o Deus que é Amor e comunhão trinitária.'),
+      Final: S('te-deum-a-vos-o-deus-louvamos', ['ide-pelo-mundo-anunciai-o-evangelho'], 'Hino Te Deum em ação de graças à Santíssima Trindade.')
+    },
+    'corpus-christi-B': {
       Entrada: S('cantemos-a-jesus-sacramentado-tradicional', ['toda-a-terra-te-exalta'], 'Hino eucarístico tradicional abrindo a Solenidade de Corpus Christi.'),
       'Ato Penitencial': S('senhor-que-viestes-salvar', ['eu-confesso-a-deus-e-a-vos-irmaos'], 'Preparação penitencial para celebrar o Mistério da Eucaristia.'),
       Glória: S('gloria-a-deus-nas-alturas-cnbb', ['gloria-eliana-ribeiro-liturgico'], 'Glória festivo da Solenidade do Corpo e Sangue de Cristo.'),
-      Salmo: S('salmo-115-o-calice-por-nos-abençoado-quinta-feira-santa', ['fraternidade-arca-de-maria-salmo-77-o-senhor-deu-a-comer-o-pao-do-ceu'], 'Salmo eucarístico de Corpus Christi (Sl 115 / Sl 77).'),
+      Salmo: S('salmo-115-o-calice-por-nos-abençoado-quinta-feira-santa', ['fraternidade-arca-de-maria-salmo-77-o-senhor-deu-a-comer-o-pao-do-ceu'], 'Salmo 115 oficial de Corpus Christi (Ano B): O cálice por nós abençoado!'),
       Sequência: S('louva-siao-o-salvador-lauda-sion-corpus-christi', [], 'Sequência oficial Lauda Sion composta por São Tomás de Aquino para Corpus Christi.'),
       'Aclamação ao Evangelho': S('marco-frisina-aleluia-eu-sou-o-pao-vivo', ['aleluia-como-o-pai-me-amou'], 'Eu sou o pão vivo descido do céu: acolhida do Evangelho eucarístico.'),
       Ofertório: S('muitos-graos-de-trigo', ['ofertas-singelas-pao-e-vinho', 'a-mesa-santa-que-preparamos-ofertorio'], 'Embora muitos, somos um só Corpo porque comungamos de um único pão (1Cor 10).'),
       Santo: S('santo-dos-anjos-dm', ['santo-senhor-deus-do-universo'], 'Sanctus solene antes da Oração Eucarística de Corpus Christi.'),
       'Cordeiro de Deus': S('cordeiro-de-deus-missal', ['cordeiro-de-deus-shalom'], 'Fração do Pão consagrado: Cordeiro de Deus.'),
       Comunhão: S('o-pao-da-vida-a-comunhao', ['corpo-sangue-alma-e-divindade-fraternidade-o-caminho', 'verbum-panis-ministerio-amor-e-adoracao'], 'Canto eucarístico contemplando a Presença Real de Cristo no Pão e no Vinho.'),
-      'Ação de Graças': S('gloria-a-jesus-na-hostia-santa', ['cantemos-a-jesus-sacramentado-tradicional'], 'Adoração solene a Jesus Sacramentado para o encerramento e procissão.')
+      'Ação de Graças': S('gloria-a-jesus-na-hostia-santa', [], 'Adoração solene a Jesus Sacramentado para o encerramento e procissão.')
     },
-    'sagrado-coracao': {
+    'corpus-christi': {
+      Entrada: S('cantemos-a-jesus-sacramentado-tradicional', ['toda-a-terra-te-exalta'], 'Hino eucarístico tradicional abrindo a Solenidade de Corpus Christi.'),
+      'Ato Penitencial': S('senhor-que-viestes-salvar', ['eu-confesso-a-deus-e-a-vos-irmaos'], 'Preparação penitencial para celebrar o Mistério da Eucaristia.'),
+      Glória: S('gloria-a-deus-nas-alturas-cnbb', ['gloria-eliana-ribeiro-liturgico'], 'Glória festivo da Solenidade do Corpo e Sangue de Cristo.'),
+      Salmo: S('fraternidade-arca-de-maria-salmo-77-o-senhor-deu-a-comer-o-pao-do-ceu', ['salmo-115-o-calice-por-nos-abençoado-quinta-feira-santa'], 'Salmo eucarístico de Corpus Christi celebrando o Pão descido do céu.'),
+      Sequência: S('louva-siao-o-salvador-lauda-sion-corpus-christi', [], 'Sequência oficial Lauda Sion composta por São Tomás de Aquino para Corpus Christi.'),
+      'Aclamação ao Evangelho': S('marco-frisina-aleluia-eu-sou-o-pao-vivo', ['aleluia-como-o-pai-me-amou'], 'Eu sou o pão vivo descido do céu: acolhida do Evangelho eucarístico.'),
+      Ofertório: S('muitos-graos-de-trigo', ['ofertas-singelas-pao-e-vinho', 'a-mesa-santa-que-preparamos-ofertorio'], 'Embora muitos, somos um só Corpo porque comungamos de um único pão (1Cor 10).'),
+      Santo: S('santo-dos-anjos-dm', ['santo-senhor-deus-do-universo'], 'Sanctus solene antes da Oração Eucarística de Corpus Christi.'),
+      'Cordeiro de Deus': S('cordeiro-de-deus-missal', ['cordeiro-de-deus-shalom'], 'Fração do Pão consagrado: Cordeiro de Deus.'),
+      Comunhão: S('o-pao-da-vida-a-comunhao', ['corpo-sangue-alma-e-divindade-fraternidade-o-caminho', 'verbum-panis-ministerio-amor-e-adoracao'], 'Canto eucarístico contemplando a Presença Real de Cristo no Pão e no Vinho.'),
+      'Ação de Graças': S('gloria-a-jesus-na-hostia-santa', [], 'Adoração solene a Jesus Sacramentado para o encerramento e procissão.')
+    },
+    'sagrado-coracao-B': {
       Entrada: S('eis-me-aqui-senhor-aqui-estou', ['senhor-quem-entrara-no-santuario'], 'Resposta generosa ao amor do Coração de Jesus.'),
       'Ato Penitencial': S('kyrie-eleison-senhor-que-viestes-salvar-palestrina', ['senhor-que-viestes-salvar'], 'Ato penitencial diante da misericórdia do Coração transpassado.'),
       Glória: S('gloria-a-deus-nas-alturas-cnbb', ['gloria-a-deus-na-imensidao-pe-zezinho'], 'Glória solene da Solenidade do Sagrado Coração de Jesus.'),
-      Salmo: S('ana-gabriela-leme-salmo-com-alegria-beberei-do-manancial-da-salvacao', ['salmo-22-o-senhor-e-o-pastor-que-me-conduz-pe-jose-weber'], 'Cântico de Isaías 12 / Salmo 22 próprio do Sagrado Coração de Jesus.'),
-      'Aclamação ao Evangelho': S('aleluia-como-o-pai-me-amou', ['frei-fabreti-aleluia-tomai-sobre-vos'], 'Tomai sobre vós o meu jugo e aprendei de mim, manso e humilde de coração.'),
+      Salmo: S('ana-gabriela-leme-salmo-com-alegria-beberei-do-manancial-da-salvacao', [], 'Cântico de Isaías 12 oficial do Sagrado Coração de Jesus (Ano B).'),
+      'Aclamação ao Evangelho': S('frei-fabreti-aleluia-tomai-sobre-vos', ['aleluia-como-o-pai-me-amou'], 'Tomai sobre vós o meu jugo e aprendei de mim, manso e humilde de coração.'),
       Ofertório: S('um-coracao-para-amar-ofertorio', ['meu-coracao-e-para-ti-senhor'], 'Consagração do nosso coração unido ao Sagrado Coração de Jesus.'),
       Santo: S('santo-senhor-deus-do-universo', ['santo-solene-em-sol'], 'Sanctus festivo do Sagrado Coração.'),
       'Cordeiro de Deus': S('cordeiro-de-deus-sol-maior', ['cordeiro-de-deus-shalom'], 'Cordeiro de Deus cujo lado aberto jorrou sangue e água.'),
       Comunhão: S('conheco-um-coracao-pe-joaozinho', ['jorra-uma-fonte-de-graca-dom-carlos-alberto-navarro'], 'Contemplação do coração manso, humilde e sereno de Jesus na Eucaristia.'),
       Final: S('deus-e-amor-pe-zezinho', ['um-certo-dia-a-beira-mar-versao-completa-pe-zezinho'], 'Testemunho do amor misericordioso do Sagrado Coração no mundo.')
     },
+    'sagrado-coracao-C': {
+      Entrada: S('eis-me-aqui-senhor-aqui-estou', ['senhor-quem-entrara-no-santuario'], 'Resposta generosa ao amor do Coração de Jesus.'),
+      'Ato Penitencial': S('kyrie-eleison-senhor-que-viestes-salvar-palestrina', ['senhor-que-viestes-salvar'], 'Ato penitencial diante da misericórdia do Coração transpassado.'),
+      Glória: S('gloria-a-deus-nas-alturas-cnbb', ['gloria-a-deus-na-imensidao-pe-zezinho'], 'Glória solene da Solenidade do Sagrado Coração de Jesus.'),
+      Salmo: S('salmo-22-o-senhor-e-o-pastor-que-me-conduz-pe-jose-weber', ['o-senhor-e-meu-pastor-salmo-23'], 'Salmo 22 (23) oficial do Sagrado Coração de Jesus (Ano C): O Bom Pastor que busca a ovelha perdida.'),
+      'Aclamação ao Evangelho': S('frei-fabreti-aleluia-tomai-sobre-vos', ['aleluia-como-o-pai-me-amou'], 'Tomai sobre vós o meu jugo e aprendei de mim, manso e humilde de coração.'),
+      Ofertório: S('um-coracao-para-amar-ofertorio', ['meu-coracao-e-para-ti-senhor'], 'Consagração do nosso coração unido ao Sagrado Coração de Jesus.'),
+      Santo: S('santo-senhor-deus-do-universo', ['santo-solene-em-sol'], 'Sanctus festivo do Sagrado Coração.'),
+      'Cordeiro de Deus': S('cordeiro-de-deus-sol-maior', ['cordeiro-de-deus-shalom'], 'Cordeiro de Deus cujo lado aberto jorrou sangue e água.'),
+      Comunhão: S('conheco-um-coracao-pe-joaozinho', ['pelos-prados-e-campinas-verdejantes'], 'Contemplação do coração manso e do Bom Pastor que busca quem se perdeu.'),
+      Final: S('deus-e-amor-pe-zezinho', ['um-certo-dia-a-beira-mar-versao-completa-pe-zezinho'], 'Testemunho do amor misericordioso do Sagrado Coração no mundo.')
+    },
+    'sagrado-coracao': {
+      Entrada: S('eis-me-aqui-senhor-aqui-estou', ['senhor-quem-entrara-no-santuario'], 'Resposta generosa ao amor do Coração de Jesus.'),
+      'Ato Penitencial': S('kyrie-eleison-senhor-que-viestes-salvar-palestrina', ['senhor-que-viestes-salvar'], 'Ato penitencial diante da misericórdia do Coração transpassado.'),
+      Glória: S('gloria-a-deus-nas-alturas-cnbb', ['gloria-a-deus-na-imensidao-pe-zezinho'], 'Glória solene da Solenidade do Sagrado Coração de Jesus.'),
+      'Aclamação ao Evangelho': S('frei-fabreti-aleluia-tomai-sobre-vos', ['aleluia-como-o-pai-me-amou'], 'Tomai sobre vós o meu jugo e aprendei de mim, manso e humilde de coração (Mt 11, 29).'),
+      Ofertório: S('um-coracao-para-amar-ofertorio', ['meu-coracao-e-para-ti-senhor'], 'Consagração do nosso coração unido ao Sagrado Coração de Jesus.'),
+      Santo: S('santo-senhor-deus-do-universo', ['santo-solene-em-sol'], 'Sanctus festivo do Sagrado Coração.'),
+      'Cordeiro de Deus': S('cordeiro-de-deus-sol-maior', ['cordeiro-de-deus-shalom'], 'Cordeiro de Deus cujo lado aberto jorrou sangue e água.'),
+      Comunhão: S('conheco-um-coracao-pe-joaozinho', ['jorra-uma-fonte-de-graca-dom-carlos-alberto-navarro'], 'Contemplação do coração manso, humilde e sereno de Jesus na Eucaristia.'),
+      Final: S('deus-e-amor-pe-zezinho', ['um-certo-dia-a-beira-mar-versao-completa-pe-zezinho'], 'Testemunho do amor misericordioso do Sagrado Coração no mundo.')
+    },
+    'cristo-rei-A': {
+      Entrada: S('jesus-cristo-ontem-hoje-e-sempre-cristo-rei', ['toda-a-terra-te-exalta'], 'Hino oficial de abertura da Solenidade de Cristo Rei do Universo.'),
+      'Ato Penitencial': S('senhor-servo-de-deus-ato-penitencial', ['senhor-que-viestes-salvar'], 'Reconhecimento da realeza serviçal e salvadora de Cristo.'),
+      Glória: S('gloria-a-deus-nas-alturas-cnbb', ['gloria-a-deus-nos-altos-ceus-cnbb'], 'Hino solene coroando o Ano Litúrgico em louvor ao Rei do Universo.'),
+      Salmo: S('salmo-22-o-senhor-e-o-pastor-que-me-conduz-pe-jose-weber', ['o-senhor-e-meu-pastor-salmo-23'], 'Salmo 22 (23) oficial de Cristo Rei (Ano A): O Senhor é o pastor que me conduz.'),
+      'Aclamação ao Evangelho': S('buscai-primeiro-o-reino-de-deus', ['aleluia-como-o-pai-me-amou'], 'Acolhida ao Evangelho do Reino e do Juízo Final (Mt 25).'),
+      Ofertório: S('a-minha-vida-e-do-mestre-pe-marcelo-rossi', ['bendito-sejais-senhor-deus-do-universo'], 'Consagração da nossa vida ao reinado de Cristo no altar.'),
+      Santo: S('santo-dos-anjos-dm', ['santo-santo-senhor-deus-do-universo-coral-palestrina'], 'Sanctus majestoso ao Rei e Senhor do Universo.'),
+      'Cordeiro de Deus': S('cordeiro-de-deus-missal', ['cordeiro-de-deus-sol-maior'], 'O Cordeiro no trono é o nosso Rei e Pastor.'),
+      Comunhão: S('vejam-eu-andei-pelas-vilas', ['eu-quisera-jesus-adorado'], 'Comunhão com o Rei que se faz presente nos pequeninos e famintos (Mt 25).'),
+      Final: S('te-deum-a-vos-o-deus-louvamos', ['ide-pelo-mundo-anunciai-o-evangelho'], 'Hino Te Deum encerrando o Ano Litúrgico sob o senhorio de Cristo.')
+    },
+    'cristo-rei-C': {
+      Entrada: S('jesus-cristo-ontem-hoje-e-sempre-cristo-rei', ['toda-a-terra-te-exalta'], 'Hino oficial de abertura da Solenidade de Cristo Rei do Universo.'),
+      'Ato Penitencial': S('senhor-servo-de-deus-ato-penitencial', ['senhor-que-viestes-salvar'], 'Reconhecimento da realeza serviçal e salvadora de Cristo.'),
+      Glória: S('gloria-a-deus-nas-alturas-cnbb', ['gloria-a-deus-nos-altos-ceus-cnbb'], 'Hino solene coroando o Ano Litúrgico em louvor ao Rei do Universo.'),
+      Salmo: S('salmo-121-que-alegria-quando-ouvimos-que-nos-disseram', [], 'Salmo 121 oficial de Cristo Rei (Ano C): Vamos com alegria à casa do Senhor!'),
+      'Aclamação ao Evangelho': S('buscai-primeiro-o-reino-de-deus', ['aleluia-como-o-pai-me-amou'], 'Acolhida ao Evangelho do Rei crucificado (Lc 23, 35-43).'),
+      Ofertório: S('a-minha-vida-e-do-mestre-pe-marcelo-rossi', ['bendito-sejais-senhor-deus-do-universo'], 'Consagração da nossa vida ao reinado de Cristo no altar.'),
+      Santo: S('santo-dos-anjos-dm', ['santo-santo-senhor-deus-do-universo-coral-palestrina'], 'Sanctus majestoso ao Rei e Senhor do Universo.'),
+      'Cordeiro de Deus': S('cordeiro-de-deus-missal', ['cordeiro-de-deus-sol-maior'], 'O Cordeiro no trono é o nosso Rei e Pastor.'),
+      Comunhão: S('vejam-eu-andei-pelas-vilas', ['eu-quisera-jesus-adorado'], 'Comunhão com o Rei que promete o Paraíso aos que confiam nEle.'),
+      Final: S('te-deum-a-vos-o-deus-louvamos', ['ide-pelo-mundo-anunciai-o-evangelho'], 'Hino Te Deum encerrando o Ano Litúrgico sob o senhorio de Cristo.')
+    },
     'cristo-rei': {
       Entrada: S('jesus-cristo-ontem-hoje-e-sempre-cristo-rei', ['toda-a-terra-te-exalta'], 'Hino oficial de abertura da Solenidade de Cristo Rei do Universo.'),
       'Ato Penitencial': S('senhor-servo-de-deus-ato-penitencial', ['senhor-que-viestes-salvar'], 'Reconhecimento da realeza serviçal e salvadora de Cristo.'),
       Glória: S('gloria-a-deus-nas-alturas-cnbb', ['gloria-a-deus-nos-altos-ceus-cnbb'], 'Hino solene coroando o Ano Litúrgico em louvor ao Rei do Universo.'),
-      Salmo: S('salmo-121-que-alegria-quando-ouvimos-que-nos-disseram', ['salmo-22-o-senhor-e-o-pastor-que-me-conduz-pe-jose-weber'], 'Salmo 121 (Ano C) e Salmo 22 (Ano A) da Solenidade de Cristo Rei.'),
       'Aclamação ao Evangelho': S('buscai-primeiro-o-reino-de-deus', ['aleluia-como-o-pai-me-amou'], 'Acolhida ao Evangelho do Reino de verdade, justiça e paz.'),
       Ofertório: S('a-minha-vida-e-do-mestre-pe-marcelo-rossi', ['bendito-sejais-senhor-deus-do-universo'], 'Consagração da nossa vida ao reinado de Cristo no altar.'),
       Santo: S('santo-dos-anjos-dm', ['santo-santo-senhor-deus-do-universo-coral-palestrina'], 'Sanctus majestoso ao Rei e Senhor do Universo.'),
       'Cordeiro de Deus': S('cordeiro-de-deus-missal', ['cordeiro-de-deus-sol-maior'], 'O Cordeiro no trono é o nosso Rei e Pastor.'),
-      Comunhão: S('vejam-eu-andei-pelas-vilas', ['eu-quisera-jesus-adorado'], 'Comunhão com o Rei que se faz servo e alimento dos pequeninos.'),
+      Comunhão: S('vejam-eu-andei-pelas-vilas', ['eu-quisera-jesus-adorado'], 'Comunhão com o Rei que se faz servo e testemunha da Verdade (Jo 18).'),
       Final: S('te-deum-a-vos-o-deus-louvamos', ['ide-pelo-mundo-anunciai-o-evangelho'], 'Hino Te Deum encerrando o Ano Litúrgico sob o senhorio de Cristo.')
     },
     aparecida: {
@@ -608,14 +840,14 @@ window.SantaCifra = window.SantaCifra || {};
       Glória: S('gloria-a-deus-nas-alturas-cnbb', ['gloria-a-deus-nos-altos-ceus-cnbb'], 'Glória solene da Padroeira do Brasil.'),
       Salmo: S('cantico-de-maria-magnificat-pe-zezinho', ['irma-miria-t-kolling-salmo-responsorial-23-24'], 'Cântico de louvor com Maria pela graça derramada sobre o povo.'),
       'Aclamação ao Evangelho': S('frei-fabreti-aleluia-disse-a-mae-de-jesus-aos-serventes', ['reginaldo-veloso-aleluia-eis-a-serva-do-senhor'], 'Texto exato das Bodas de Caná (Jo 2, 5): “Fazei tudo o que Ele vos disser!”.'),
-      Ofertório: S('na-festa-de-um-casamento-pe-ney-brasil', ['ofertas-singelas-pao-e-vinho'], 'Alusão às talhas de Caná onde Cristo transforma a água no vinho novo da Eucaristia.'),
+      Ofertório: S('ofertas-singelas-pao-e-vinho', ['recebe-me-senhor-comunidade-obra-de-maria'], 'Apresentação do pão e do vinho unidos às talhas das Bodas de Caná.'),
       Santo: S('santo-senhor-deus-do-universo', ['santo-solene-em-sol'], 'Sanctus solene da Solenidade Mariana.'),
       'Cordeiro de Deus': S('cordeiro-de-deus-sol-maior', ['cordeiro-de-deus-missal'], 'Agnus Dei solene da festa da Padroeira.'),
-      Comunhão: S('jose-acacio-santana-senhora-mae-da-vida-comunhao', ['o-pao-da-vida-a-comunhao'], 'Comunhão celebrando Jesus, Pão da Vida, dado ao mundo por Maria.'),
+      Comunhão: S('na-festa-de-um-casamento-pe-ney-brasil', ['jose-acacio-santana-senhora-mae-da-vida-comunhao'], 'Caná da Galileia e a Eucaristia: Cristo dá o vinho novo do Reino por intercessão de Maria.'),
       Final: S('dai-nos-a-bencao-o-mae-querida-aparecida', ['mae-do-ceu-morena-pe-zezinho', 'a-escolhida-uma-entre-todas'], 'Hino tradicional de encerramento da Solenidade de Nossa Senhora Aparecida.')
     },
     'imaculada-conceicao': {
-      Entrada: S('imaculada-maria-de-deus', ['da-cepa-brotou-a-rama'], 'Canto oficial contemplando Maria preservada sem mancha para gerar o Salvador.'),
+      Entrada: S('da-cepa-brotou-a-rama', ['toda-a-terra-te-exalta'], 'Abertura no Advento contemplando Maria, flor pura da raiz de Jessé.'),
       'Ato Penitencial': S('senhor-que-viestes-salvar', ['eu-confesso-a-deus-e-a-vos-irmaos'], 'Rito penitencial na Solenidade mariana do Advento.'),
       Glória: S('gloria-a-deus-nas-alturas-cnbb', ['gloria-a-deus-nos-altos-ceus-cnbb'], 'Por ser Solenidade, canta-se o Glória mesmo dentro do Tempo do Advento.'),
       Salmo: S('cantico-de-maria-magnificat-pe-zezinho', ['hoje-nasceu-para-nos-o-salvador-salmo-95'], 'Exultação da cheia de graça diante das maravilhas do Senhor.'),
@@ -624,7 +856,7 @@ window.SantaCifra = window.SantaCifra || {};
       Santo: S('santo-senhor-deus-do-universo', ['santo-solene-em-sol'], 'Sanctus da Solenidade da Imaculada Conceição.'),
       'Cordeiro de Deus': S('cordeiro-de-deus-sol-maior', ['cordeiro-de-deus-missal'], 'Cordeiro de Deus nascido da Virgem Imaculada.'),
       Comunhão: S('jose-acacio-santana-senhora-mae-da-vida-comunhao', ['como-o-sol-nasce-da-aurora-advento-cnbb'], 'Maria, aurora da salvação, conduz à comunhão com Cristo.'),
-      Final: S('a-escolhida-uma-entre-todas', ['sub-tuum-praesidium-a-vossa-protecao-recorremos', 'santa-mae-maria-nessa-travessia'], 'Louvor àquela que Deus escolheu para ser a Mãe do Salvador.')
+      Final: S('imaculada-maria-de-deus', ['a-escolhida-uma-entre-todas', 'sub-tuum-praesidium-a-vossa-protecao-recorremos'], 'Hino oficial contemplando Maria preservada sem mancha para gerar o Salvador.')
     },
     assuncao: {
       Entrada: S('imaculada-maria-de-deus', ['toda-a-terra-te-exalta'], 'Abertura festiva contemplando a Virgem elevada em corpo e alma à glória.'),
@@ -637,16 +869,44 @@ window.SantaCifra = window.SantaCifra || {};
       Comunhão: S('estrangeiro-aqui-comunidade-shalom', ['jose-acacio-santana-senhora-mae-da-vida-comunhao'], 'O céu é o nosso lugar: comunhão que antecipa a glória eterna.'),
       Final: S('salve-rainha-mae-de-misericordia', ['santa-mae-maria-nessa-travessia'], 'Saudação à Rainha do Céu elevada junto ao Rei.')
     },
+    'natividade-maria': {
+      Entrada: S('a-escolhida-uma-entre-todas', ['toda-a-terra-te-exalta'], 'Celebração da Natividade da Virgem Maria, aurora da nossa salvação.'),
+      Glória: S('gloria-a-deus-nas-alturas-cnbb', ['gloria-eliana-ribeiro-liturgico'], 'Glória festivo da Festa da Natividade de Nossa Senhora.'),
+      Salmo: S('cantico-de-maria-magnificat-pe-zezinho', ['irma-miria-t-kolling-salmo-responsorial-23-24'], 'Louvor com Maria pelas maravilhas que Deus realiza desde Belém.'),
+      'Aclamação ao Evangelho': S('reginaldo-veloso-aleluia-eis-a-serva-do-senhor', ['aleluia-como-o-pai-me-amou'], 'Ditoso o nascimento da Virgem Maria da descendência de Davi.'),
+      Ofertório: S('ofertas-singelas-pao-e-vinho', ['minha-oferta-comunidade-doce-mae-de-deus'], 'Oferta simples e confiante junto ao nascimento de Maria.'),
+      Comunhão: S('jose-acacio-santana-senhora-mae-da-vida-comunhao', ['verbum-panis-ministerio-amor-e-adoracao'], 'Comunhão com Jesus nascido da Virgem Maria (Mt 1, 16).'),
+      Final: S('santa-mae-maria-nessa-travessia', ['com-minha-mae-estarei-tradicional'], 'Despedida sob o manto maternal de Nossa Senhora.')
+    },
+    guadalupe: {
+      Entrada: S('da-cepa-brotou-a-rama', ['toda-a-terra-te-exalta'], 'Abertura no Advento acolhendo a Virgem de Guadalupe, Mãe e Padroeira da América.'),
+      Glória: S('gloria-a-deus-nas-alturas-cnbb', ['gloria-eliana-ribeiro-liturgico'], 'Glória festivo da Festa de Nossa Senhora de Guadalupe.'),
+      Salmo: S('cantico-de-maria-magnificat-pe-zezinho', [], 'Exultação da Mãe do Senhor que visita os pequenos e humildes (Lc 1, 39-47).'),
+      'Aclamação ao Evangelho': S('reginaldo-veloso-aleluia-eis-a-serva-do-senhor', ['aleluia-como-o-pai-me-amou'], 'Como mereço que a Mãe do meu Senhor venha visitar-me?'),
+      Ofertório: S('minha-oferta-comunidade-doce-mae-de-deus', ['ofertas-singelas-pao-e-vinho'], 'Flores e ofertas do povo simples entregues ao Pai com Maria.'),
+      Comunhão: S('jose-acacio-santana-senhora-mae-da-vida-comunhao', ['como-o-sol-nasce-da-aurora-advento-cnbb'], 'Comunhão com o Filho que Maria traz no ventre e oferece aos humildes.'),
+      Final: S('mae-do-ceu-morena-pe-zezinho', ['a-escolhida-uma-entre-todas'], 'Hino à Mãe do Céu Morena, presença terna junto ao povo latino-americano.')
+    },
+    'exaltacao-cruz': {
+      Entrada: S('toda-a-terra-te-exalta', ['senhor-quem-entrara-no-santuario'], 'Entrada solene contemplando a glória salvadora da Santa Cruz.'),
+      Glória: S('gloria-a-deus-nas-alturas-cnbb', ['gloria-a-deus-nos-altos-ceus-cnbb'], 'Hino de glória na Festa da Exaltação da Santa Cruz.'),
+      Salmo: S('fraternidade-arca-de-maria-salmo-77-o-senhor-deu-a-comer-o-pao-do-ceu', [], 'Salmo 77 (78) oficial da Exaltação da Santa Cruz: Não esqueçais as grandes obras do Senhor!'),
+      'Aclamação ao Evangelho': S('aleluia-como-o-pai-me-amou', ['frei-telles-ramon-o-de-m-cantai-ao-senhor-aleluia'], 'Nós vos adoramos, ó Cristo, e vos bendizemos, porque pela vossa cruz remistes o mundo!'),
+      Ofertório: S('coral-palestrina-nossa-gloria-e-a-cruz', ['bendito-sejais-senhor-deus-do-universo'], 'Glória na Cruz do Senhor: o sacrifício de Cristo torna-se oferta de vida eterna.'),
+      Santo: S('santo-dos-anjos-dm', ['santo-senhor-deus-do-universo'], 'Sanctus solene da Festa da Exaltação da Santa Cruz.'),
+      Comunhão: S('quem-nos-separara-chi-ci-separera-marco-frisina', ['santa-cruz-banda-arkanjos'], 'Quem nos separará do amor de Cristo manifestado na Cruz? (Rm 8 / Jo 3, 16).'),
+      Final: S('tu-es-a-razao-da-jornada-jose-acacio-santana', ['ide-pelo-mundo-anunciai-o-evangelho'], 'Seguir no mundo a luz da Cruz que venceu a morte.')
+    },
     'todos-santos': {
       Entrada: S('alegrai-vos-sempre-no-senhor-todos-os-santos', ['toda-a-terra-te-exalta'], 'Antífona oficial da Solenidade de Todos os Santos (1º de Novembro).'),
       'Ato Penitencial': S('senhor-que-viestes-salvar', ['kyrie-eleison-senhor-que-viestes-salvar-palestrina'], 'Súplica pela santidade junto à Igreja celeste.'),
       Glória: S('gloria-a-deus-nas-alturas-cnbb', ['gloria-a-deus-nos-altos-ceus-cnbb'], 'Hino de glória unido à multidão dos santos no céu (Ap 7).'),
-      Salmo: S('irma-miria-t-kolling-salmo-responsorial-23-24', ['salmo-22-o-senhor-e-o-pastor-que-me-conduz-pe-jose-weber'], 'Salmo 23 (24) oficial de Todos os Santos: É assim a geração dos que procuram o Senhor!'),
+      Salmo: S('irma-miria-t-kolling-salmo-responsorial-23-24', [], 'Salmo 23 (24) oficial de Todos os Santos: É assim a geração dos que procuram o Senhor!'),
       'Aclamação ao Evangelho': S('aleluia-quando-estamos-unidos', ['aleluia-como-o-pai-me-amou'], 'Acolhida ao Sermão das Bem-Aventuranças (Mt 5, 1-12).'),
-      Ofertório: S('sao-muito-felizes-pe-lindberg-pires', ['bendito-sejais-senhor-deus-do-universo'], 'Bem-aventuranças e oferta da vida rumo à santidade.'),
-      Santo: S('santo-dos-anjos-ze-vicente', ['santo-santo-senhor-deus-do-universo-coral-palestrina'], 'Santo proclamado em comunhão com todos os anjos e santos.'),
+      Ofertório: S('bendito-sejais-senhor-deus-do-universo', ['coral-palestrina-a-vos-senhor-apresentamos-oferendas'], 'Ofertório em comunhão com a multidão dos santos diante do Cordeiro.'),
+      Santo: S('santo-dos-anjos-dm', ['santo-santo-senhor-deus-do-universo-coral-palestrina'], 'Santo proclamado em comunhão com todos os anjos e santos.'),
       'Cordeiro de Deus': S('cordeiro-de-deus-missal', ['cordeiro-de-deus-sol-maior'], 'Felizes os convidados à ceia do Cordeiro!'),
-      Comunhão: S('estrangeiro-aqui-comunidade-shalom', ['sao-muito-felizes-pe-lindberg-pires'], 'Comunhão com os santos na peregrinação para a pátria celeste.'),
+      Comunhão: S('sao-muito-felizes-pe-lindberg-pires', ['estrangeiro-aqui-comunidade-shalom'], 'As Bem-Aventuranças cantadas na comunhão (Mt 5, 1-12) com toda a Igreja celeste.'),
       Final: S('te-deum-a-vos-o-deus-louvamos', ['cidadao-do-infinito-pe-zezinho'], 'Louvor de toda a Igreja triunfante e peregrina.')
     },
     finados: {
@@ -658,7 +918,7 @@ window.SantaCifra = window.SantaCifra || {};
       Santo: S('santo-dos-anjos-dm', ['santo-senhor-deus-do-universo'], 'Sanctus em tom sereno na esperança da vida eterna.'),
       'Cordeiro de Deus': S('cordeiro-de-deus-em-mi-menor-quaresma', ['cordeiro-de-deus-missal'], 'Cordeiro de Deus, concedei-lhes o descanso eterno.'),
       Comunhão: S('estrangeiro-aqui-comunidade-shalom', ['pelos-prados-e-campinas-verdejantes'], 'Quem come deste Pão ressuscitará no último dia: o céu é o nosso lugar.'),
-      Final: S('um-certo-dia-a-beira-mar-versao-completa-pe-zezinho', ['estrangeiro-aqui-comunidade-shalom'], 'Consolo e esperança serena na ressurreição futura.')
+      Final: S('um-certo-dia-a-beira-mar-versao-completa-pe-zezinho', ['cidadao-do-infinito-pe-zezinho'], 'Consolo e esperança serena na ressurreição futura.')
     },
     'sao-jose': {
       Entrada: S('senhor-quem-entrara-no-santuario', ['tenda-do-senhor-pe-joaozinho'], 'Hino ao justo e fiel servidor na casa de Deus.'),
@@ -668,7 +928,7 @@ window.SantaCifra = window.SantaCifra || {};
       Ofertório: S('minha-vida-tem-sentido-pe-zezinho', ['sabes-senhor-o-que-temos'], 'O trabalho humilde e silencioso de José transformado em oferta.'),
       Santo: S('santo-senhor-deus-do-universo', ['santo-dos-anjos-dm'], 'Sanctus da Solenidade de São José.'),
       Comunhão: S('conheco-um-coracao-pe-joaozinho', ['minha-familia-no-altar-pe-marcos-rogerio'], 'Comunhão na humildade e confiança de José, esposo de Maria.'),
-      Final: S('com-minha-mae-estarei-tradicional', ['forca-de-paz-padre-zezinho'], 'Despedida sob a guarda de São José, padroeiro da Igreja.')
+      Final: S('forca-de-paz-padre-zezinho', ['tu-es-a-razao-da-jornada-jose-acacio-santana'], 'Despedida sob a guarda de São José, padroeiro da Igreja.')
     },
     anunciacao: {
       Entrada: S('eis-me-aqui-senhor-aqui-estou', ['eis-me-aqui-marco-frisina'], 'O Sim de Cristo e de Maria: Eis que venho para fazer a vossa vontade!'),
@@ -680,9 +940,9 @@ window.SantaCifra = window.SantaCifra || {};
       Final: S('maria-do-sim-pe-evaldo-cesar', ['a-escolhida-uma-entre-todas'], 'Maria do Sim ensinando a Igreja a acolher a Palavra.')
     },
     'sao-pedro-paulo': {
-      Entrada: S('povo-de-reis-assembleia-santa-lucien-deiss', ['somos-igreja-comunidade-catolica-palavra-viva'], 'Celebração das colunas apostólicas da Igreja.'),
+      Entrada: S('povo-de-reis-assembleia-santa-lucien-deiss', ['o-profeta-comunidade-recado'], 'Celebração das colunas apostólicas da Igreja.'),
       Glória: S('gloria-a-deus-nas-alturas-cnbb', ['gloria-eliana-ribeiro-liturgico'], 'Glória solene dos Santos Apóstolos Pedro e Paulo.'),
-      Salmo: S('provai-e-vede-quao-suave-salmo-33', ['salmo-18-a-vossa-palavra-senhor'], 'Salmo 33 oficial da Solenidade: De todos os temores me livrou o Senhor!'),
+      Salmo: S('provai-e-vede-quao-suave-salmo-33', ['a-vossa-palavra-senhor-salmo-18'], 'Salmo 33 oficial da Solenidade: De todos os temores me livrou o Senhor!'),
       'Aclamação ao Evangelho': S('frei-fabreti-aleluia-tu-es-pedro', ['aleluia-como-o-pai-me-amou'], 'Texto exato do Evangelho (Mt 16, 18): Tu és Pedro, e sobre esta pedra edificarei a Igreja!'),
       Ofertório: S('eis-me-aqui-senhor-comunidade-shalom', ['sabes-senhor-o-que-temos'], 'Entrega apostólica até o testemunho fiel.'),
       Comunhão: S('vejam-eu-andei-pelas-vilas', ['pelos-prados-e-campinas-verdejantes'], 'Comunhão dos pastores e anunciadores do Evangelho.'),
@@ -691,10 +951,26 @@ window.SantaCifra = window.SantaCifra || {};
     'sao-francisco': {
       Entrada: S('cantiga-por-sao-francisco-pe-zezinho', ['povo-de-reis-assembleia-santa-lucien-deiss'], 'Hino franciscano celebrando a pobreza, alegria e fraternidade.'),
       Salmo: S('salmo-22-o-senhor-e-o-pastor-que-me-conduz-pe-jose-weber', ['o-senhor-e-meu-pastor-salmo-23'], 'Confiança filial de São Francisco no Pai providente.'),
-      'Aclamação ao Evangelho': S('aleluia-quando-estamos-unidos', ['aleluia-como-o-pai-me-amou'], 'Louvor ao Pai que revela seus segredos aos pequeninos (Mt 11, 25).'),
+      'Aclamação ao Evangelho': S('frei-fabreti-aleluia-tomai-sobre-vos', ['aleluia-quando-estamos-unidos'], 'Aprendei de mim, que sou manso e humilde de coração (Evangelho de São Francisco, Mt 11, 25-30).'),
       Ofertório: S('ofertas-singelas-pao-e-vinho', ['de-maos-estendidas-ofertamos-waldeci-farias'], 'Simplicidade franciscana na apresentação dos dons.'),
       Comunhão: S('cristo-quero-ser-instrumento-oracao-sao-francisco', ['o-pao-da-vida-a-comunhao'], 'Oração de São Francisco: Senhor, fazei-me instrumento de vossa paz!'),
       Final: S('um-certo-dia-a-beira-mar-versao-completa-pe-zezinho', ['forca-de-paz-padre-zezinho'], 'Semente de paz e fraternidade no espírito de Assis.')
+    },
+    'sao-martinho': {
+      Entrada: S('alegria-de-servir-pe-delair-cuerva', ['toda-a-terra-te-exalta'], 'Abertura celebrando a caridade pastoral de São Martinho, bispo de Tours.'),
+      Salmo: S('provai-e-vede-quao-suave-salmo-33', [], 'Salmo 33 oficial de São Martinho: Bendirei o Senhor em todo tempo!'),
+      'Aclamação ao Evangelho': S('aleluia-quando-estamos-unidos', ['aleluia-como-o-pai-me-amou'], 'Acolhida ao Evangelho da caridade fraterna (Mt 25).'),
+      Ofertório: S('amar-e-doar-se-pe-zezinho', ['onde-ha-caridade-e-amor-ubi-caritas-lava-pes'], 'Partilha generosa lembrando o manto dividido com o pobre.'),
+      Comunhão: S('cristo-quero-ser-instrumento-oracao-sao-francisco', ['onde-reina-o-amor-ubi-caritas-taize'], 'Comunhão com Cristo que se deixa servir nos pobres e peregrinos.'),
+      Final: S('forca-de-paz-padre-zezinho', ['devo-anunciar-as-cidades-dom-carlos-alberto-navarro'], 'Missão pastoral de serviço aos pequenos.')
+    },
+    'santa-cecilia': {
+      Entrada: S('toda-a-terra-te-exalta', ['senhor-quem-entrara-no-santuario'], 'Festa da Padroeira dos Músicos: toda a terra canta louvores ao Senhor.'),
+      Salmo: S('irma-miria-t-kolling-salmo-responsorial-23-24', [], 'Salmo de entrada triunfal da noiva fiel ao encontro do Rei.'),
+      'Aclamação ao Evangelho': S('frei-telles-ramon-o-de-m-cantai-ao-senhor-aleluia', ['aleluia-a-minha-alma-abrirei'], 'Cantai de todo o coração salmos, hinos e cânticos espirituais (Ef 5, 19).'),
+      Ofertório: S('venho-senhor-minha-vida-oferecer', ['ofertas-singelas-pao-e-vinho'], 'Consagração do canto litúrgico e dos talentos no altar.'),
+      Comunhão: S('verbum-panis-ministerio-amor-e-adoracao', ['o-pao-da-vida-a-comunhao'], 'Adoração serena diante do Esposo com a lâmpada acesa da fé.'),
+      Final: S('rosto-de-cristo-como-sao-belos-pe-zezinho', ['sim-eu-quero-que-a-luz-de-deus'], 'Testemunho fiel de quem faz da vida um cântico a Deus.')
     },
     transfiguracao: {
       Entrada: S('toda-a-terra-te-exalta', ['senhor-quem-entrara-no-santuario'], 'Contemplação da glória de Deus no monte santo.'),
@@ -713,42 +989,249 @@ window.SantaCifra = window.SantaCifra || {};
       Ofertório: S('eis-me-aqui-senhor-comunidade-shalom', ['sabes-senhor-o-que-temos'], 'Disponibilidade do Precursor: é preciso que Ele cresça e eu diminua.'),
       Comunhão: S('vocacao-se-ouvires-a-voz-do-vento-pe-zezinho', ['vejam-eu-andei-pelas-vilas'], 'Comunhão dos chamados a preparar os caminhos do Senhor.'),
       Final: S('anunciai-pelo-mundo-pe-jose-candido', ['ide-pelo-mundo-anunciai-o-evangelho'], 'Testemunho corajoso da verdade e da luz.')
+    },
+    // ADVENTO (Domingos 1 a 4)
+    'advento-1': {
+      Entrada: S('maranatha-vem-senhor-jesus-advento', ['senhor-vem-salvar-teu-povo-advento'], 'Clamor de abertura do Ano Litúrgico: Maranathá, vem, Senhor Jesus!'),
+      'Ato Penitencial': S('senhor-que-viestes-salvar', ['senhor-tende-piedade-de-nos-simples'], 'Vigilância e conversão para acolher o Senhor que vem.'),
+      'Aclamação ao Evangelho': S('aleluia-como-o-pai-me-amou', ['aleluia-a-minha-alma-abrirei'], 'Aclamação ao Evangelho da vigilância no Advento.'),
+      Ofertório: S('estar-em-tuas-maos-o-pai', ['sabes-senhor-o-que-temos'], 'Entrega vigilante à espera do Reino definitivo.'),
+      Santo: S('bendito-o-que-vem-em-nome-do-senhor-pe-lucas', ['santo-senhor-deus-do-universo'], 'Bendito o que vem em nome do Senhor! — próprio do Advento.'),
+      Comunhão: S('como-o-sol-nasce-da-aurora-advento-cnbb', ['o-pao-da-vida-a-comunhao'], 'Como o sol nasce da aurora, Cristo visita seu povo na Eucaristia.'),
+      Final: S('um-certo-dia-a-beira-mar-versao-completa-pe-zezinho', ['cidadao-do-infinito-pe-zezinho'], 'Vigilância serena e esperança ativa na vinda do Senhor.')
+    },
+    'advento-2': {
+      Entrada: S('da-cepa-brotou-a-rama', ['o-senhor-esta-para-chegar-padre-silvio-milanez'], 'Voz de Isaías e João Batista preparando os caminhos do Senhor.'),
+      'Ato Penitencial': S('senhor-tende-piedade-de-nos-simples', ['perdao-senhor-tantos-erros-cometi'], 'Conversão sincera para aplainar as veredas do Salvador.'),
+      'Aclamação ao Evangelho': S('frei-fabreti-aleluia-convertei-vos-e-crede-no-evangelho', ['palavra-de-salvacao-pe-zezinho'], 'Preparai o caminho do Senhor: toda criatura verá a salvação!'),
+      Ofertório: S('de-maos-estendidas-ofertamos-waldeci-farias', ['ofertas-singelas-pao-e-vinho'], 'Frutos de justiça e paz apresentados no altar do Advento.'),
+      Santo: S('bendito-o-que-vem-em-nome-do-senhor-pe-lucas', ['santo-senhor-deus-do-universo'], 'Sanctus do Advento.'),
+      Comunhão: S('pelos-prados-e-campinas-verdejantes', ['como-o-sol-nasce-da-aurora-advento-cnbb'], 'O Pastor prometido por Isaías 40 reúne e alimenta suas ovelhas.'),
+      Final: S('sim-eu-quero-que-a-luz-de-deus', ['forca-de-paz-padre-zezinho'], 'Compromisso de preparar no mundo caminhos de justiça e paz.')
+    },
+    'advento-3': {
+      Entrada: S('de-alegria-vibrei-no-senhor', ['o-senhor-esta-para-chegar-padre-silvio-milanez'], 'Domingo Gaudete: exultação porque o Senhor está bem perto!'),
+      'Ato Penitencial': S('senhor-que-viestes-salvar', ['senhor-tende-piedade-de-nos-simples'], 'Coração purificado e alegre à espera do Salvador.'),
+      'Aclamação ao Evangelho': S('aleluia-alegria-minha-gente-irma-custodia', ['aleluia-como-o-pai-me-amou'], 'Alegria do Evangelho anunciado aos pobres no 3º Domingo do Advento.'),
+      Ofertório: S('ofertas-singelas-pao-e-vinho', ['amar-e-doar-se-pe-zezinho'], 'Partilha concreta (Lc 3) que antecipa o Reino de justiça.'),
+      Santo: S('bendito-o-que-vem-em-nome-do-senhor-pe-lucas', ['santo-solene-em-sol'], 'Sanctus alegre do Domingo Gaudete.'),
+      Comunhão: S('ir-miria-kolling-os-olhos-jamais-contemplaram', ['o-pao-da-vida-a-comunhao'], 'Alegrai-vos sempre no Senhor: Ele vem e habita entre nós!'),
+      Final: S('rosto-de-cristo-como-sao-belos-pe-zezinho', ['cidadao-do-infinito-pe-zezinho'], 'Como são belos os pés de quem anuncia a boa-nova da alegria!')
+    },
+    'advento-4': {
+      Entrada: S('da-cepa-brotou-a-rama-advento-natal', ['maranatha-vem-senhor-jesus-advento'], 'Semana derradeira do Advento: Emanuel se aproxima no seio de Maria.'),
+      'Ato Penitencial': S('senhor-que-viestes-salvar', ['eu-confesso-a-deus-e-a-vos-irmaos'], 'Ato penitencial em espírito de humilde acolhida com Maria e José.'),
+      'Aclamação ao Evangelho': S('reginaldo-veloso-aleluia-eis-a-serva-do-senhor', ['aleluia-como-o-pai-me-amou'], 'Eis a serva do Senhor: acolhendo o Evangelho da Encarnação (Mt 1 / Lc 1).'),
+      Ofertório: S('minha-oferta-comunidade-doce-mae-de-deus', ['ofertas-singelas-pao-e-vinho'], 'Unimos nossa oferta ao Sim generoso de Maria e José.'),
+      Santo: S('bendito-o-que-vem-em-nome-do-senhor-pe-lucas', ['santo-senhor-deus-do-universo'], 'Bendito o que vem no nome do Senhor!'),
+      Comunhão: S('jose-acacio-santana-senhora-mae-da-vida-comunhao', ['como-o-sol-nasce-da-aurora-advento-cnbb'], 'Bendito é o fruto do teu ventre, Jesus Pão da Vida.'),
+      Final: S('maria-do-sim-pe-evaldo-cesar', ['a-escolhida-uma-entre-todas'], 'Maria do Sim conduzindo a Igreja às portas do Natal.')
+    },
+    // TEMPO COMUM — DOMINGOS EMBLEMÁTICOS (específicos por ciclo A / B / C)
+    'comum-2-B': {
+      Entrada: S('mestre-onde-moras-coral-palestrina', ['senhor-quem-entrara-no-santuario'], 'Evangelho exato do 2º Domingo B (Jo 1, 35-42): Mestre, onde moras? Vinde e vede!'),
+      Salmo: S('marco-frisina-salmo-39-eis-me-aqui', [], 'Salmo 39 oficial: Eis que venho fazer, com prazer, a vossa vontade!'),
+      'Aclamação ao Evangelho': S('aleluia-a-minha-alma-abrirei', ['palavra-de-salvacao-pe-zezinho'], 'Fala, Senhor, que o teu servo escuta (1Sm 3)!'),
+      Ofertório: S('eis-me-aqui-senhor-comunidade-shalom', ['sabes-senhor-o-que-temos'], 'Disponibilidade vocacional para seguir o Cordeiro de Deus.'),
+      Comunhão: S('vocacao-se-ouvires-a-voz-do-vento-pe-zezinho', ['vejam-eu-andei-pelas-vilas'], 'Chamado discipular a permanecer com Jesus na Eucaristia.'),
+      Final: S('tu-es-a-razao-da-jornada-jose-acacio-santana', ['ir-miria-kolling-quero-ouvir-teu-apelo'], 'Resposta perseverante ao encontro com o Mestre.')
+    },
+    'comum-2-C': {
+      Entrada: S('obra-nova-cristo-quer-fazer-vida-reluz', ['toda-a-terra-te-exalta'], 'Bodas de Caná: o Senhor inaugura o vinho novo do Reino com Maria.'),
+      'Aclamação ao Evangelho': S('frei-fabreti-aleluia-disse-a-mae-de-jesus-aos-serventes', ['aleluia-como-o-pai-me-amou'], 'Texto exato de Jo 2, 5: Disse a Mãe de Jesus aos serventes: Fazei tudo o que Ele disser!'),
+      Ofertório: S('ofertas-singelas-pao-e-vinho', ['a-mesa-santa-que-preparamos-ofertorio'], 'Apresentação do vinho e do pão na festa da Nova Aliança.'),
+      Comunhão: S('na-festa-de-um-casamento-pe-ney-brasil', ['o-pao-da-vida-a-comunhao'], 'Canto das Bodas de Caná contemplando a glória de Jesus na Eucaristia.'),
+      Final: S('a-escolhida-uma-entre-todas', ['com-minha-mae-estarei-tradicional'], 'Gratidão a Maria, atenta às nossas necessidades junto ao Filho.')
+    },
+    'comum-3-B': {
+      Entrada: S('eis-me-aqui-marco-frisina', ['alegria-de-servir-pe-delair-cuerva'], 'Chamado dos primeiros apóstolos às margens do mar da Galileia (Mc 1).'),
+      Salmo: S('a-vos-o-meu-senhor-salmo-24', [], 'Salmo 24 oficial (Ano B): Mostrai-me, ó Senhor, vossos caminhos!'),
+      'Aclamação ao Evangelho': S('frei-fabreti-aleluia-convertei-vos-e-crede-no-evangelho', ['aleluia-como-o-pai-me-amou'], 'Texto exato de Mc 1, 15: Convertei-vos e crede no Evangelho!'),
+      Ofertório: S('sabes-senhor-o-que-temos', ['venho-senhor-minha-vida-oferecer'], 'Deixando redes e barcos, entregamos o que somos no altar.'),
+      Comunhão: S('vejam-eu-andei-pelas-vilas', ['invade-minh-alma-walmir-alencar-vida-reluz'], 'Segui-me e Eu vos farei pescadores de homens!'),
+      Final: S('um-certo-dia-a-beira-mar-versao-completa-pe-zezinho', ['devo-anunciar-as-cidades-dom-carlos-alberto-navarro'], 'Caminhada alegre no seguimento de Cristo à beira-mar.')
+    },
+    'comum-8-A': {
+      Entrada: S('estou-pensando-em-deus-pe-zezinho', ['toda-a-terra-te-exalta'], 'Abandono filial na Providência do Pai (Mt 6, 24-34).'),
+      Salmo: S('emanuel-stenio-salmo-61-so-em-deus-a-minha-alma-tem-repouso-so-ele-e-meu-rochedo-e-salvacao', [], 'Salmo 61 oficial (Ano A): Só em Deus a minha alma tem repouso!'),
+      'Aclamação ao Evangelho': S('buscai-primeiro-o-reino-de-deus', ['aleluia-como-o-pai-me-amou'], 'Texto exato do Evangelho (Mt 6, 33): Buscai primeiro o Reino de Deus!'),
+      Ofertório: S('estar-em-tuas-maos-o-pai', ['meu-coracao-e-para-ti-senhor'], 'Confiança total nas mãos do Pai que cuida dos lírios e dos filhos.'),
+      Comunhão: S('pelos-prados-e-campinas-verdejantes', ['o-pao-da-vida-a-comunhao'], 'Repouso sereno junto ao Senhor que supre toda necessidade.'),
+      Final: S('cidadao-do-infinito-pe-zezinho', ['forca-de-paz-padre-zezinho'], 'Confiança e paz de quem coloca o Reino de Deus em primeiro lugar.')
+    },
+    'comum-14-A': {
+      Entrada: S('senhor-em-tua-presenca-pe-wallison-rodrigues', ['toda-a-terra-te-exalta'], 'Abertura acolhendo o convite do Senhor manso e humilde aos cansados.'),
+      'Aclamação ao Evangelho': S('frei-fabreti-aleluia-tomai-sobre-vos', ['aleluia-como-o-pai-me-amou'], 'Texto exato de Mt 11, 29: Tomai sobre vós o meu jugo e aprendei de mim!'),
+      Ofertório: S('estar-em-tuas-maos-o-pai', ['um-coracao-para-amar-ofertorio'], 'Entregamos nossos cansaços e trabalhos no altar de Cristo.'),
+      Comunhão: S('conheco-um-coracao-pe-joaozinho', ['barco-a-vela-eliana-ribeiro'], 'Descanso no coração manso e humilde de Jesus (Mt 11, 25-30).'),
+      Final: S('forca-de-paz-padre-zezinho', ['um-certo-dia-a-beira-mar-versao-completa-pe-zezinho'], 'Paz e leveza do jugo de Cristo no serviço cotidiano.')
+    },
+    'comum-15-A': {
+      Entrada: S('toda-a-terra-te-exalta', ['alegria-de-servir-pe-delair-cuerva'], 'A Palavra de Deus desce como chuva fecunda sobre a assembleia.'),
+      'Aclamação ao Evangelho': S('semeadores-da-palavra-sementes-do-verbo', ['palavra-de-salvacao-pe-zezinho'], 'Texto exato da Parábola do Semeador (Mt 13, 1-23): a semente é a Palavra!'),
+      Ofertório: S('toda-semente-e-um-anseio-de-frutificar-ofertorio', ['as-sementes-que-me-deste-coral-palestrina'], 'As sementes da vida e dos frutos trazidas ao altar do Semeador.'),
+      Comunhão: S('ir-miria-kolling-os-olhos-jamais-contemplaram', ['ir-miria-kolling-a-forca-da-eucaristia'], 'Terra boa irrigada pelo Pão da Vida para produzir cem por um.'),
+      Final: S('devo-anunciar-as-cidades-dom-carlos-alberto-navarro', ['sim-eu-quero-que-a-luz-de-deus'], 'Semeadores da Palavra enviados ao campo do mundo.')
+    },
+    'comum-17-B': {
+      Entrada: S('cantemos-a-jesus-sacramentado-tradicional', ['toda-a-terra-te-exalta'], 'Abertura contemplando o Senhor que sacia as multidões com o pão multiplicado (Jo 6).'),
+      'Aclamação ao Evangelho': S('marco-frisina-aleluia-eu-sou-o-pao-vivo', ['aleluia-como-o-pai-me-amou'], 'Abertura do capítulo eucarístico de São João (Jo 6, 1-15).'),
+      Ofertório: S('muitos-graos-de-trigo', ['a-mesa-santa-que-preparamos-ofertorio'], 'Cinco pães e dois peixes multiplicados nas mãos de Cristo.'),
+      Comunhão: S('o-pao-da-vida-a-comunhao', ['isto-e-o-meu-corpo-comunidade-obra-de-maria'], 'Todos comeram e ficaram saciados do Pão da Vida!'),
+      Final: S('ide-pelo-mundo-anunciai-o-evangelho', ['tu-es-a-razao-da-jornada-jose-acacio-santana'], 'Partilhar no mundo o pão da caridade e do Evangelho.')
+    },
+    'comum-18-B': {
+      Entrada: S('senhor-quem-entrara-no-santuario', ['toda-a-terra-te-exalta'], 'O povo procura o Senhor que dá o verdadeiro Pão do céu (Jo 6, 24-35).'),
+      Salmo: S('fraternidade-arca-de-maria-salmo-77-o-senhor-deu-a-comer-o-pao-do-ceu', [], 'Salmo 77 oficial (Ano B): O Senhor deu a comer o pão do céu!'),
+      'Aclamação ao Evangelho': S('marco-frisina-aleluia-eu-sou-o-pao-vivo', ['aleluia-como-o-pai-me-amou'], 'Eu sou o pão vivo descido do céu (Jo 6).'),
+      Ofertório: S('muitos-graos-de-trigo', ['ofertas-singelas-pao-e-vinho'], 'Trigo e uva reunidos para se tornarem alimento que não perece.'),
+      Comunhão: S('eis-que-sou-o-pao-da-vida-coral-palestrina', ['o-pao-da-vida-a-comunhao'], 'Eu sou o pão da vida! Quem vem a mim não terá mais fome!'),
+      Final: S('cidadao-do-infinito-pe-zezinho', ['forca-de-paz-padre-zezinho'], 'Sustentados pelo Pão do céu na peregrinação terrestre.')
+    },
+    'comum-19-B': {
+      Entrada: S('toda-a-terra-te-exalta', ['no-teu-altar-pai-eterno-pe-robson'], 'Levanta-te e come (1Rs 19): o Senhor fortalece nossa caminhada.'),
+      Salmo: S('provai-e-vede-quao-suave-salmo-33', [], 'Salmo 33 oficial (Ano B): Provai e vede quão suave é o Senhor!'),
+      'Aclamação ao Evangelho': S('marco-frisina-aleluia-eu-sou-o-pao-vivo', ['aleluia-como-o-pai-me-amou'], 'Quem comer deste pão viverá eternamente (Jo 6, 51)!'),
+      Ofertório: S('a-mesa-santa-que-preparamos-ofertorio', ['bendito-sejais-senhor-deus-do-universo'], 'Preparamos a mesa do pão que sustenta os peregrinos.'),
+      Comunhão: S('o-pao-da-vida-a-comunhao', ['verbum-panis-ministerio-amor-e-adoracao'], 'Comunhão com Jesus, Pão vivo que desceu do céu para a vida do mundo.'),
+      Final: S('tu-es-a-razao-da-jornada-jose-acacio-santana', ['ir-miria-kolling-quero-ouvir-teu-apelo'], 'Fortalecidos pelo alimento eucarístico para prosseguir a jornada.')
+    },
+    'comum-20-B': {
+      Entrada: S('senhor-em-tua-presenca-pe-wallison-rodrigues', ['toda-a-terra-te-exalta'], 'Vinde comer do meu pão e beber do vinho que preparei (Pr 9).'),
+      Salmo: S('provai-e-vede-quao-suave-salmo-33', [], 'Salmo 33 oficial (Ano B): Provai e vede quão suave é o Senhor!'),
+      'Aclamação ao Evangelho': S('marco-frisina-aleluia-eu-sou-o-pao-vivo', ['aleluia-como-o-pai-me-amou'], 'Quem come a minha carne e bebe o meu sangue permanece em mim (Jo 6, 56).'),
+      Ofertório: S('a-mesa-santa-que-preparamos-ofertorio', ['ofertas-singelas-pao-e-vinho'], 'Pão e vinho apresentados para o banquete da Sabedoria divina.'),
+      Comunhão: S('isto-e-o-meu-corpo-comunidade-obra-de-maria', ['corpo-sangue-alma-e-divindade-fraternidade-o-caminho'], 'Minha carne é verdadeira comida e meu sangue é verdadeira bebida (Jo 6, 55).'),
+      Final: S('rosto-de-cristo-como-sao-belos-pe-zezinho', ['ide-pelo-mundo-anunciai-o-evangelho'], 'Dando graças a Deus continuamente em nome de Cristo (Ef 5, 20).')
+    },
+    'comum-21-B': {
+      Entrada: S('povo-de-reis-assembleia-santa-lucien-deiss', ['toda-a-terra-te-exalta'], 'Como Josué e Pedro, a assembleia professa sua adesão fiel ao Senhor.'),
+      Salmo: S('provai-e-vede-quao-suave-salmo-33', [], 'Salmo 33 oficial (Ano B): Provai e vede quão suave é o Senhor!'),
+      'Aclamação ao Evangelho': S('tua-palavra-e-vida-comunidade-palavra-viva', ['palavra-de-salvacao-pe-zezinho'], 'Senhor, a quem iremos? Tu tens palavras de vida eterna (Jo 6, 68)!'),
+      Ofertório: S('a-minha-vida-e-do-mestre-pe-marcelo-rossi', ['eis-me-aqui-senhor-comunidade-shalom'], 'Quanto a mim e minha casa, serviremos ao Senhor (Js 24, 15)!'),
+      Comunhão: S('verbum-panis-ministerio-amor-e-adoracao', ['o-pao-da-vida-a-comunhao'], 'Tu és o Santo de Deus, Verbo feito Pão de vida eterna!'),
+      Final: S('ir-miria-kolling-quero-ouvir-teu-apelo', ['tu-es-a-razao-da-jornada-jose-acacio-santana'], 'Fidelidade de quem escolhe permanecer com Cristo.')
+    },
+    'comum-21-A': {
+      Entrada: S('povo-de-reis-assembleia-santa-lucien-deiss', ['senhor-quem-entrara-no-santuario'], 'Confissão de fé da Igreja edificada sobre a rocha apostólica (Mt 16).'),
+      'Aclamação ao Evangelho': S('frei-fabreti-aleluia-tu-es-pedro', ['aleluia-como-o-pai-me-amou'], 'Texto exato do Evangelho (Mt 16, 18): Tu és Pedro, e sobre esta pedra edificarei a Igreja!'),
+      Ofertório: S('eis-me-aqui-senhor-comunidade-shalom', ['sabes-senhor-o-que-temos'], 'Oferta da comunidade unida na fé de Pedro.'),
+      Comunhão: S('vejam-eu-andei-pelas-vilas', ['pelos-prados-e-campinas-verdejantes'], 'Comunhão com Cristo, Pastor e fundamento vivo da Igreja.'),
+      Final: S('anunciai-pelo-mundo-pe-jose-candido', ['ide-pelo-mundo-anunciai-o-evangelho'], 'Missão eclesial fortalecida contra as forças do mal.')
+    },
+    'comum-23-A': {
+      Entrada: S('alegria-de-servir-pe-delair-cuerva', ['toda-a-terra-te-exalta'], 'Onde dois ou três estão reunidos em meu nome, aí estou no meio deles!'),
+      'Aclamação ao Evangelho': S('aleluia-quando-estamos-unidos', ['aleluia-como-o-pai-me-amou'], 'Presença de Cristo na assembleia reunida na caridade fraterna (Mt 18, 20).'),
+      Ofertório: S('onde-ha-caridade-e-amor-ubi-caritas-lava-pes', ['amar-e-doar-se-pe-zezinho'], 'A ninguém devais coisa alguma a não ser o amor mútuo (Rm 13).'),
+      Comunhão: S('onde-reina-o-amor-ubi-caritas-taize', ['cristo-quero-ser-instrumento-oracao-sao-francisco'], 'Onde reina o amor e a caridade, Deus aí está presente.'),
+      Final: S('forca-de-paz-padre-zezinho', ['um-certo-dia-a-beira-mar-versao-completa-pe-zezinho'], 'Edificar a paz e a reconciliação na comunidade cristã.')
+    },
+    'comum-27-B': {
+      Entrada: S('tenda-do-senhor-pe-joaozinho', ['alegria-de-servir-pe-delair-cuerva'], 'A Igreja celebra o sacramento da aliança e a ternura de Jesus pelas crianças.'),
+      Salmo: S('comunidade-recado-salmo-127', [], 'Salmo 127 oficial (Ano B): O Senhor te abençoe de Sião cada dia de tua vida!'),
+      'Aclamação ao Evangelho': S('aleluia-quando-estamos-unidos', ['aleluia-como-o-pai-me-amou'], 'O que Deus uniu, o homem não separe (Mc 10, 9).'),
+      Ofertório: S('minha-familia-no-altar-pe-marcos-rogerio', ['um-coracao-para-amar-ofertorio'], 'Apresentação das famílias, dos esposos e das crianças no altar.'),
+      Comunhão: S('deus-e-amor-pe-zezinho', ['na-festa-de-um-casamento-pe-ney-brasil'], 'Comunhão com Aquele que abraça e abençoa as crianças e famílias.'),
+      Final: S('tu-es-a-razao-da-jornada-jose-acacio-santana', ['forca-de-paz-padre-zezinho'], 'Testemunho do amor fiel no lar e na Igreja.')
     }
   };
 
   // ---------------------------------------------------------------------------
-  // 5. INDEXAÇÃO TEMÁTICA E REGRAS DE COMPATIBILIDADE (342 CANTOS PARA A MISSA)
+  // 5. INDEXAÇÃO TEMÁTICA E REGRAS DE COMPATIBILIDADE (CANTOS PARA A MISSA)
   // ---------------------------------------------------------------------------
+  const MARIAN_TEXT_IDS = new Set([
+    'cantico-de-maria-magnificat-pe-zezinho',
+    'reginaldo-veloso-aleluia-eis-a-serva-do-senhor',
+    'frei-fabreti-aleluia-disse-a-mae-de-jesus-aos-serventes',
+    'jose-acacio-santana-senhora-mae-da-vida-comunhao',
+    'anjos-de-resgate-musicas-maria-da-eucaristia',
+    'ir-miria-kolling-glorifica-minha-alma-magnificat',
+    'a-escolhida-uma-entre-todas',
+    'dai-nos-a-bencao-o-mae-querida',
+    'dai-nos-a-bencao-o-mae-querida-aparecida',
+    'mae-do-ceu-morena-pe-zezinho',
+    'maria-da-minha-infancia-pe-marcelo-rossi',
+    'quem-e-esta-que-avanca-como-a-aurora-pe-marcelo',
+    'com-minha-mae-estarei-tradicional',
+    'santa-mae-maria-nessa-travessia',
+    'imaculada-maria-de-deus',
+    'salve-rainha-mae-de-misericordia',
+    'sub-tuum-praesidium-a-vossa-protecao-recorremos',
+    'mae-da-divina-graca-doce-mae-de-deus',
+    'passa-na-frente-maria-pe-rodrigo-natal',
+    'doce-coracao-de-maria-irma-ines-de-jesus',
+    'ser-como-maria-missao-maria-de-nazare',
+    'maria-do-sim-pe-evaldo-cesar',
+    'regina-caeli-rainha-do-ceu-alegrai-vos-pascoa'
+  ]);
+
+  const GENERAL_BIBLICAL_PSALMS = new Set([
+    '18', '22', '23', '24', '31', '32', '33', '39', '50', '61', '62', '77', '103', '118', '121', '127', '145', 'is12'
+  ]);
+
+  function normalizeStem(song) {
+    const t = String((song && (song.title || song.id)) || '')
+      .toLowerCase()
+      .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+      .replace(/\([^)]*\)/g, ' ')
+      .replace(/[^a-z0-9\s]/g, ' ')
+      .replace(/^(o|a|os|as|e)\s+/g, '')
+      .trim()
+      .split(/\s+/)
+      .slice(0, 3)
+      .join('-');
+    return t || (song && song.id) || '';
+  }
+
   function extractSongMeta(song) {
-    const raw = ((song.id || '') + ' ' + (song.title || '') + ' ' + (song.specialDay || '') + ' ' + (song.liturgicalSeason || '')).toLowerCase();
-    const text = (raw + ' ' + (song.cifra || '').slice(0, 600).toLowerCase());
+    const id = song.id || '';
+    const raw = (id + ' ' + (song.title || '') + ' ' + (song.specialDay || '') + ' ' + (song.liturgicalSeason || '')).toLowerCase();
+    const cifraLow = (song.cifra || '').toLowerCase();
+    const contentText = ((song.title || '') + ' ' + (song.specialDay || '') + ' ' + cifraLow.slice(0, 600)).toLowerCase();
+    const text = raw + ' ' + cifraLow.slice(0, 600);
 
     // Extrair número do Salmo quando houver
     let psalmNum = null;
     if (/magnificat|cantico-de-maria|glorifica-minha-alma/.test(raw)) psalmNum = 'magnificat';
     else if (/isaias-12|manancial-da-salvacao/.test(raw)) psalmNum = 'is12';
+    else if (/salmo-responsorial-2322/.test(id)) psalmNum = '22';
+    else if (/salmo-responsorial-23-24/.test(id)) psalmNum = '23';
+    else if (/salmo-responsorial-6263/.test(id)) psalmNum = '62';
     else {
-      const m = raw.match(/salmo[-_\s]*(\d+)/i);
+      const m = raw.match(/salmo[-_\s]*(?:responsorial[-_\s]*)?(\d+)/i);
       if (m) {
         const n = m[1];
-        // Mapeamento Vulgata/Hebraico equivalentes no Lecionário brasileiro
-        if (n === '22' || n === '23') psalmNum = raw.includes('pastor') || raw.includes('2322') || raw.includes('22') ? '22' : '23';
-        else if (n === '62' || n === '63') psalmNum = '62';
+        if (n === '22' || n === '23') {
+          psalmNum = (raw.includes('pastor') || raw.includes('2322') || raw.includes('22') || /prados e campinas/.test(cifraLow)) ? '22' : '23';
+        } else if (n === '62' || n === '63') psalmNum = '62';
         else if (n === '95' || n === '97') psalmNum = /natal|salvador/.test(raw) ? '95' : n;
         else psalmNum = n;
       }
     }
 
     const exclusive = [];
-    if (/natal|adeste-fideles|noite-feliz|menino|nasceu-nos|pastores/.test(raw) || song.liturgicalSeason === 'Natal') exclusive.push('natal');
-    if (/advento|maranatha|cepa-brotou|esta-para-chegar/.test(raw) || song.liturgicalSeason === 'Advento') exclusive.push('advento');
-    if (/quaresma|cinzas|attende-domine|pecador-agora|campanha-da-fraternidade/.test(raw) || song.liturgicalSeason === 'Quaresma') exclusive.push('quaresma');
+    const isGeneralPsalm = song.liturgicalMoment === 'Salmo' && psalmNum && GENERAL_BIBLICAL_PSALMS.has(psalmNum)
+      && !/natal|salvador|este-e-o-dia|pascoa|ramos|abandonastes|quinta-feira-santa|sexta-feira/.test(id);
+
+    if (!isGeneralPsalm && id !== 'salmo-30-pai-em-tuas-maos-entrego-o-meu-espirito') {
+      if (/\bnatal\b|adeste-fideles|noite-feliz|menino|nasceu-nos|pastores/.test(raw) || song.liturgicalSeason === 'Natal') exclusive.push('natal');
+      if (/\badvento\b|maranatha|cepa-brotou|esta-para-chegar/.test(raw) || song.liturgicalSeason === 'Advento') exclusive.push('advento');
+      if (/\bquaresma\b|\bcinzas\b|attende-domine|pecador-agora|campanha-da-fraternidade/.test(raw) || (song.liturgicalSeason === 'Quaresma' && psalmNum !== '21')) exclusive.push('quaresma');
+      if (/pascoa|pascal|ressusc|ressurgiu|emaus|victimae-paschali|exsultet|regina-caeli/.test(raw) || song.liturgicalSeason === 'Páscoa') exclusive.push('pascoa');
+      if (/pentecostes|veni-sancte|veni-creator/.test(raw) || song.liturgicalSeason === 'Pentecostes') exclusive.push('pentecostes');
+    } else if (id === 'salmo-115-o-calice-por-nos-abençoado-quinta-feira-santa') {
+      exclusive.push('calice-115');
+    }
+
+    if (id === 'salmo-115-o-calice-por-nos-abençoado-quinta-feira-santa' && !exclusive.includes('calice-115')) {
+      exclusive.push('calice-115');
+    }
+
     if (/campanha-da-fraternidade/.test(raw)) exclusive.push('campanha-fraternidade');
-    if (/ramos|hosana-ao-filho|filhos-dos-hebreus/.test(raw) || song.specialDay === 'Domingo de Ramos') exclusive.push('ramos');
-    if (/lava-pes|quinta-feira-santa|ubi-caritas|novo-mandamento/.test(raw)) exclusive.push('quinta-santa');
-    if (/sexta-feira-santa|improperios|crux-fidelis|fiel-madeiro/.test(raw)) exclusive.push('sexta-paixao');
-    if (/pascoa|pascal|ressusc|ressurgiu|emaus|victimae-paschali|exsultet|regina-caeli/.test(raw) || song.liturgicalSeason === 'Páscoa') exclusive.push('pascoa');
-    if (/pentecostes|veni-sancte|veni-creator/.test(raw) || song.liturgicalSeason === 'Pentecostes') exclusive.push('pentecostes');
+    if ((/\bramos\b|hosana-ao-filho|filhos-dos-hebreus/.test(raw) || song.specialDay === 'Domingo de Ramos') && psalmNum !== '21') exclusive.push('ramos');
+    if (psalmNum === '21') exclusive.push('passion-21');
+    if (/lava-pes|quinta-feira-santa|ubi-caritas-quinta-santa|novo-mandamento|nos-nos-gloriamos|nos-gloriamos/.test(raw)) exclusive.push('quinta-santa');
+    if (/sexta-feira-santa|improperios|crux-fidelis|fiel-madeiro/.test(raw) || id === 'salmo-30-pai-em-tuas-maos-entrego-o-meu-espirito') exclusive.push('sexta-paixao');
     if (/santissima-trindade|trindade/.test(raw)) exclusive.push('trindade');
     if (/corpus-christi|lauda-sion|louva-siao|hostia-santa|sacramentado/.test(raw)) exclusive.push('corpus-christi');
     if (/cristo-rei/.test(raw)) exclusive.push('cristo-rei');
@@ -761,12 +1244,27 @@ window.SantaCifra = window.SantaCifra || {};
     if (/imaculada/.test(raw)) exclusive.push('imaculada');
     if (/sequencia|lauda-sion|victimae-paschali|veni-sancte/.test(raw)) exclusive.push('sequencia');
 
+    // Exclusividades de texto bíblico específico e cantos marianos genuínos
+    if (id === 'regina-caeli-rainha-do-ceu-alegrai-vos-pascoa') {
+      exclusive.push('regina-caeli');
+    } else if (MARIAN_TEXT_IDS.has(id)) {
+      exclusive.push('maria-text');
+    }
+    if (id === 'frei-fabreti-aleluia-disse-a-mae-de-jesus-aos-serventes') exclusive.push('cana');
+    if (id === 'o-poco-juninho-cassimiro-frei-gilson') exclusive.push('samaritana');
+    if (id === 'pe-joaozinho-mestre-bom-e-estarmos-aqui') exclusive.push('transfiguracao');
+    if (id === 'frei-fabreti-aleluia-sois-a-luz-que-brilhara-para-os-gentios') exclusive.push('luz-gentios');
+    if (id === 'frei-fabreti-aleluia-tomai-sobre-vos') exclusive.push('tomai-jugo');
+    if (id === 'marco-frisina-aleluia-eu-sou-o-pao-vivo') exclusive.push('eucaristia-aleluia');
+    if (id === 'mudai-o-vosso-coracao-imposicao-das-cinzas') exclusive.push('cinzas-only');
+    if (id === 'coral-palestrina-aleluia-eu-vos-escolhi-foi-do-meio-do-mundo') exclusive.push('apostolos-escolha');
+
     const themes = [];
     if (/pao|eucarist|comunhao|altar|corpo|sangue|vinho|trigo|calice|mesa|ceia|hostia|sacrario/.test(text)) themes.push('eucaristia');
     if (/pastor|ovelha|rebanho|prados/.test(text)) themes.push('bom-pastor');
     if (/chamado|segue|vocacao|profeta|eis-me-aqui|pescador|vinha|semeador/.test(text)) themes.push('vocacao');
     if (/missao|anunciai|ide|mundo|evangelho|testemunh|nacoes|envia/.test(text)) themes.push('missao');
-    if (/maria|mae|virgem|serva|rainha|magnificat|aparecida|imaculada/.test(text)) themes.push('maria');
+    if (MARIAN_TEXT_IDS.has(id) || /nossa senhora|virgem maria|magnificat/.test(contentText)) themes.push('maria');
     if (/espirito|pentecostes|sopro|batiza|vento/.test(text)) themes.push('espirito-santo');
     if (/cruz|paixao|calvario|chaga|madeiro|sofrimento/.test(text)) themes.push('cruz');
     if (/perdao|piedade|convers|pecado|arrepend|misericordia|deserto|mudai/.test(text)) themes.push('conversao');
@@ -780,9 +1278,19 @@ window.SantaCifra = window.SantaCifra || {};
     if (/luz|sol|estrela|brilh|aurora|ilumina/.test(text)) themes.push('luz');
     if (/agua|sede|fonte|rio|manancial|poco/.test(text)) themes.push('agua-sede');
 
-    const hasAleluia = /aleluia|alleluia/.test(raw + ' ' + (song.cifra || '').toLowerCase());
+    const hasAleluia = /aleluia|alleluia/.test(raw + ' ' + cifraLow);
 
-    return { psalmNum, exclusive, themes, hasAleluia };
+    return { psalmNum, exclusive, themes, hasAleluia, stem: normalizeStem(song) };
+  }
+
+  function isMarianCelebration(ctx, readings, key) {
+    if (key && [
+      'santa-maria-mae-deus', 'anunciacao', 'assuncao', 'natividade-maria',
+      'aparecida', 'imaculada-conceicao', 'guadalupe', 'advento-4', 'comum-2-C', 'comum-10-B'
+    ].includes(key)) return true;
+    if (readings && Array.isArray(readings.themes) && readings.themes.includes('maria')) return true;
+    const t = (ctx.title || '').toLowerCase();
+    return /maria|nossa senhora|virgem|visita[cç][aã]o|ros[aá]rio|f[aá]tima|carmo|lourdes|auxiliadora|dores|rainha|concei[cç][aã]o|aparecida|guadalupe/.test(t);
   }
 
   function resolveCelebrationKey(ctx) {
@@ -810,29 +1318,31 @@ window.SantaCifra = window.SantaCifra || {};
 
     if (m === 12 && d === 25) return 'natal';
     if (m === 1 && d === 1) return 'santa-maria-mae-deus';
-    if (m === 3 && d === 19) return 'sao-jose';
-    if (m === 3 && d === 25) return 'anunciacao';
-    if (m === 6 && d === 13) return 'santo-antonio';
-    if (m === 6 && d === 24) return 'sao-joao-batista';
-    if (m === 6 && d === 29) return 'sao-pedro-paulo';
-    if (m === 8 && d === 6) return 'transfiguracao';
-    if (m === 8 && d === 15) return 'assuncao';
-    if (m === 9 && d === 8) return 'natividade-maria';
-    if (m === 9 && d === 14) return 'exaltacao-cruz';
-    if (m === 9 && d === 29) return 'arcanjos';
-    if (m === 10 && d === 1) return 'santa-teresinha';
-    if (m === 10 && d === 4) return 'sao-francisco';
-    if (m === 10 && d === 12) return 'aparecida';
-    if (m === 11 && d === 1) return 'todos-santos';
-    if (m === 11 && d === 2) return 'finados';
-    if (m === 11 && d === 9) return 'dedicacao-latrao';
-    if (m === 11 && d === 11) return 'sao-martinho';
-    if (m === 11 && d === 22) return 'santa-cecilia';
+    if (m === 2 && d === 2 && /apresenta/i.test(title)) return 'apresentacao-senhor';
+    if (m === 2 && d === 22 && /c[aá]tedra/i.test(title)) return 'catedra-sao-pedro';
+    if (m === 3 && d === 19 && /jos[eé]/i.test(title)) return 'sao-jose';
+    if (m === 3 && d === 25 && /anuncia/i.test(title)) return 'anunciacao';
+    if (m === 6 && d === 13 && /ant[oô]nio/i.test(title)) return 'santo-antonio';
+    if (m === 6 && d === 24 && /jo[aã]o batista/i.test(title)) return 'sao-joao-batista';
+    if (m === 6 && d === 29 && /pedro/i.test(title)) return 'sao-pedro-paulo';
+    if (m === 8 && d === 6 && /transfigura/i.test(title)) return 'transfiguracao';
+    if (m === 8 && d === 15 && /assun/i.test(title)) return 'assuncao';
+    if (m === 9 && d === 8 && /natividade/i.test(title)) return 'natividade-maria';
+    if (m === 9 && d === 14 && /exalta/i.test(title)) return 'exaltacao-cruz';
+    if (m === 9 && d === 29 && /arcanjo|miguel/i.test(title)) return 'arcanjos';
+    if (m === 10 && d === 1 && /teresinha/i.test(title)) return 'santa-teresinha';
+    if (m === 10 && d === 4 && /francisco/i.test(title)) return 'sao-francisco';
+    if (m === 10 && d === 12 && /aparecida/i.test(title)) return 'aparecida';
+    if (m === 11 && d === 1 && /todos os santos/i.test(title)) return 'todos-santos';
+    if (m === 11 && d === 2 && /finados|defuntos/i.test(title)) return 'finados';
+    if (m === 11 && d === 9 && /latr[aã]o/i.test(title)) return 'dedicacao-latrao';
+    if (m === 11 && d === 11 && /martinho/i.test(title)) return 'sao-martinho';
+    if (m === 11 && d === 22 && /cec[ií]lia/i.test(title)) return 'santa-cecilia';
     if (m === 12 && d === 8 && /imaculada/i.test(title)) return 'imaculada-conceicao';
-    if (m === 12 && d === 12) return 'guadalupe';
-    if (m === 12 && d === 26) return 'santo-estevao';
-    if (m === 12 && d === 27) return 'sao-joao-evangelista';
-    if (m === 12 && d === 28) return 'santos-inocentes';
+    if (m === 12 && d === 12 && /guadalupe/i.test(title)) return 'guadalupe';
+    if (m === 12 && d === 26 && /est[eê]v[aã]o/i.test(title)) return 'santo-estevao';
+    if (m === 12 && d === 27 && /jo[aã]o/i.test(title)) return 'sao-joao-evangelista';
+    if (m === 12 && d === 28 && /inocentes/i.test(title)) return 'santos-inocentes';
 
     const wkMatch = String(ctx.weekOrNote || title).match(/(\d+)[ºª]/);
     const weekNum = wkMatch ? Number(wkMatch[1]) : 1;
@@ -864,6 +1374,8 @@ window.SantaCifra = window.SantaCifra || {};
   function getLectionaryReadings(ctx) {
     const key = resolveCelebrationKey(ctx);
     const { cycleLetter, ferialYear } = getCycleLetters(ctx.date, ctx.getAdventStart);
+    const dow = ctx.date.getDay();
+    const isMarianTitle = /maria|nossa senhora|virgem|visita[cç][aã]o|ros[aá]rio|f[aá]tima|carmo|lourdes|auxiliadora|dores|rainha|concei[cç][aã]o|aparecida|guadalupe/i.test(ctx.title || '');
 
     // 1. Solenidade ou Festa com entrada dedicada
     if (key && SOLEMN_READINGS[key]) {
@@ -878,18 +1390,23 @@ window.SantaCifra = window.SantaCifra || {};
     }
 
     // 3. Férias da Semana Santa (Seg–Qua)
-    const dow = ctx.date.getDay();
     if (ctx.season === 'Quaresma' && /semana santa/i.test(ctx.weekOrNote || ctx.title || '')) {
       const hwFirst = ['Is 42, 1-7', 'Is 49, 1-6', 'Is 50, 4-9a'];
       const hwGospel = ['Jo 12, 1-11 (Maria unge os pés de Jesus)', 'Jo 13, 21-33.36-38 (Anúncio da traição e negação)', 'Mt 26, 14-25 (Pacto da entrega e Ceia)'];
       const idx = Math.max(0, Math.min(2, dow - 1));
-      return r(hwFirst[idx], 'Cânticos do Servo Sofredor do Senhor.', 'Sl 21 (22) / Sl 68', '21', 'Senhor, atendei-me na vossa grande bondade!', null, '', hwGospel[idx], 'Contemplação do Servo fiel na abertura do Mistério Pascal.', ['cruz', 'quaresma']);
+      return r(hwFirst[idx], 'Cânticos do Servo Sofredor do Senhor.', 'Sl 21 (22)', '21', 'Senhor, atendei-me na vossa grande bondade!', null, '', hwGospel[idx], 'Contemplação do Servo fiel na abertura do Mistério Pascal.', ['cruz', 'quaresma']);
     }
 
     // 4. Férias do Tempo do Natal e Oitava
     if (ctx.season === 'Natal') {
-      const psalm = FERIAL_PSALMS_POOL[(ctx.date.getDate() + 5) % FERIAL_PSALMS_POOL.length];
-      return r('1Jo 2–4 (Féria do Tempo do Natal)', 'O Verbo da vida se manifestou; Deus é luz e amor.', psalm.ref, psalm.num, psalm.refrain, null, '', 'Lc 2 / Jo 1 / Mt 2', 'Manifestação do Menino Jesus em Belém às nações.', ['natal', 'luz', 'caridade']);
+      const natalPsalms = [
+        { ref: 'Sl 95 (96)', num: '95', refrain: 'Hoje nasceu para nós o Salvador, que é Cristo, o Senhor!' },
+        { ref: 'Sl 97 (98)', num: '95', refrain: 'Os confins do universo viram a salvação do nosso Deus!' },
+        { ref: 'Is 12', num: 'is12', refrain: 'Com alegria bebereis do manancial da salvação!' },
+        { ref: 'Sl 145 (146)', num: '145', refrain: 'Bendize, ó minha alma, ao Senhor!' }
+      ];
+      const np = natalPsalms[(ctx.date.getDate() + dow) % natalPsalms.length];
+      return r('1Jo 2–4 (Féria do Tempo do Natal)', 'O Verbo da vida se manifestou; Deus é luz e amor.', np.ref, np.num, np.refrain, null, '', 'Lc 2 / Jo 1 / Mt 2', 'Manifestação do Menino Jesus em Belém às nações.', ['natal', 'luz', 'caridade']);
     }
 
     // 5. Férias do Advento
@@ -898,8 +1415,17 @@ window.SantaCifra = window.SantaCifra || {};
       const advGospel = advWeek >= 3
         ? 'Mt 1 / Lc 1 (Evangelho da Infância — Preparação próxima do Natal)'
         : 'Mt 7–21 / Lc 7–10 (Vigilância e sinais do Reino messiânico)';
-      const psalm = FERIAL_PSALMS_POOL[(advWeek * 7 + dow) % FERIAL_PSALMS_POOL.length];
-      return r(`Is ${2 + advWeek * 6}, 1-9 (Advento — ${advWeek}ª Semana)`, 'O Senhor consolador prepara caminhos retos e traz paz ao seu povo.', psalm.ref, psalm.num, psalm.refrain, null, '', advGospel, 'Vigilância confiante na espera da vinda de Cristo.', ['advento', 'esperanca', 'luz']);
+      const advPsalms = [
+        { ref: 'Sl 24 (25)', num: '24', refrain: 'A Vós, ó meu Senhor, elevo a minha alma!' },
+        { ref: 'Sl 121 (122)', num: '121', refrain: 'Que alegria quando me disseram: Vamos à casa do Senhor!' },
+        { ref: 'Sl 145 (146)', num: '145', refrain: 'Vem, Senhor, salvar o teu povo!' },
+        { ref: 'Sl 32 (33)', num: '32', refrain: 'Sobre nós venha, Senhor, a vossa graça!' },
+        { ref: 'Sl 23 (24)', num: '23', refrain: 'O Rei da glória é o Senhor onipotente!' },
+        { ref: 'Sl 39 (40)', num: '39', refrain: 'Eis que venho fazer a vossa vontade, ó meu Deus!' }
+      ];
+      const ap = advPsalms[(advWeek * 5 + dow) % advPsalms.length];
+      const advThemes = advWeek >= 3 && ctx.date.getDate() >= 17 ? ['advento', 'esperanca', 'luz', 'maria'] : ['advento', 'esperanca', 'luz'];
+      return r(`Is ${2 + advWeek * 6}, 1-9 (Advento — ${advWeek}ª Semana)`, 'O Senhor consolador prepara caminhos retos e traz paz ao seu povo.', ap.ref, ap.num, ap.refrain, null, '', advGospel, 'Vigilância confiante na espera da vinda de Cristo.', advThemes);
     }
 
     // 6. Férias da Quaresma
@@ -912,8 +1438,10 @@ window.SantaCifra = window.SantaCifra || {};
       const lentPsalms = [
         { ref: 'Sl 50 (51)', num: '50', refrain: 'Misericórdia, ó Senhor, pois pecamos!' },
         { ref: 'Sl 24 (25)', num: '24', refrain: 'Recordai, Senhor, vossa ternura e compaixão!' },
-        { ref: 'Sl 102 (103)', num: '102', refrain: 'O Senhor é indulgente, é bondoso e compassivo!' },
-        { ref: 'Sl 33 (34)', num: '33', refrain: 'O Senhor ouve o clamor do pobre e o liberta!' }
+        { ref: 'Sl 31 (32)', num: '31', refrain: 'Perdoastes, ó Senhor, a culpa do meu pecado!' },
+        { ref: 'Sl 33 (34)', num: '33', refrain: 'O Senhor ouve o clamor do pobre e o liberta!' },
+        { ref: 'Sl 22 (23)', num: '22', refrain: 'O Senhor é o pastor que me conduz!' },
+        { ref: 'Sl 118 (119)', num: '118', refrain: 'Feliz o homem sem pecado em seu caminho!' }
       ];
       const lp = lentPsalms[(wk + dow) % lentPsalms.length];
       return r(`Lecionário Ferial da Quaresma (${wk}ª Semana)`, 'Chamado à conversão do coração, ao jejum e à prática da caridade.', lp.ref, lp.num, lp.refrain, null, '', 'Mt / Lc / Jo (Evangelho Quaresmal)', 'Seguimento de Cristo no caminho da cruz rumo à Páscoa.', ['quaresma'].concat(themeByDay));
@@ -925,7 +1453,7 @@ window.SantaCifra = window.SantaCifra || {};
       const easterPsalms = [
         { ref: 'Sl 117 (118)', num: '117', refrain: 'Este é o dia que o Senhor fez para nós: Aleluia!' },
         { ref: 'Sl 33 (34)', num: '33', refrain: 'Provai e vede quão suave é o Senhor!' },
-        { ref: 'Sl 65 (66)', num: '65', refrain: 'Aclamai o Senhor Deus, ó terra inteira!' },
+        { ref: 'Sl 145 (146)', num: '145', refrain: 'Bendize, ó minha alma, ao Senhor, aleluia!' },
         { ref: 'Sl 103 (104)', num: '103', refrain: 'Enviai o vosso Espírito, Senhor!' }
       ];
       const ep = easterPsalms[(wk + dow) % easterPsalms.length];
@@ -945,7 +1473,7 @@ window.SantaCifra = window.SantaCifra || {};
       ['vocacao', 'esperanca'],
       ['eucaristia', 'agua-sede'],
       ['conversao', 'luz'],
-      ['maria', 'esperanca']
+      isMarianTitle ? ['maria', 'esperanca'] : ['esperanca', 'louvor']
     ][dow] || ['palavra'];
     const fp = FERIAL_PSALMS_POOL[(safeWk * 7 + dow + (ferialYear === 'I' ? 0 : 3)) % FERIAL_PSALMS_POOL.length];
 
@@ -966,21 +1494,31 @@ window.SantaCifra = window.SantaCifra || {};
   // ---------------------------------------------------------------------------
   // 7. MOTOR DE RECOMENDAÇÃO DE CANTOS COERENTES E ALTERNATIVAS
   // ---------------------------------------------------------------------------
-  function isSongCompatible(song, meta, ctx, slotMoment, key) {
+  function isSongCompatible(song, meta, ctx, slotMoment, key, readings, cycleLetter) {
     if (!song || song.repertoireType !== 'liturgica') return false;
     const isLent = ctx.season === 'Quaresma' || ctx.season === 'Semana Santa';
+    const isSunday = ctx.date.getDay() === 0;
+    const isSolemnity = /solenidade/i.test(ctx.rank || '');
+    const isFeast = /festa/i.test(ctx.rank || '');
+    const dow = ctx.date.getDay();
 
     if (isLent && meta.hasAleluia) return false;
     if (meta.exclusive.includes('sequencia') && slotMoment !== 'Sequência') return false;
+
+    const rThemes = (readings && readings.themes) ? readings.themes : [];
+    const targetPsalm = readings && readings.psalm ? readings.psalm.num : null;
+    const isMarian = isMarianCelebration(ctx, readings, key);
 
     const allow = {
       natal: ctx.season === 'Natal' || key === 'epifania' || key === 'sagrada-familia' || key === 'santa-maria-mae-deus' || key === 'batismo',
       advento: ctx.season === 'Advento' || key === 'imaculada-conceicao',
       quaresma: isLent || key === 'cinzas',
-      'campanha-fraternidade': isLent && ctx.date.getDay() !== 0,
+      'campanha-fraternidade': isLent && !isSunday,
       ramos: key === 'ramos',
+      'passion-21': key === 'ramos' || (isLent && /semana santa/i.test(ctx.weekOrNote || ctx.title || '')),
       'quinta-santa': key === 'quinta-santa',
-      'sexta-paixao': key === 'sexta-paixao',
+      'sexta-paixao': key === 'sexta-paixao' || (meta.psalmNum === '30' && key === 'santo-estevao'),
+      'calice-115': key === 'quinta-santa' || key === 'corpus-christi',
       pascoa: ctx.season === 'Páscoa' || key === 'vigilia-pascal' || key === 'pascoa' || key === 'divina-misericordia' || key === 'ascensao',
       pentecostes: key === 'pentecostes',
       trindade: key === 'trindade',
@@ -989,10 +1527,20 @@ window.SantaCifra = window.SantaCifra || {};
       'todos-santos': key === 'todos-santos',
       finados: key === 'finados',
       'sao-francisco': key === 'sao-francisco',
-      'sao-pedro': key === 'sao-pedro-paulo',
-      casamento: key === 'sagrada-familia' || key === 'aparecida',
+      'sao-pedro': key === 'sao-pedro-paulo' || key === 'catedra-sao-pedro' || (key === 'comum-21' && cycleLetter === 'A'),
+      casamento: key === 'sagrada-familia' || key === 'aparecida' || (key === 'comum-2' && cycleLetter === 'C'),
       aparecida: key === 'aparecida',
-      imaculada: key === 'imaculada-conceicao'
+      imaculada: key === 'imaculada-conceicao' || key === 'assuncao' || key === 'natividade-maria' || key === 'guadalupe',
+      'maria-text': isMarian || (meta.psalmNum === 'magnificat' && targetPsalm === 'magnificat'),
+      'regina-caeli': (ctx.season === 'Páscoa' && (isSunday || isSolemnity)) || key === 'vigilia-pascal' || key === 'pascoa' || key === 'divina-misericordia' || key === 'ascensao' || key === 'pentecostes',
+      cana: key === 'aparecida' || (key === 'comum-2' && cycleLetter === 'C'),
+      samaritana: (key === 'quaresma-3' && cycleLetter === 'A') || key === 'sagrado-coracao',
+      transfiguracao: key === 'transfiguracao' || key === 'quaresma-2',
+      'luz-gentios': key === 'apresentacao-senhor' || key === 'epifania' || key === 'natal' || key === 'santa-maria-mae-deus',
+      'tomai-jugo': key === 'sagrado-coracao' || key === 'comum-14' || key === 'sao-francisco',
+      'eucaristia-aleluia': key === 'corpus-christi' || (key && /^comum-(17|18|19|20|21)$/.test(key) && cycleLetter === 'B') || (key === 'comum-28' && cycleLetter === 'A') || (dow === 4 && !isLent),
+      'cinzas-only': key === 'cinzas',
+      'apostolos-escolha': key === 'pascoa-6' || key === 'sao-pedro-paulo' || key === 'catedra-sao-pedro' || key === 'sao-francisco' || key === 'sao-martinho' || key === 'santo-antonio' || isFeast || isSolemnity || rThemes.includes('vocacao') || rThemes.includes('missao')
     };
 
     for (const tag of meta.exclusive) {
@@ -1007,25 +1555,34 @@ window.SantaCifra = window.SantaCifra || {};
     let score = 10;
     const rThemes = (readings && readings.themes) ? readings.themes : [];
     const targetPsalm = readings && readings.psalm ? readings.psalm.num : null;
+    const isStrongSeason = ctx.season === 'Advento' || ctx.season === 'Natal' || ctx.season === 'Quaresma' || ctx.season === 'Semana Santa' || ctx.season === 'Páscoa';
 
     if (song.liturgicalMoment === 'Salmo' && targetPsalm && meta.psalmNum === targetPsalm) {
-      score += 140;
+      score += 150;
     }
+
     if (song.liturgicalSeason === ctx.season) {
-      score += 40;
+      score += isStrongSeason ? 42 : 34;
+    } else if (song.liturgicalSeason === 'Qualquer' || !song.liturgicalSeason) {
+      score += isStrongSeason ? 18 : 28;
     }
+
     for (const t of rThemes) {
-      if (meta.themes.includes(t)) score += 32;
+      if (meta.themes.includes(t)) score += 24;
     }
 
-    // Penalização leve para não priorizar cantos muito específicos de santos fora de suas festas
-    if (meta.exclusive.length === 0) score += 8;
+    // Evitar excesso de "Sonda-me" na Comunhão em domingos não penitenciais
+    if (song.id === 'eugenio-jorge-sonda-me-senhor' && !isStrongSeason && !rThemes.includes('conversao')) {
+      score -= 14;
+    }
 
-    // Micro-variação determinística entre dias diferentes para músicas com afinidade parecida
+    if (meta.exclusive.length === 0) score += 6;
+
+    // Micro-variação determinística entre dias diferentes para equilibrar o repertório
     let h = 0;
     const idStr = song.id || '';
     for (let i = 0; i < idStr.length; i++) h = (h * 31 + idStr.charCodeAt(i)) % 997;
-    const dailyTie = ((h + daySeed * 13) % 19);
+    const dailyTie = ((h + daySeed * 13) % 15);
     score += dailyTie;
 
     return score;
@@ -1039,16 +1596,19 @@ window.SantaCifra = window.SantaCifra || {};
     const metaById = new Map(litSongs.map(s => [s.id, extractSongMeta(s)]));
 
     const key = resolveCelebrationKey(ctx);
+    const { cycleLetter } = getCycleLetters(ctx.date, ctx.getAdventStart);
     const readings = ctx.readings || getLectionaryReadings(ctx);
     const y = ctx.date.getFullYear();
+    const dow = ctx.date.getDay();
     const dayOfYear = Math.floor((ctx.date - new Date(y, 0, 0)) / 86400000);
     const daySeed = y * 366 + dayOfYear;
 
-    const isSunday = ctx.date.getDay() === 0;
+    const isSunday = dow === 0;
     const isSolemnity = /solenidade/i.test(ctx.rank || '');
     const isFeast = /festa/i.test(ctx.rank || '');
     const isFullMass = isSunday || isSolemnity || isFeast || key === 'cinzas' || key === 'quinta-santa' || key === 'sexta-paixao';
-    const isLentOrAdv = ctx.season === 'Quaresma' || ctx.season === 'Semana Santa' || ctx.season === 'Advento';
+    const isLent = ctx.season === 'Quaresma' || ctx.season === 'Semana Santa';
+    const isLentOrAdv = isLent || ctx.season === 'Advento';
     const hasGloria = key !== 'sexta-paixao' && key !== 'cinzas' && key !== 'finados' && key !== 'ramos' && (isSolemnity || isFeast || (!isLentOrAdv && isSunday));
 
     // Definir quais momentos litúrgicos entram na recomendação do dia
@@ -1070,21 +1630,39 @@ window.SantaCifra = window.SantaCifra || {};
       moments = ['Entrada', 'Salmo', 'Aclamação ao Evangelho', 'Ofertório', 'Comunhão', 'Final'];
     }
 
-    const curatedSet = key && CURATED_CELEBRATION_REPERTOIRE[key] ? CURATED_CELEBRATION_REPERTOIRE[key] : null;
+    const cycleKey = key ? `${key}-${cycleLetter}` : null;
+    const curatedSet = (cycleKey && CURATED_CELEBRATION_REPERTOIRE[cycleKey])
+      || (key && CURATED_CELEBRATION_REPERTOIRE[key])
+      || null;
+
+    const usedIds = new Set();
+    const usedStems = new Set();
     const results = [];
 
     for (let i = 0; i < moments.length; i++) {
       const slotMoment = moments[i];
       const lookupMoment = slotMoment === 'Sequência' ? 'Aclamação ao Evangelho' : slotMoment;
 
-      // 1. Tentar escolha curada para a celebração
+      // 1. Tentar escolha curada para a celebração (respeitando Quaresma sem Aleluia e deduplicação)
       if (curatedSet && curatedSet[slotMoment]) {
         const cur = curatedSet[slotMoment];
         const primary = byId.get(cur.id);
-        if (primary) {
+        const primaryMeta = primary ? metaById.get(primary.id) : null;
+        const lentAleluiaBlocked = isLent && primaryMeta && primaryMeta.hasAleluia;
+        const alreadyUsed = primary && (usedIds.has(primary.id) || (primaryMeta && usedStems.has(primaryMeta.stem)));
+
+        if (primary && !lentAleluiaBlocked && !alreadyUsed) {
+          usedIds.add(primary.id);
+          if (primaryMeta) usedStems.add(primaryMeta.stem);
+
           const alts = (cur.altIds || [])
             .map(aid => byId.get(aid))
-            .filter(Boolean)
+            .filter(a => {
+              if (!a || usedIds.has(a.id)) return false;
+              const am = metaById.get(a.id);
+              if (isLent && am && am.hasAleluia) return false;
+              return true;
+            })
             .slice(0, 2)
             .map(a => ({ songId: a.id, title: a.title, composer: a.composer }));
 
@@ -1100,28 +1678,61 @@ window.SantaCifra = window.SantaCifra || {};
         }
       }
 
-      // 2. Seleção dinâmica pontuada por compatibilidade e afinidade com as leituras do dia
-      const candidates = litSongs
+      // 2. Seleção dinâmica pontuada por compatibilidade, Salmo exato e afinidade temática
+      let candidates = litSongs
         .filter(s => s.liturgicalMoment === lookupMoment)
-        .filter(s => isSongCompatible(s, metaById.get(s.id), ctx, slotMoment, key));
+        .filter(s => isSongCompatible(s, metaById.get(s.id), ctx, slotMoment, key, readings, cycleLetter));
 
       if (!candidates.length) continue;
 
-      const ranked = candidates
-        .map(s => ({ song: s, score: scoreSong(s, metaById.get(s.id), ctx, readings, daySeed + i * 7) }))
-        .sort((a, b) => b.score - a.score);
+      const freshCandidates = candidates.filter(s => {
+        const m = metaById.get(s.id);
+        return !usedIds.has(s.id) && (!m || !usedStems.has(m.stem));
+      });
+      if (freshCandidates.length) candidates = freshCandidates;
+      else {
+        const unusedIdCandidates = candidates.filter(s => !usedIds.has(s.id));
+        if (unusedIdCandidates.length) candidates = unusedIdCandidates;
+      }
 
-      // Entre os empatados ou próximos do topo, rotacionar suavemente em dias comuns
-      const topScore = ranked[0].score;
-      const topBand = isSolemnity ? ranked.slice(0, 1) : ranked.filter(rItem => topScore - rItem.score <= 16).slice(0, 5);
-      const chosenItem = topBand[Math.abs(daySeed + i * 11) % topBand.length];
-      const chosen = chosenItem.song;
+      const targetPsalm = readings && readings.psalm ? readings.psalm.num : null;
+      const exactPsalmMatches = (slotMoment === 'Salmo' && targetPsalm)
+        ? candidates.filter(s => metaById.get(s.id).psalmNum === targetPsalm)
+        : [];
+
+      let ranked;
+      let pool;
+      if (exactPsalmMatches.length > 0) {
+        ranked = exactPsalmMatches
+          .map(s => ({ song: s, score: scoreSong(s, metaById.get(s.id), ctx, readings, daySeed + i * 7) }))
+          .sort((a, b) => b.score - a.score);
+        pool = ranked;
+      } else {
+        ranked = candidates
+          .map(s => ({ song: s, score: scoreSong(s, metaById.get(s.id), ctx, readings, daySeed + i * 7) }))
+          .sort((a, b) => b.score - a.score);
+
+        const topScore = ranked[0].score;
+        const bandFloor = ranked.length > 6 ? 26 : 36;
+        const band = ranked.filter(rItem => topScore - rItem.score <= bandFloor).slice(0, 10);
+        if (isSolemnity) {
+          pool = ranked.slice(0, Math.min(2, ranked.length));
+        } else {
+          pool = band.length >= 4 ? band : ranked.slice(0, Math.min(6, ranked.length));
+        }
+      }
+
+      const strideIdx = Math.abs(daySeed * 17 + y * 5 + dow * 11 + i * 29) % pool.length;
+      const chosen = pool[strideIdx].song;
       const meta = metaById.get(chosen.id);
 
+      usedIds.add(chosen.id);
+      if (meta) usedStems.add(meta.stem);
+
       let why = '';
-      if (slotMoment === 'Salmo' && readings.psalm && readings.psalm.num && meta.psalmNum === readings.psalm.num) {
+      if (slotMoment === 'Salmo' && targetPsalm && meta.psalmNum === targetPsalm) {
         why = `Salmo ${readings.psalm.ref} correspondente ao Lecionário de hoje.`;
-      } else if (slotMoment === 'Aclamação ao Evangelho' && (ctx.season === 'Quaresma' || ctx.season === 'Semana Santa')) {
+      } else if (slotMoment === 'Aclamação ao Evangelho' && isLent) {
         why = 'Aclamação quaresmal ao Evangelho sem Aleluia, conforme determina a IGMR (n. 62).';
       } else if (readings && readings.gospel && readings.gospel.ref) {
         why = `Compatível com o ${ctx.season} e em harmonia com o Evangelho de hoje (${readings.gospel.ref}).`;
@@ -1131,7 +1742,7 @@ window.SantaCifra = window.SantaCifra || {};
 
       const alts = isFullMass
         ? ranked
-            .filter(rItem => rItem.song.id !== chosen.id)
+            .filter(rItem => rItem.song.id !== chosen.id && !usedIds.has(rItem.song.id))
             .slice(0, 2)
             .map(rItem => ({
               songId: rItem.song.id,

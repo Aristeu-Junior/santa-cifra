@@ -1,4 +1,4 @@
-const CACHE_NAME = 'santa-cifra-v47';
+const CACHE_NAME = 'santa-cifra-v48';
 const ASSETS = [
   './',
   './index.html',
@@ -30,7 +30,7 @@ const ASSETS = [
   './js/modules/artists-view.js?v=43',
   './js/modules/catalog-view.js?v=46',
   './js/modules/playlists-view.js?v=43',
-  './js/modules/liturgical-lectionary.js?v=47',
+  './js/modules/liturgical-lectionary.js?v=48',
   './js/modules/liturgical-calendar.js?v=47',
   './js/modules/parish-manager.js?v=47',
   './js/modules/assisted-scroll.js?v=44',
