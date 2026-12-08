@@ -1286,10 +1286,17 @@ window.SantaCifra = window.SantaCifra || {};
 
   const CALENDAR_MOMENT_MAP = {
     'Entrada': 'Entrada',
+    'Ato Penitencial': 'Ato Penitencial',
+    'Glória': 'Glória',
     'Salmo': 'Salmo',
     'Aclamação': 'Aclamação ao Evangelho',
+    'Aclamação ao Evangelho': 'Aclamação ao Evangelho',
+    'Sequência': 'Aclamação ao Evangelho',
     'Ofertório': 'Ofertório',
+    'Santo': 'Santo',
+    'Cordeiro de Deus': 'Cordeiro de Deus',
     'Comunhão': 'Comunhão',
+    'Ação de Graças': 'Ação de Graças',
     'Final': 'Final'
   };
 

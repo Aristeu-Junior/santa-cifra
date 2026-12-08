@@ -1,4 +1,4 @@
-const CACHE_NAME = 'santa-cifra-v46';
+const CACHE_NAME = 'santa-cifra-v47';
 const ASSETS = [
   './',
   './index.html',
@@ -9,7 +9,7 @@ const ASSETS = [
   './css/layout.css?v=43',
   './css/catalog.css?v=46',
   './css/playlists.css?v=43',
-  './css/calendar.css?v=43',
+  './css/calendar.css?v=47',
   './css/parish.css?v=46',
   './css/viewer.css?v=43',
   './css/dialogs.css?v=43',
@@ -30,8 +30,9 @@ const ASSETS = [
   './js/modules/artists-view.js?v=43',
   './js/modules/catalog-view.js?v=46',
   './js/modules/playlists-view.js?v=43',
-  './js/modules/liturgical-calendar.js?v=46',
-  './js/modules/parish-manager.js?v=46',
+  './js/modules/liturgical-lectionary.js?v=47',
+  './js/modules/liturgical-calendar.js?v=47',
+  './js/modules/parish-manager.js?v=47',
   './js/modules/assisted-scroll.js?v=44',
   './js/modules/song-viewer.js?v=46',
   './js/modules/ota-updater.js?v=43',

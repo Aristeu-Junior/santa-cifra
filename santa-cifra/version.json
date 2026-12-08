@@ -1,10 +1,10 @@
 {
-  "version": "4.1.5",
-  "apkVersionCode": 39,
-  "buildId": "sc-v4.1.5-liturgical-order-priest-ux-v46",
+  "version": "4.1.6",
+  "apkVersionCode": 40,
+  "buildId": "sc-v4.1.6-lectionary-2026-2030-curated-repertoire-v47",
   "totalSongs": 2106,
-  "liturgicalSongs": 346,
-  "popularSongs": 1760,
+  "liturgicalSongs": 342,
+  "popularSongs": 1764,
   "apkDownloadUrl": "https://santa-cifra.surge.sh/santa-cifra.apk",
   "liveUrl": "https://santa-cifra.surge.sh"
 }

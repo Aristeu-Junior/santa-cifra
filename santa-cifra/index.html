@@ -40,7 +40,7 @@
   <link rel="stylesheet" href="css/layout.css?v=43">
   <link rel="stylesheet" href="css/catalog.css?v=46">
   <link rel="stylesheet" href="css/playlists.css?v=43">
-  <link rel="stylesheet" href="css/calendar.css?v=43">
+  <link rel="stylesheet" href="css/calendar.css?v=47">
   <link rel="stylesheet" href="css/parish.css?v=46">
   <link rel="stylesheet" href="css/viewer.css?v=43">
   <link rel="stylesheet" href="css/dialogs.css?v=43">
@@ -1535,8 +1535,9 @@
   <script src="js/modules/artists-view.js?v=43"></script>
   <script src="js/modules/catalog-view.js?v=46"></script>
   <script src="js/modules/playlists-view.js?v=43"></script>
-  <script src="js/modules/liturgical-calendar.js?v=46"></script>
-  <script src="js/modules/parish-manager.js?v=46"></script>
+  <script src="js/modules/liturgical-lectionary.js?v=47"></script>
+  <script src="js/modules/liturgical-calendar.js?v=47"></script>
+  <script src="js/modules/parish-manager.js?v=47"></script>
   <script src="js/modules/assisted-scroll.js?v=44"></script>
   <script src="js/modules/song-viewer.js?v=46"></script>
   <script src="js/modules/ota-updater.js?v=43"></script>
@@ -1551,7 +1552,7 @@
         }
       });
       window.addEventListener('load', () => {
-        navigator.serviceWorker.register('sw.js?v=46').then((reg) => {
+        navigator.serviceWorker.register('sw.js?v=47').then((reg) => {
           reg.update();
         }).catch(() => {});
       });

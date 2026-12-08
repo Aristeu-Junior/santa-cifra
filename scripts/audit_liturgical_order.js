@@ -38,6 +38,13 @@ const DEMOTE_CATEQUESE = new Set([
   'catequese-meu-barco-e-pequeno'
 ]);
 
+const DEMOTE_ANIMATION_OR_DEVOTIONAL = new Set([
+  'erguei-as-maos-pe-marcelo-rossi',
+  'o-vira-de-jesus-pe-marcelo-rossi',
+  'sao-miguel-arcanjo-defendei-nos-no-combate-arkanjos',
+  'pai-nosso-pe-marcelo-rossi'
+]);
+
 function normalizeMoment(raw) {
   const m = String(raw || '').trim();
   if (/^Entrada\b/i.test(m) || /Natal\s*\/\s*Entrada/i.test(m)) return 'Entrada';
@@ -96,6 +103,11 @@ for (const song of songs) {
   if (DEMOTE_CATEQUESE.has(song.id)) {
     song.repertoireType = 'popular';
     song.liturgicalAnalysis = 'Fora da Missa: canto catequético/infantil indicado para encontros e catequese (CNBB Estudos 79).';
+  }
+  if (DEMOTE_ANIMATION_OR_DEVOTIONAL.has(song.id)) {
+    song.repertoireType = 'popular';
+    song.liturgicalMoment = 'Ação de Graças';
+    song.liturgicalAnalysis = 'Fora da Missa: canto de animação, oração devocional ou combate espiritual, impróprio como rito da Missa (IGMR / CNBB Estudos 79).';
   }
 
   // 2. Fix specific wrong liturgical moments

@@ -85,9 +85,12 @@ window.SantaCifra = window.SantaCifra || {};
     const adventStart = getAdventStart(y);
     const refYear = date >= adventStart ? y + 1 : y;
     const rem = refYear % 3;
-    if (rem === 1) return 'Ano A (São Mateus)';
-    if (rem === 2) return 'Ano B (São Marcos)';
-    return 'Ano C (São Lucas)';
+    const sundayCycle = rem === 1 ? 'Ano A (São Mateus)' : (rem === 2 ? 'Ano B (São Marcos)' : 'Ano C (São Lucas)');
+    if (date.getDay() !== 0) {
+      const ferialYear = (y % 2 === 1) ? 'Ano I' : 'Ano II';
+      return sundayCycle + ' • Ferial ' + ferialYear;
+    }
+    return sundayCycle;
   }
 
   /**
@@ -428,8 +431,8 @@ window.SantaCifra = window.SantaCifra || {};
    */
   function buildInfo(date, title, color, rank, season, weekOrNote) {
     const colorNames = { verde: 'Verde', branco: 'Branco', vermelho: 'Vermelho', roxo: 'Roxo', rosa: 'Rosa' };
-    const readings = getDailyReadings(date, title, season, rank);
-    const suggestions = getSongSuggestions(date, title, color, season, rank, readings);
+    const readings = getDailyReadings(date, title, season, rank, weekOrNote);
+    const suggestions = getSongSuggestions(date, title, color, season, rank, readings, weekOrNote);
 
     const isSolenidade = rank === 'Solenidade' || rank === 'Solenidade Litúrgica';
     const isFesta = rank === 'Festa' || rank === 'Festa no Brasil';
@@ -534,85 +537,17 @@ window.SantaCifra = window.SantaCifra || {};
   /**
    * Base de Leituras Bíblicas para o dia
    */
-  function getDailyReadings(date, title, season, rank) {
-    const m = date.getMonth() + 1;
-    const d = date.getDate();
-    const dow = date.getDay();
-
-    // São Martinho de Tours (11 de Novembro) - Citado expressamente pelo usuário!
-    if (m === 11 && d === 11) {
-      return {
-        firstReading: { ref: 'Tt 2, 1-8.11-14', theme: 'Vivamos neste mundo com justiça, sobriedade e piedade, aguardando a bendita esperança.' },
-        psalm: { ref: 'Sl 36 (37)', refrain: 'A salvação dos justos vem de Deus, ele é o refúgio na tribulação!' },
-        gospel: { ref: 'Lc 17, 7-10', theme: '“Somos servos inúteis; fizemos com alegria somente o que devíamos fazer.”' }
-      };
+  function getDailyReadings(date, title, season, rank, weekOrNote) {
+    if (SC.Lectionary && typeof SC.Lectionary.getLectionaryReadings === 'function') {
+      return SC.Lectionary.getLectionaryReadings({
+        date,
+        title,
+        season,
+        rank,
+        weekOrNote,
+        getAdventStart
+      });
     }
-
-    // Santa Cecília (22 de Novembro) - Padroeira dos Músicos!
-    if (m === 11 && d === 22) {
-      return {
-        firstReading: { ref: 'Os 2, 16b.17b.21-22', theme: 'Eu te desposarei para sempre na fidelidade e na misericórdia.' },
-        psalm: { ref: 'Sl 44 (45)', refrain: 'Escutai, minha filha, olhai, ouvi isto: o Rei se encantou com vossa beleza!' },
-        gospel: { ref: 'Mt 25, 1-13', theme: 'As virgens prudentes saem ao encontro do Noivo divino com lâmpadas acesas.' }
-      };
-    }
-
-    // Nossa Senhora Aparecida (12 de Outubro)
-    if (m === 10 && d === 12) {
-      return {
-        firstReading: { ref: 'Est 5, 1b-2; 7, 2b-3', theme: 'Ester suplica pelo seu povo diante do rei.' },
-        psalm: { ref: 'Sl 44 (45)', refrain: 'Escutai, minha filha, olhai: o Rei se encantou com vossa formosura!' },
-        secondReading: { ref: 'Ap 12, 1.5.13a.15-16a', theme: 'Uma Mulher vestida de sol, tendo a lua debaixo dos pés.' },
-        gospel: { ref: 'Jo 2, 1-11', theme: 'As Bodas de Caná: “Fazei tudo o que Ele vos disser!”' }
-      };
-    }
-
-    // Todos os Santos (1 de Novembro)
-    if (m === 11 && d === 1) {
-      return {
-        firstReading: { ref: 'Ap 7, 2-4.9-14', theme: 'Uma multidão imensa de pé diante do Cordeiro, vestidos com vestes brancas.' },
-        psalm: { ref: 'Sl 23 (24)', refrain: 'É assim a geração dos que procuram o Senhor!' },
-        secondReading: { ref: '1Jo 3, 1-3', theme: 'Vede que grande presente de amor o Pai nos deu: sermos chamados filhos de Deus.' },
-        gospel: { ref: 'Mt 5, 1-12a', theme: 'O Sermão da Montanha: As Bem-Aventuranças do Reino dos Céus.' }
-      };
-    }
-
-    // Finados (2 de Novembro)
-    if (m === 11 && d === 2) {
-      return {
-        firstReading: { ref: 'Jó 19, 1.23-27a', theme: '“Eu sei que o meu Redentor vive e que no último dia ressurgirei da terra.”' },
-        psalm: { ref: 'Sl 22 (23)', refrain: 'O Senhor é o meu pastor, nada me faltará!' },
-        secondReading: { ref: 'Rm 5, 5-11', theme: 'A esperança não engana: fomos reconciliados por meio da morte do Seu Filho.' },
-        gospel: { ref: 'Jo 6, 37-40', theme: '“Quem crê no Filho tem a vida eterna, e Eu o ressuscitarei no último dia.”' }
-      };
-    }
-
-    // Leituras típicas de Domingo ou Féria de acordo com a época
-    if (season === 'Quaresma') {
-      return {
-        firstReading: { ref: 'Is 58, 1-9a', theme: 'O verdadeiro jejum é abrir as prisões injustas e saciar o faminto.' },
-        psalm: { ref: 'Sl 50 (51)', refrain: 'Misericórdia, ó Senhor, pois pecamos e necessitamos do Teu perdão!' },
-        gospel: { ref: 'Lc 15, 11-32', theme: 'A Parábola do Filho Pródigo e o abraço do Pai misericordioso.' }
-      };
-    }
-
-    if (season === 'Páscoa') {
-      return {
-        firstReading: { ref: 'At 2, 42-47', theme: 'A primeira comunidade cristã era unida na fração do pão e na oração.' },
-        psalm: { ref: 'Sl 117 (118)', refrain: 'Este é o dia que o Senhor fez: alegremo-nos e nele exultemos!' },
-        gospel: { ref: 'Jo 20, 19-31', theme: 'Jesus aparece aos discípulos e doa a Sua Paz e o Espírito Santo.' }
-      };
-    }
-
-    if (season === 'Advento') {
-      return {
-        firstReading: { ref: 'Is 2, 1-5', theme: 'O Senhor reunirá todas as nações no monte santo de Sua casa.' },
-        psalm: { ref: 'Sl 121 (122)', refrain: 'Que alegria quando me disseram: “Vamos à casa do Senhor!”' },
-        gospel: { ref: 'Mt 24, 37-44', theme: '“Ficai atentos e vigilantes, pois não sabeis a que hora virá o Senhor.”' }
-      };
-    }
-
-    // Tempo Comum padrão
     return {
       firstReading: { ref: 'Fl 4, 10-19', theme: 'Tudo posso Naquele que me fortalece na fé e no amor fraterno.' },
       psalm: { ref: 'Sl 111 (112)', refrain: 'Feliz o homem que teme o Senhor e põe o seu amor em Seus mandamentos!' },
@@ -621,9 +556,16 @@ window.SantaCifra = window.SantaCifra || {};
   }
 
   /**
-   * Curadoria Inteligente de Cantos para o dia
+   * Curadoria Inteligente de Cantos para o dia (IGMR / CNBB Estudos 79)
    */
-  function getSongSuggestions(date, title, color, season, rank, readings) {
+  function getSongSuggestions(date, title, color, season, rank, readings, weekOrNote) {
+    if (SC.Lectionary && typeof SC.Lectionary.recommendSongsForDay === 'function') {
+      const curated = SC.Lectionary.recommendSongsForDay(
+        { date, title, color, season, rank, readings, weekOrNote, getAdventStart },
+        (SC.state && SC.state.songs) || []
+      );
+      if (Array.isArray(curated) && curated.length > 0) return curated;
+    }
     const y = date.getFullYear();
     const dayOfYear = Math.floor((date - new Date(y, 0, 0)) / 86400000);
     const daySeed = y * 366 + dayOfYear;
@@ -914,10 +856,17 @@ window.SantaCifra = window.SantaCifra || {};
     // Moment icons
     const momentIcons = {
       'Entrada': SC.ICONS.door,
+      'Ato Penitencial': SC.ICONS.cross,
+      'Glória': SC.ICONS.sparkle,
       'Salmo': SC.ICONS.book,
+      'Sequência': SC.ICONS.note,
       'Aclamação': SC.ICONS.voice,
+      'Aclamação ao Evangelho': SC.ICONS.voice,
       'Ofertório': SC.ICONS.chalice,
+      'Santo': SC.ICONS.sparkle,
+      'Cordeiro de Deus': SC.ICONS.cross,
       'Comunhão': SC.ICONS.host,
+      'Ação de Graças': SC.ICONS.note,
       'Final': SC.ICONS.send
     };
 
@@ -997,6 +946,14 @@ window.SantaCifra = window.SantaCifra || {};
                   <p class="cal-song-why">
                     <strong>Por que cantar hoje:</strong> ${SC.esc(s.why)}
                   </p>
+                  ${(Array.isArray(s.alternatives) && s.alternatives.length > 0) ? `
+                    <div class="cal-song-alts">
+                      <span class="cal-alt-label">Opções compatíveis:</span>
+                      ${s.alternatives.map(alt => `
+                        <button type="button" class="cal-alt-pill" data-alt-song-id="${SC.esc(alt.songId)}">${SC.esc(alt.title)}</button>
+                      `).join('')}
+                    </div>
+                  ` : ''}
                 </div>
               `;
             }).join('')}
@@ -1026,6 +983,17 @@ window.SantaCifra = window.SantaCifra || {};
     `;
 
     // Vincula o clique nos cards de música para abrir a cifra no Santa Cifra
+    const altBtns = dom.calDayDetailPanel.querySelectorAll('.cal-alt-pill');
+    altBtns.forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const altId = btn.getAttribute('data-alt-song-id');
+        if (altId && SC.openSongView) {
+          SC.openSongView(altId, { history: 'push' });
+        }
+      });
+    });
+
     const songCards = dom.calDayDetailPanel.querySelectorAll('.cal-song-item');
     songCards.forEach(card => {
       const songId = card.getAttribute('data-song-id');
