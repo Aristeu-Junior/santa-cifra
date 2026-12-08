@@ -38,10 +38,10 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Fira+Code:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/tokens.css?v=43">
   <link rel="stylesheet" href="css/layout.css?v=43">
-  <link rel="stylesheet" href="css/catalog.css?v=43">
+  <link rel="stylesheet" href="css/catalog.css?v=46">
   <link rel="stylesheet" href="css/playlists.css?v=43">
   <link rel="stylesheet" href="css/calendar.css?v=43">
-  <link rel="stylesheet" href="css/parish.css?v=43">
+  <link rel="stylesheet" href="css/parish.css?v=46">
   <link rel="stylesheet" href="css/viewer.css?v=43">
   <link rel="stylesheet" href="css/dialogs.css?v=43">
 </head>
@@ -261,7 +261,7 @@
                 <option value="Canção Nova">Canção Nova</option>
                 <option value="Shalom">Comunidade Shalom</option>
                 <option value="Frei Gilson">Frei Gilson, Colo de Deus, Thiago Brado</option>
-                <option value="Anjos">Anjos de Resgate, Rosa de Saron, Celina Borges</option>
+                <option value="Anjos">Anjos de Resgate, Rosa de Saron, Adriana Arydes</option>
                 <option value="Fraternidades">Fraternidades e comunidades</option>
                 <option value="Campanha da Fraternidade">Hinos da Campanha da Fraternidade</option>
                 <option value="Padres e Religiosos">Padres e religiosas</option>
@@ -452,6 +452,10 @@
           </button>
 
           <div class="song-header-actions">
+            <button type="button" class="btn-outline" id="btnPriestSuggestSong" hidden>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M7 8h10"/></svg>
+              <span>Indicar<span class="hide-xs"> na Missa</span></span>
+            </button>
             <button type="button" class="btn-outline" id="btnFavoriteCurrentSong" aria-pressed="false"></button>
             <button type="button" class="btn-outline" id="btnAddCurrentToFolder">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -1394,6 +1398,125 @@
     </form>
   </dialog>
 
+  <!-- ========================================================
+       MODAL 15: CANTOS DA CELEBRAÇÃO (PÁROCO — INDICAR OU DEIXAR LIVRE)
+  ========================================================= -->
+  <dialog class="app-dialog modal-lg" id="priestSuggestSongDialog" closedby="any" aria-labelledby="priestSuggestTitle">
+    <div class="dialog-header">
+      <div>
+        <h2 id="priestSuggestTitle">Cantos da Celebração</h2>
+        <p class="dialog-subtitle" id="priestSuggestSubtitle">Escolha os cantos para esta Missa ou deixe livre ao ministério</p>
+      </div>
+      <form method="dialog">
+        <button class="btn-close-dialog" value="close" aria-label="Fechar cantos da celebração">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </form>
+    </div>
+
+    <div class="dialog-body-padded priest-suggest-body">
+      <div class="priest-mode-segmented" role="group" aria-label="Modo de escolha dos cantos">
+        <button type="button" class="priest-mode-btn active" id="btnModeSuggested" data-mode="suggested">Indicar cantos</button>
+        <button type="button" class="priest-mode-btn" id="btnModeFree" data-mode="free">Deixar escolha livre</button>
+      </div>
+
+      <div id="priestModeFreeNote" class="priest-free-callout" style="display: none;">
+        <p><strong>Escolha livre do ministério</strong></p>
+        <p>O ministério escalado escolherá os cantos seguindo o Tempo Litúrgico e o repertório aprovado para a Santa Missa.</p>
+      </div>
+
+      <div id="priestSuggestWorkflow">
+        <div class="priest-suggest-actions-bar">
+          <button type="button" class="btn-outline-sm" id="btnAutoFillCalendarSongs">Sugerir pelo Calendário do Dia</button>
+          <button type="button" class="btn-text-sm" id="btnClearSuggestedSongs">Limpar lista</button>
+        </div>
+
+        <div class="priest-moments-roadmap" id="priestMomentsRoadmap">
+          <!-- 11 momentos em ordem litúrgica -->
+        </div>
+
+        <div class="priest-inline-picker" id="priestInlinePicker" style="display: none;">
+          <div class="picker-header">
+            <strong id="pickerMomentTitle">Escolher canto</strong>
+            <div class="picker-controls-right">
+              <button type="button" class="picker-scope-btn active" id="btnPickerLitOnly">Para a Missa</button>
+              <button type="button" class="picker-scope-btn" id="btnPickerAllSongs">Todo cancioneiro</button>
+              <button type="button" class="btn-text-sm" id="btnCloseInlinePicker">Fechar</button>
+            </div>
+          </div>
+          <input type="search" id="priestPickerSearchInput" class="dialog-input" placeholder="Buscar canto por título ou autor..." autocomplete="off">
+          <div class="picker-results-list" id="priestPickerResultsList"></div>
+        </div>
+      </div>
+
+      <div class="form-field" style="margin-top: 12px;">
+        <label for="priestSuggestNotesInput">Orientação pastoral (opcional)</label>
+        <input type="text" id="priestSuggestNotesInput" class="dialog-input" maxlength="250" placeholder="Ex: Tom sereno, acolhida simples ou intenção especial">
+      </div>
+
+      <div class="dialog-actions" style="margin-top: 14px;">
+        <button type="button" class="btn-primary-solid btn-block" id="btnSavePriestSuggestions">Salvar orientações</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ========================================================
+       MODAL 16: INDICAR CIFRA ATUAL NA MISSA (ATALHO DO LEITOR)
+  ========================================================= -->
+  <dialog class="app-dialog" id="priestQuickSuggestDialog" closedby="any" aria-labelledby="priestQuickSuggestTitle">
+    <div class="dialog-header">
+      <div>
+        <h2 id="priestQuickSuggestTitle">Indicar Canto na Missa</h2>
+        <p class="dialog-subtitle" id="priestQuickSuggestSongTitle">Música selecionada</p>
+      </div>
+      <form method="dialog">
+        <button class="btn-close-dialog" value="close" aria-label="Fechar indicação rápida">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </form>
+    </div>
+    <div class="dialog-body-padded">
+      <div class="form-field">
+        <label for="quickSuggestMomentSelect">Momento na Ordem Litúrgica</label>
+        <select id="quickSuggestMomentSelect" class="dialog-select">
+          <option value="Entrada">1. Entrada</option>
+          <option value="Ato Penitencial">2. Ato Penitencial</option>
+          <option value="Glória">3. Glória</option>
+          <option value="Salmo">4. Salmo</option>
+          <option value="Aclamação ao Evangelho">5. Aclamação ao Evangelho</option>
+          <option value="Ofertório">6. Ofertório</option>
+          <option value="Santo">7. Santo</option>
+          <option value="Cordeiro de Deus">8. Cordeiro de Deus</option>
+          <option value="Comunhão">9. Comunhão</option>
+          <option value="Ação de Graças">10. Ação de Graças</option>
+          <option value="Final">11. Final</option>
+        </select>
+      </div>
+      <div class="quick-suggest-masses-label">Escolha a celebração da paróquia:</div>
+      <div class="quick-suggest-masses-list" id="quickSuggestMassesList"></div>
+    </div>
+  </dialog>
+
+  <!-- ========================================================
+       MODAL 17: ACESSO RÁPIDO DO PÁROCO
+  ========================================================= -->
+  <dialog class="app-dialog" id="priestQuickAccessDialog" closedby="any" aria-labelledby="priestQuickAccessTitle">
+    <div class="dialog-header">
+      <div>
+        <h2 id="priestQuickAccessTitle">Área Pastoral do Pároco</h2>
+        <p class="dialog-subtitle">Acesso simples para indicar cantos, aprovar ministérios e organizar missas</p>
+      </div>
+      <form method="dialog">
+        <button class="btn-close-dialog" value="close" aria-label="Fechar acesso pastoral">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </form>
+    </div>
+    <div class="dialog-body-padded priest-quick-access-body" id="priestQuickAccessBody">
+      <!-- Renderizado dinamicamente conforme sessão -->
+    </div>
+  </dialog>
+
   <script src="js/transposition.js?v=43"></script>
   <script src="js/chords-data.js?v=43"></script>
   <script src="js/metronome.js?v=43"></script>
@@ -1407,15 +1530,15 @@
 
   <script src="js/modules/icons.js?v=43"></script>
   <script src="js/modules/auth.js?v=43"></script>
-  <script src="js/modules/state.js?v=43"></script>
+  <script src="js/modules/state.js?v=46"></script>
   <script src="js/modules/artist-hits.js?v=43"></script>
   <script src="js/modules/artists-view.js?v=43"></script>
-  <script src="js/modules/catalog-view.js?v=43"></script>
+  <script src="js/modules/catalog-view.js?v=46"></script>
   <script src="js/modules/playlists-view.js?v=43"></script>
-  <script src="js/modules/liturgical-calendar.js?v=43"></script>
-  <script src="js/modules/parish-manager.js?v=43"></script>
+  <script src="js/modules/liturgical-calendar.js?v=46"></script>
+  <script src="js/modules/parish-manager.js?v=46"></script>
   <script src="js/modules/assisted-scroll.js?v=44"></script>
-  <script src="js/modules/song-viewer.js?v=44"></script>
+  <script src="js/modules/song-viewer.js?v=46"></script>
   <script src="js/modules/ota-updater.js?v=43"></script>
   <script src="js/app.js?v=43"></script>
   <script>
@@ -1428,7 +1551,7 @@
         }
       });
       window.addEventListener('load', () => {
-        navigator.serviceWorker.register('sw.js?v=43').then((reg) => {
+        navigator.serviceWorker.register('sw.js?v=46').then((reg) => {
           reg.update();
         }).catch(() => {});
       });

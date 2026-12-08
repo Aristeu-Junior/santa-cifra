@@ -137,6 +137,7 @@ window.SantaCifra.initDOM = function initDOM() {
 
     btnBack: byId('btnBack'),
     btnFavoriteCurrentSong: byId('btnFavoriteCurrentSong'),
+    btnPriestSuggestSong: byId('btnPriestSuggestSong'),
     btnAddCurrentToFolder: byId('btnAddCurrentToFolder'),
     songViewerCoverImg: byId('songViewerCoverImg'),
     songTitle: byId('songTitle'),

@@ -3,6 +3,20 @@
  */
 window.SantaCifra = window.SantaCifra || {};
 
+window.SantaCifra.LITURGICAL_MOMENT_ORDER = [
+  'Entrada',
+  'Ato Penitencial',
+  'Glória',
+  'Salmo',
+  'Aclamação ao Evangelho',
+  'Ofertório',
+  'Santo',
+  'Cordeiro de Deus',
+  'Comunhão',
+  'Ação de Graças',
+  'Final'
+];
+
 window.SantaCifra.renderHeroShowcase = function renderHeroShowcase() {
   const { dom } = window.SantaCifra;
   // Seção "Em Destaque" desativada a pedido do usuário em favor da lista corrida unificada do Cancioneiro
@@ -305,8 +319,21 @@ window.SantaCifra.renderCatalog = function renderCatalog() {
     return;
   }
 
-  // Ordenação inteligente: Mostra as mais famosas e consagradas primeiro (Pe. Zezinho, Pe. Marcelo Rossi, Pe. Fábio de Melo, Frei Gilson, Mons. Jonas Abib, Shalom, etc.)
+  const isLiturgicalOrderMode = state.activeRepertoireTypeFilter === 'liturgica'
+    && state.activeMomentFilter === 'all'
+    && !q;
+
+  // Ordenação: se estiver em "Para a Missa" sem busca/momento específico, respeita a ordem ritual dos 11 momentos da Missa
   filtered.sort((a, b) => {
+    if (isLiturgicalOrderMode) {
+      const order = window.SantaCifra.LITURGICAL_MOMENT_ORDER;
+      const idxA = order.indexOf(a.liturgicalMoment);
+      const idxB = order.indexOf(b.liturgicalMoment);
+      const rankA = idxA === -1 ? 99 : idxA;
+      const rankB = idxB === -1 ? 99 : idxB;
+      if (rankA !== rankB) return rankA - rankB;
+    }
+
     if (q) {
       const aTitle = (a.title || '').toLowerCase();
       const bTitle = (b.title || '').toLowerCase();
@@ -319,8 +346,6 @@ window.SantaCifra.renderCatalog = function renderCatalog() {
       return aTitle.localeCompare(bTitle, 'pt-BR');
     }
 
-    // Página inicial sem busca:
-    // Ordenação estrita por popularidade e mais tocadas no Cancioneiro Católico
     const scoreDiff = window.SantaCifra.getSongPopularityScore(b) - window.SantaCifra.getSongPopularityScore(a);
     if (scoreDiff !== 0) return scoreDiff;
     return (a.title || '').localeCompare(b.title || '', 'pt-BR');
@@ -330,6 +355,7 @@ window.SantaCifra.renderCatalog = function renderCatalog() {
   const BATCH_SIZE = 60;
   let renderedCount = 0;
   let catalogObserver = null;
+  let lastRenderedMoment = null;
 
   function renderNextBatch() {
     const slice = filtered.slice(renderedCount, renderedCount + BATCH_SIZE);
@@ -339,7 +365,20 @@ window.SantaCifra.renderCatalog = function renderCatalog() {
     if (prevWrap) prevWrap.remove();
 
     const frag = document.createDocumentFragment();
-    slice.forEach(song => frag.appendChild(window.SantaCifra.createSongRow(song)));
+    const order = window.SantaCifra.LITURGICAL_MOMENT_ORDER;
+    slice.forEach(song => {
+      if (isLiturgicalOrderMode && song.liturgicalMoment !== lastRenderedMoment) {
+        lastRenderedMoment = song.liturgicalMoment;
+        const stepIdx = order.indexOf(lastRenderedMoment);
+        const divider = document.createElement('div');
+        divider.className = 'catalog-moment-divider';
+        divider.textContent = stepIdx >= 0
+          ? `${stepIdx + 1}. ${lastRenderedMoment}`
+          : (lastRenderedMoment || 'Momento Litúrgico');
+        frag.appendChild(divider);
+      }
+      frag.appendChild(window.SantaCifra.createSongRow(song));
+    });
     dom.songsGrid.appendChild(frag);
     renderedCount += slice.length;
 

@@ -1989,3 +1989,522 @@ input[type="date"].dialog-input { min-width: 0; }
 
 .parish-summary-actions { gap: 0 20px; }
 .btn-text-action { padding: 0; }
+
+/* ==========================================================================
+   V4.1.5 — Serenidade Pastoral, Sub-abas, Ordem Litúrgica e Diálogos Diretos
+   ========================================================================== */
+.parish-layout {
+  max-width: 960px;
+}
+
+.parish-title-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.parish-pastoral-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--gold-tint);
+  border: 1px solid var(--gold-line);
+  color: var(--gold);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.unaffiliated-dual-routes {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: stretch;
+}
+
+.parish-subtabs {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-pill);
+  align-self: flex-start;
+}
+
+.parish-subtab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 18px;
+  border: none;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.parish-subtab:hover {
+  color: var(--text-main);
+}
+
+.parish-subtab.active {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.subtab-count {
+  font-size: 0.8rem;
+  opacity: 0.8;
+  font-variant-numeric: tabular-nums;
+}
+
+.subtab-pending-dot {
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: var(--radius-pill);
+  background: var(--gold);
+  color: var(--bg-surface);
+  font-size: 0.74rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ministries-inline-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sched-repertoire-free-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+
+/* Modal de Cantos da Celebração (Pároco) */
+.priest-suggest-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.priest-mode-segmented {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  padding: 4px;
+  background: var(--bg-subtle);
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-color);
+}
+
+.priest-mode-btn {
+  min-height: 40px;
+  border: none;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.priest-mode-btn.active {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.priest-free-callout {
+  padding: 18px;
+  border-radius: var(--radius-md);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.priest-free-callout p {
+  margin: 0 0 6px;
+}
+
+.priest-free-callout p:last-child {
+  margin-bottom: 0;
+}
+
+.priest-suggest-actions-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.btn-text-sm {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 6px 8px;
+}
+
+.btn-text-sm:hover {
+  color: var(--text-main);
+  text-decoration: underline;
+}
+
+.priest-moments-roadmap {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--bg-surface);
+}
+
+.roadmap-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.roadmap-row:last-child {
+  border-bottom: none;
+}
+
+.roadmap-row.is-editing {
+  background: var(--gold-tint);
+}
+
+.roadmap-moment-label {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  min-width: 170px;
+  flex-shrink: 0;
+}
+
+.roadmap-num {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.roadmap-name {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.roadmap-song-cell {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  flex: 1;
+  min-width: 0;
+}
+
+.roadmap-song-title {
+  font-size: 0.88rem;
+  color: var(--accent);
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.roadmap-row-btns {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.btn-roadmap-choose,
+.btn-roadmap-pick {
+  min-height: 32px;
+  padding: 0 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-color);
+  background: transparent;
+  color: var(--text-main);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-roadmap-choose:hover,
+.btn-roadmap-pick:hover {
+  border-color: var(--accent);
+  background: var(--bg-subtle);
+}
+
+.btn-roadmap-clear {
+  width: 28px;
+  height: 28px;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.btn-roadmap-clear:hover {
+  background: var(--bg-hover);
+  color: var(--text-main);
+}
+
+.priest-inline-picker {
+  margin-top: 12px;
+  padding: 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--gold-line);
+  background: var(--bg-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.picker-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.picker-controls-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.picker-scope-btn {
+  min-height: 30px;
+  padding: 0 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-color);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.picker-scope-btn.active {
+  background: var(--accent);
+  color: var(--on-accent);
+  border-color: var(--accent);
+}
+
+.picker-results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 240px;
+  overflow-y: auto;
+  margin-top: 8px;
+}
+
+.picker-song-option {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 12px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  text-align: left;
+  cursor: pointer;
+}
+
+.picker-song-option:hover {
+  border-color: var(--accent);
+  background: var(--bg-hover);
+}
+
+.picker-song-main {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.picker-song-name {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--text-main);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.picker-song-composer {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+.picker-song-badge {
+  flex-shrink: 0;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+}
+
+.picker-song-badge.badge-lit {
+  background: var(--lit-tint);
+  color: var(--lit);
+}
+
+.picker-song-badge.badge-pop {
+  background: var(--pop-tint);
+  color: var(--pop);
+}
+
+.picker-empty-hint {
+  padding: 16px;
+  text-align: center;
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+}
+
+/* Atalho no Leitor & Acesso Rápido do Pároco */
+.quick-suggest-masses-label {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  margin: 12px 0 8px;
+}
+
+.quick-suggest-masses-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 280px;
+  overflow-y: auto;
+}
+
+.quick-mass-pick-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  background: var(--bg-surface);
+  text-align: left;
+  cursor: pointer;
+}
+
+.quick-mass-pick-btn:hover {
+  border-color: var(--accent);
+  background: var(--bg-subtle);
+}
+
+.quick-mass-pick-btn strong {
+  display: block;
+  font-size: 0.94rem;
+  color: var(--text-main);
+}
+
+.quick-mass-pick-btn span {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+.quick-pick-action {
+  font-weight: 700;
+  color: var(--accent) !important;
+  flex-shrink: 0;
+}
+
+.priest-qa-desc {
+  margin: 0 0 16px;
+  font-size: 0.94rem;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
+.priest-qa-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Toast Sereno */
+.sc-quiet-toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(28px + env(safe-area-inset-bottom, 0px));
+  transform: translate(-50%, 16px);
+  z-index: 120;
+  padding: 11px 20px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-surface);
+  color: var(--text-main);
+  border: 1px solid var(--gold-line);
+  box-shadow: var(--shadow-raised);
+  font-size: 0.9rem;
+  font-weight: 600;
+  max-width: calc(100vw - 32px);
+  text-align: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.sc-quiet-toast.is-visible {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+@media (max-width: 560px) {
+  .roadmap-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+  .roadmap-song-cell {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .parish-subtabs {
+    width: 100%;
+  }
+  .parish-subtab {
+    flex: 1;
+    justify-content: center;
+  }
+}

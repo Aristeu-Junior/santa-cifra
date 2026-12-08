@@ -2262,7 +2262,7 @@ window.SongsCatalogOrdinario = [
     "id": "quero-te-dar-a-paz-padre-zeca",
     "title": "Quero Te Dar a Paz",
     "composer": "Padre Zeca",
-    "liturgicalMoment": "Abraço da Paz",
+    "liturgicalMoment": "Ação de Graças",
     "liturgicalSeason": "Qualquer",
     "originalKey": "G",
     "bpm": 72,
@@ -2343,7 +2343,7 @@ window.SongsCatalogOrdinario = [
     "id": "cordeiro-imolado-comunidade-doce-mae-de-deus",
     "title": "Cordeiro Imolado",
     "composer": "Comunidade Doce Mãe de Deus",
-    "liturgicalMoment": "Cordeiro / Adoração",
+    "liturgicalMoment": "Cordeiro de Deus",
     "liturgicalSeason": "Qualquer",
     "originalKey": "Em",
     "bpm": 72,
@@ -2364,7 +2364,7 @@ window.SongsCatalogOrdinario = [
     "id": "recebereis-uma-forca-do-alto-comunidade-catolica-semente",
     "title": "Recebereis Uma Força do Alto",
     "composer": "Comunidade Católica Sementes do Verbo",
-    "liturgicalMoment": "Pentecostes / Espírito Santo",
+    "liturgicalMoment": "Ação de Graças",
     "liturgicalSeason": "Pentecostes",
     "originalKey": "A7M",
     "bpm": 72,
@@ -2385,7 +2385,7 @@ window.SongsCatalogOrdinario = [
     "id": "lava-me-senhor-comunidade-missao-maria-de-nazare",
     "title": "Lava-me Senhor",
     "composer": "Comunidade Missão Maria de Nazaré",
-    "liturgicalMoment": "Ato Penitencial / Cura",
+    "liturgicalMoment": "Ato Penitencial",
     "liturgicalSeason": "Qualquer",
     "originalKey": "G",
     "bpm": 72,
@@ -2496,7 +2496,7 @@ window.SongsCatalogOrdinario = [
     "id": "cordeiro-de-deus-ministerio-amor-e-adoracao",
     "title": "Cordeiro de Deus",
     "composer": "Ministério Amor e Adoração / Canção Nova",
-    "liturgicalMoment": "Cordeiro",
+    "liturgicalMoment": "Cordeiro de Deus",
     "liturgicalSeason": "Qualquer",
     "originalKey": "C",
     "bpm": 72,
@@ -2646,7 +2646,7 @@ window.SongsCatalogOrdinario = [
     "id": "ha-uma-uncao-de-deus-aqui-thiago-tome",
     "title": "Há Uma Unção de Deus Aqui",
     "composer": "Thiago Tomé / Canção Nova",
-    "liturgicalMoment": "Adoração / Espírito Santo",
+    "liturgicalMoment": "Ação de Graças",
     "liturgicalSeason": "Pentecostes",
     "originalKey": "C",
     "bpm": 68,
@@ -2667,7 +2667,7 @@ window.SongsCatalogOrdinario = [
     "id": "brilhe-a-vossa-luz-pe-ney-brasil",
     "title": "Brilhe a Vossa Lúz",
     "composer": "Pe. Ney Brasil / Hinário Litúrgico CNBB",
-    "liturgicalMoment": "Aclamação / Comunhão",
+    "liturgicalMoment": "Aclamação ao Evangelho",
     "liturgicalSeason": "Qualquer",
     "originalKey": "C",
     "bpm": 104,
@@ -2697,7 +2697,7 @@ window.SongsCatalogOrdinario = [
     "id": "como-e-bom-sentir-fraternidade-o-caminho",
     "title": "Como É Bom Sentir",
     "composer": "Fraternidade O Caminho",
-    "liturgicalMoment": "Adoração / Espírito Santo",
+    "liturgicalMoment": "Ação de Graças",
     "liturgicalSeason": "Qualquer",
     "originalKey": "G",
     "bpm": 72,
@@ -2748,7 +2748,7 @@ window.SongsCatalogOrdinario = [
     "id": "o-coracao-do-homem-dom-carlos-alberto-navarro",
     "title": "O Coração do Homem",
     "composer": "Dom Carlos Alberto Navarro",
-    "liturgicalMoment": "Ato Penitencial / Quaresma",
+    "liturgicalMoment": "Ato Penitencial",
     "liturgicalSeason": "Quaresma",
     "originalKey": "C",
     "bpm": 72,
@@ -2778,7 +2778,7 @@ window.SongsCatalogOrdinario = [
     "id": "vem-espirito-santo-fraternidade-casa-de-maria",
     "title": "Vem Espírito Santo",
     "composer": "Fraternidade Casa de Maria",
-    "liturgicalMoment": "Pentecostes / Espírito Santo",
+    "liturgicalMoment": "Ação de Graças",
     "liturgicalSeason": "Pentecostes",
     "originalKey": "D",
     "bpm": 72,
@@ -2821,7 +2821,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​D       D/C     G/B              G/Bb\n​Com alegria bebereis, do manancial\n\n​      D\n​Da salvação\n\n​        D/C     G/B              G/Bb\n​Com alegria bebereis, do manancial da\n\n​A    Bm\n​Salvação\n\n​      Bm/A            Em          A\n​Eis o Deus, meu salvador, Eu confio e\n\n​      Bm\n​Nada temo\n\n​    Bm/A           Em              A\n​O Senhor é minha força, Meu louvor e\n\n​          C\n​Salvação\n\n​                   G/B             D\n​O Senhor é minha força, Meu louvor e\n\n​         A\n​Salvação\n\n​ C             G/B             D\n​Com alegria bebereis do manancial da\n\n​  A        G   A       D\n​Salvação\n\n​D/C      G/B                G/Bb\n​Com alegria bebereis,  do manancial da\n\n​A      Bm\n​Salvação\n\n​   Bm/A          Em            A\n​E direis naquele dia: \"Dai louvores ao\n\n​   Bm\n​ Senhor\n\n​   Bm/A            Em           A\n​Invocai seu santo nome, Anunciai suas\n\n​    C\n​Maravilhas\n\n​                 G/B                D\n​Entre os povos proclamai Que seu nome\n\n​             A    C\n​É o mais sublime\n\n​                 G/B                D\n​Entre os povos proclamai Que seu nome\n\n​              A    G   A       D\n​ É o mais sublime\n\n​        D/C     G/B               G/Bb\n​Com alegria bebereis,  do manancial da\n\n​A    Bm\n​Salvação\n\n​ Bm/A                Em\n​Louvai, cantando ao nosso Deus, Que\n\n​        A              Bm\n​ Fez prodígios e portentos\n\n​   Bm/A            Em          A\n​Publicai em toda terra Suas grandes\n\n​    C\n​Maravilhas\n\n​                    G/B           D\n​Exultai, cantando alegres, Habitantes\n\n​    A    C\n​De Sião\n\n​                      G/B\n​Porque é grande em vosso meio O Deus\n\n​ D            A  B E\n​Santo de Israe-el.\"\n\n​        E/D     A/C#              A/C\n​Com alegria bebereis, do manancial da\n\n​     E\n​Salvação\n\n​        E/D     A/C#              A/C\n​Com alegria bebereis,  do manancial\n\n​A/B          E\n​     Da salvação",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -2840,18 +2840,9 @@ window.SongsCatalogOrdinario = [
     "isSimple": true,
     "chordCount": 5,
     "youtubeUrl": "",
-    "liturgicalAnalysis": {
-      "status": "Aprovado para Liturgia",
-      "score": 92,
-      "documentRef": "IGMR / Hinário Litúrgico CNBB",
-      "biblicalRef": "",
-      "justification": "Canto litúrgico adequado ao momento ritual indicado.",
-      "repertoireType": "liturgical",
-      "specialDay": "Missa Dominical e Celebrações",
-      "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
-    },
+    "liturgicalAnalysis": "Fora da Missa: canto de invocação/louvor, não reproduz o texto oficial do Sanctus (IGMR 79).",
     "cifra": "​(Dalvimar Gallo e Edson Moreira)\n\n​Am                    F             G\n​QUANDO O ESPÍRITO DE DEUS DESCEU,\n\n​                           Am\n​A SANTA IGREJA ENTÃO NASCEU !\n\n​                     F      G               Am\n​COMO FOGO VEIO EM NÓS MORAR PARA NOS PURIFICAR!\n\n​C               G\n​VEM ESPÍRITO RESTAURA A NOSSA FÉ\n\n​Dm                  F      G\n​VEM NOS DAR A ETERNA LUZ\n\n​Am                           F\n​PRA QUE O MUNDO GLORIFIQUE O PAI\n\n​G                  Am\n​QUE NOS ENVIOU JESUS.\n\n​    C                   Am       G\n​VEM ESPÍRITO SANTO DE DEUS EM NÓS\n\n​      F             E\n​VEM PRA NOS CURAR, CORAÇÕES VEM QUEIMAR.\n\n​   Am                                    F\n​VEM LIVRAR-NOS DO ALGOZ, DO INIMIGO ATROZ.\n\n​        C     G      Am\n​VEM ESPÍRITO SANTO DE DEUS!\n\n​       F        G         Am\n​SANTO ESPÍRITO VEM SOBRE NÓS.\n\n​Am                 F         G              Am\n​VEM ESPÍRITO NOS PREPARAR PARA A VOLTA DO SENHOR.\n\n​                        F         G\n​FORTALECENDO OS NOSSOS CORAÇÕES,\n\n​                      Am\n​POIS TU ÉS O DEUS AMOR!\n\n​C                      G\n​VEM MOLDAR, ENSINAR, VEM SER A LUZ!\n\n​Dm                F   G\n​LUZ QUE NOS CONDUZ.\n\n​Am                             F\n​E PRA QUE O MUNDO GLORIFIQUE O PAI,\n\n​G                    Am\n​TRAZ DE NOVO A NÓS JESUS!\n\n​    C                  Am       G\n​VEM ESPÍRITO SANTO DE DEUS EM NÓS\n\n​    F                E\n​VEM PRA NOS CURAR, CORAÇÕES VEM QUEIMAR.\n\n​Am                                     F\n​VEM LIVRAR-NOS DO ALGOZ, DO INIMIGO ATROZ.\n\n​       C         G        Am\n​VEM ESPÍRITO SANTO DE DEUS!\n\n​      F        G            Am\n​SANTO ESPÍRITO VEM SOBRE NÓS.\n\n​C  Am G F E   Am   F   C G Am    F   G    Am\n\n​     F                       C\n​DISSIPA TODA TREVA, ILUMINA O NOSSO SER,\n\n​     E                     Am\n​E QUEIMA TODO O NOSSO DESAMOR\n\n​     F                       C\n​RETIRA A NOSSA VAIDADE, ORGULHO E TODA DOR!\n\n​Dm                   E\n​VEM ESPÍRITO CONSOLADOR",
-    "repertoireType": "liturgical",
+    "repertoireType": "popular",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -2859,7 +2850,7 @@ window.SongsCatalogOrdinario = [
     "id": "comunidade-catolica-missao-maria-de-nazare-aclamacao",
     "title": "Aclamação",
     "composer": "Comunidade Missão Maria de Nazaré",
-    "liturgicalMoment": "Aclamação",
+    "liturgicalMoment": "Aclamação ao Evangelho",
     "liturgicalSeason": "Qualquer",
     "originalKey": "D",
     "bpm": 104,
@@ -2881,7 +2872,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​    D               G\n​Aleluia aleluia aleluia\n\n​   Bm        A\n​Aleluia aleluia\n\n​    D               G\n​Aleluia aleluia aleluia\n\n​   Bm        A\n​Aleluia aleluia",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -2911,7 +2902,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​D  G    A   D   G   A  Bm             G A\n​Glóoooria, glooooória a Deus nas alturas\n\n​Bm       F#m          Bm       G          D    G  A  G      D     G\n​E paz na terra aos homens, aos homens por Ele amados Senhor Deus, Rei dos\n\n​ D         G         D  G A     G          D     G        D     G\n​Céus, Deus Pai todo poderoso    Nós vos louvamos vos bendizemos vos\n\n​    A Bm         G      D     G         D     G          A\n​Adoramos    vos glorificamos vos damos graças por vossa imensa\n\n​D  G    A   D   G   A  Bm             G A\n​Glóoooria, glooooória a Deus nas alturas\n\n​Bm            F#m     G          A         Bm        F#m            G\n​Senhor Jesus Cristo, Filho Unigênito Senhor Deus, Cordeiro de Deus, Filho de\n\n​     A    G         D        G       D      G       A       Bm   G\n​Deus Pai Vós que tirais o pecado do mundo, tende piedade de nós Vós que\n\n​   D        G       D         G            A Bm   G       D          G\n​Tirais o pecado do mundo, acolhei a nossa súplica Vós que estais à direita do\n\n​ D   G        A       D G A\n​Pai Tende piedade de nós\n\n​    Bm      F#m       G       A     Bm      F#m       G     D\n​Só vós sois Santo Só vós o Senhor Só vós o Altíssimo, Jesus Cristo Com o\n\n​   G      D        G              A\n​Espírito Santo Na glória de Deus Pai\n\n​D  G    A   D   G   A  Bm             G A\n​Glóoooria, glooooória a Deus nas alturas",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -2941,7 +2932,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​C           F  G\n​O Senhor  é santo\n\n​Am          F  G\n​O Senhor é santo\n\n​Am         F G\n​O Senhor é santo\n\n​ G#       A#       C\n​Santo é o Senhor\n\n​Am               Em      F      G   C    C G\n​Céus e terras proclamam a vossa glória\n\n​Am           Em\n​Hosana nas alturas\n\n​   F       G\n​Hosanas ao Senhor\n\n​Am           Em              F      G   C    C G\n​Bendito é aquele que vem em nome do Senhor\n\n​Am           Em\n​Hosana nas alturas\n\n​   F       G\n​Hosanas ao Senhor",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -2960,18 +2951,9 @@ window.SongsCatalogOrdinario = [
     "isSimple": true,
     "chordCount": 4,
     "youtubeUrl": "",
-    "liturgicalAnalysis": {
-      "status": "Aprovado para Liturgia",
-      "score": 92,
-      "documentRef": "IGMR / Hinário Litúrgico CNBB",
-      "biblicalRef": "",
-      "justification": "Canto litúrgico adequado ao momento ritual indicado.",
-      "repertoireType": "liturgical",
-      "specialDay": "Missa Dominical e Celebrações",
-      "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
-    },
+    "liturgicalAnalysis": "Fora da Missa: canto de invocação/louvor, não reproduz o texto oficial do Sanctus (IGMR 79).",
     "cifra": "​   E        C#m\n​1.Quero ser Santo tabernáculo,\n\n​        A      B            A      B\n​como a Mãe de Deus, como a Mãe de Deus.\n\n​   E        C#m\n​E acolher o mais sublime amor\n\n​        A      B            A       B\n​Como a Mãe de Deus, como a Mãe de Deus.\n\n​           E       C#m    A           B\n​Ref.: És plena de graça, és Porta do céu\n\n​   E      C#m   A             B\n​Pequenina serva, Mãe do meu Senhor. ( 2x )\n\n​                            (A)          (B)       (E)\n\n​   E              C#m\n​2.Neste colo de mãe eu quero estar,\n\n​      A       B       A           B\n​E sentir que há, segurança e proteção\n\n​  E               C#m\n​E ao Teu Filho, quero me consagrar\n\n​       A      B      A        B\n​E só a Ele amar, e só a Ele amar.",
-    "repertoireType": "liturgical",
+    "repertoireType": "popular",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -2979,7 +2961,7 @@ window.SongsCatalogOrdinario = [
     "id": "comunidade-recado-cordeiro-de-deus-canticos-para-a-missa",
     "title": "Cordeiro de Deus - Cânticos Para a Missa",
     "composer": "Comunidade Recado",
-    "liturgicalMoment": "Cordeiro",
+    "liturgicalMoment": "Cordeiro de Deus",
     "liturgicalSeason": "Qualquer",
     "originalKey": "D",
     "bpm": 78,
@@ -3001,7 +2983,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​[Intro] A  A7M  A\n\n​A                       D               C#m7\n​Cordeiro de Deus que tirais o pecado do mundo\n\n​D       C#m7     F#m7      Bm7      D       E\n​Tende piedade de nós,     tende piedade de nós\n\n​A                  D                C#m7\n​Cordeiro de Deus que tiras o pecado do mundo\n\n​D       C#m7     F#m7     Bm7        D       C F/G\n​Tende piedade de nós,     tende piedade de nós\n\n​C          F                 Em7\n​Cordeiro de Deus que tirais o pecado do mundo\n\n​F         Em7    Am7      Dm7        F/G   C\n​Dai-nos a Vossa paz,     dai-nos a Vossa paz",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3031,7 +3013,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​G          D/F#         Em               C  Am      D\n​Será assim abençoado todo aquele que teme o Senhor\n\n​G          D/F#         Em               C  Am      D\n​Será assim abençoado todo aquele que teme o Senhor\n\n​Em                 D         C   D#º\n​Feliz és tu, se temes o Senhooor\n\n​  Em        D          C      D#º\n​E tri ... lhas seus caminho...os\n\n​       Em            Em7M  Em7    A/C#\n​Do trabalho de tuas mãos hás de viver\n\n​         Am      C       D        Em   D/F#\n​Serás feli ... iz,       tudo irá bem\n\n​G          D/F#         Em               C  Am      D\n​Será assim abençoado todo aquele que teme o Senhor\n\n​G          D/F#         Em               C  Am      D\n​Será assim abençoado todo aquele que teme o Senhor\n\n​Em                 D             C    D#º\n​A tua esposa é uma videira bem fecunda\n\n​  Em    D          C   D#º\n​No coração da tua casaaa\n\n​        Em            Em7M    Em7    A/C#\n​Os teus filhos são rebentos de oliveira\n\n​     Am      C   D      Em   D/F#\n​Ao redo ... or de tua mesa\n\n​G          D/F#         Em               C  Am      D\n​Será assim abençoado todo aquele que teme o Senhor\n\n​G          D/F#         Em               C  Am      D\n​Será assim abençoado todo aquele que teme o Senhor\n\n​Em           D             C   D#º\n​Será assim abençoado todo homem\n\n​  Em    D    C    D#º\n​Que teme o Senhooor\n\n​     E     Em7M    Em7    A/C#\n​O Senhor te abençoe de Sião\n\n​     Am     C     D    Em   D/F#\n​Cada di ... ia de tua vida\n\n​G          D/F#         Em               C  Am      D\n​Será assim abençoado todo aquele que teme o Senhor\n\n​G          D/F#         Em               C  Am      D\n​Será assim abençoado todo aquele que teme o Senhor\n\n​G          D/F#         Em               C  Am      D\n​Será assim abençoado todo aquele que teme o Senhor\n\n​G          D/F#         Em               C  Am      D\n​Será assim abençoado todo aquele que teme o Senhor",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3061,7 +3043,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​  E     A     C#m  A                B\n​Senhor, nossa paz, tende piedade de nós\n\n​A         B     C°         C#m B\n​  Senhor, tende piedade de nós!\n\n​A         B                E\n​  Senhor, tende piedade de nós!\n\n​E           A     C#m\n​  Ó Cristo, nossa páscoa\n\n​A                B\n​Tende piedade de nós!\n\n​A           B     C°         C#m  B\n​  Ó Cristo, tende piedade de nós!\n\n​A           B                E\n​  Ó Cristo, tende piedade de nós!\n\n​E         A     C#m   A                B\n​  Senhor, nossa vida, tende piedade de nós!\n\n​A         B     C°         C#m B\n​  Senhor, tende piedade de nós!\n\n​A         B                E\n​  Senhor, tende piedade de nós!",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3069,7 +3051,7 @@ window.SongsCatalogOrdinario = [
     "id": "coral-palestrina-aleluia-eu-vos-escolhi-foi-do-meio-do-mundo",
     "title": "Aleluia - Eu vos escolhi foi do meio do mundo",
     "composer": "Coral Palestrina",
-    "liturgicalMoment": "Aclamação",
+    "liturgicalMoment": "Aclamação ao Evangelho",
     "liturgicalSeason": "Qualquer",
     "originalKey": "C",
     "bpm": 108,
@@ -3091,7 +3073,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​   C      D  G\n​Aleluia, ALELUIA\n\n​   D        G\n​Aleluia, ALELUIA! (BIS)\n\n​    G                           C\n​Eu VOS ESCOLHI, FOI DO MEIO DO MUNDO\n\n​  Am          C       D         G\n​A FIM DE QUE DEIS UM FRUTO QUE DURE\n\n​                        G7      C\n​Eu VOS ESCOLHI, FOI DO MEIO DO MUNDO\n\n​         G        D      G\n​Amém! ALELUIA, ALELUIA! AMÉM!\n\n​   C      D  G\n​Aleluia, ALELUIA\n\n​   D        G\n​Aleluia, ALELUIA! (BIS)",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3110,18 +3092,9 @@ window.SongsCatalogOrdinario = [
     "isSimple": false,
     "chordCount": 10,
     "youtubeUrl": "",
-    "liturgicalAnalysis": {
-      "status": "Aprovado para Liturgia",
-      "score": 92,
-      "documentRef": "IGMR / Hinário Litúrgico CNBB",
-      "biblicalRef": "",
-      "justification": "Canto litúrgico adequado ao momento ritual indicado.",
-      "repertoireType": "liturgical",
-      "specialDay": "Missa Dominical e Celebrações",
-      "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
-    },
+    "liturgicalAnalysis": "Fora da Missa: canto de invocação/louvor, não reproduz o texto oficial do Sanctus (IGMR 79).",
     "cifra": "​(intro) D  E  (3x)\n\n​        F#m  F#m/E ( D  E ) A  A/D  A\n\n​A              D         E            A        Bm    Bm/A      E\n​Deus amor, meu defensor, espírito de luz... me faz amigo de Jesus...\n\n​A             D              C#m              F#m  Bm        D         A\n​Grande autor dos dons do céu, mora em meu coração, daí-me o dom da oração\n\n​         D      E           D         E            D      E\n​Santo Espírito vem... repousar sobre nós, Santo Espírito vem... sobre\n\n​ F#m  F#m/E          D      E          D         E            D      E\n​nós...      Santo Espírito vem... habitar entre nós, Santo Espírito vem...\n\n​      F#m  F#m/E  D  E  A  A4\n​sobre nós...\n\n​A              D          E              A        Bm      Bm/A    E\n​Deus amor, sem ti eu sou, um jardim sem flor, sou seco, e sem   valor...\n\n​A            D          C#m               F#m  Bm    D      A\n​Fertiliza o meu pensar, santo orvalho de amor, doce consolador....\n\n​(refrão)\n\n​         D      E           D         E            D      E\n​Santo Espírito vem... repousar sobre nós, Santo Espírito vem... sobre\n\n​ F#m  F#m/E          D      E          D         E            D      E\n​nós...      Santo Espírito vem... habitar entre nós, Santo Espírito vem...\n\n​      F#m  F#m/E\n​sobre nós...\n\n​(solo)  Bm  C#m  Bm  D  A   D  E  D  E  A  A4  A\n\n​(refrão 3x)\n\n​             F#m    F#m/E  D  A\n​Vem santo Espírito aqui...",
-    "repertoireType": "liturgical",
+    "repertoireType": "popular",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3151,7 +3124,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​    D               E      A    Em A7       D          E       F#m\n​Enviai o vosso Espírito Senhor,       e da terra toda face renovai\n\n​    D             C#     F#m                 A        E        A\n​Enviai o vosso Espírito Senhor,      e da terra toda face renovai\n​1 vez A7\n\n​     Am            G        F\n​Bendize óh minha alma ao Senhor\n\n​       Am            G               F\n​Oh meu Deus e meu Senhor como sois grande\n\n​        Am           G            F\n​De majestade e esplendor vos revestis\n\n​      Am           G              E\n​E de luz vos envolvei  como no manto\n\n​   D               E      A     Em A7       D          E       F#m\n​Enviai o vosso Espírito Senhor,       e da terra toda face renovai\n\n​    D             C#     F#m                 A        E        A\n​Enviai o vosso Espírito Senhor,      e da terra toda face renovai\n​1 vez A7\n\n​    Am            G          F\n​A terra vós firmaste em suas bases\n\n​       Am          G          F\n​Ficará firme pelo séculos sem fim\n\n​   Am          G            F\n​Os mares a cobriam como um manto\n\n​     Am          G            E\n​E as águas envolviam as montanhas\n\n​   D               E      A     Em A7       D          E       F#m\n​Enviai o vosso Espírito Senhor,       e da terra toda face renovai\n\n​    D             C#     F#m                 A        E        A\n​Enviai o vosso Espírito Senhor,      e da terra toda face renovai\n​1 vez A7\n\n​         Am                 G          F\n​Fazeis brotar em meio aos Vales as nascentes\n\n​      Am        G                 F\n​Que passam serpeando entre as montanhas\n\n​         Am           G             F\n​As suas margens vem morar os passarinhos\n\n​         Am            G            E\n​Entre os Ramos eles erguem o seu canto\n\n​   D               E      A     Em A7       D          E       F#m\n​Enviai o vosso Espírito Senhor,       e da terra toda face renovai\n\n​    D             C#     F#m                 A        E        A\n​Enviai o vosso Espírito Senhor,      e da terra toda face renovai\n​1 vez A7\n\n​          Am           G        F\n​De vossa casa as montanhas irrigais\n\n​             Am       G              F\n​Com Vossos frutos saciais a terra inteira\n\n​         Am                G            F\n​Fazeis crescer os verdes pastos para o gado\n\n​         Am           G             E\n​E as plantas que são úteis para o homem\n\n​   D               E      A     Em A7       D          E       F#m\n​Enviai o vosso Espírito Senhor,       e da terra toda face renovai\n\n​    D             C#     F#m                 A        E        A\n​Enviai o vosso Espírito Senhor,      e da terra toda face renovai\n​1 vez A7\n\n​          Am         G              F\n​Quão numerosas ó senhor são vossas obras\n\n​   Am      G               F\n​E que sabedoria em todas elas\n\n​            Am              G       F\n​Encheu-se a terra com as vossas criaturas\n\n​    Am           G         E\n​Bendize ó minha alma ao Senhor\n\n​   D               E      A     Em A7       D          E       F#m\n​Enviai o vosso Espírito Senhor,       e da terra toda face renovai\n\n​    D             C#     F#m                 A        E        A\n​Enviai o vosso Espírito Senhor,      e da terra toda face renovai\n​1 vez A7",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3181,7 +3154,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​D        A          G              A\n​Feliz o homem sem pecado em seu caminho,/\n\n​        G            Em7            A4    A\n​que na lei do Senhor Deus vai progredindo!\n\n​D        A           G             A\n​Feliz o homem sem pecado em seu caminho/\n\n​         G            Em7  A        D\n​que na lei do Senhor Deus vai progredindo!/\n\n​             Em7        D/F#     G     A\n​  - Feliz o homem sem pecado em seu caminho/\n\n​       Em7           D/F#        G    A\n​que na lei do Senhor Deus vai progredindo!/\n\n​            G           Em7            A\n​    Feliz o homem que observa seus preceitos/\n\n​     G/B     C             A\n​e de todo coração procura a Deus\n\n​ - Os vossos mandamentos vós nos destes,/\n​para serem fielmente observados./\n​Oxalá, seja bem firme a minha vida/\n​em cumprir vossa vontade e vossa lei!\n\n​ - Sede bom com vosso servo e viverei/\n​e guardarei vossa palavra, ó Senhor./\n​Abri meus olhos e então contemplarei/\n​as maravilhas que encerra a vossa lei.\n\n​ - Ensinai-me a viver vossos preceitos;/\n​quero guardá-los fielmente até o fim!/\n​Dai-me o saber, e cumprirei a vossa lei/\n​e de todo coração a guardarei.",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3211,7 +3184,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​         E                F#\n​- Só em Deus a minha alma tem repouso,/\n\n​G#m7                 E         F#       G#m7  B/D#\n​ só ele é meu rochedo e salvação.\n\n​         E                F#\n​- Só em Deus a minha alma tem repouso,/\n\n​G#m7    G#m7/F#     E          F#   F#/E F# B/D# E\n​só ele é meu rochedo e salvação.\n\n​         E\n​- Só em Deus a minha alma tem repouso,/\n\n​F#                   E                                F#\n​porque dele é que me vem a salvação!/\n\n​       A         E/G#             B\n​Só ele é meu rochedo e salvação,/\n\n​          F#/A#    F#         E           B/D#\n​a fortaleza, onde encontro segurança!\n\n​                E\n​- A minha glória e salvação estão em Deus;/\n\n​     F#                     E                         F#\n​o meu refúgio e rocha firme é o Senhor!/\n\n​        A            E/G#               B\n​Povo todo, esperai sempre no Senhor,/\n\n​     F#/A#          F#          E          B/D#\n​e abri diante dele o coração.",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3241,7 +3214,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​G               D/F#           Em        C9  D          G\n​O Senhor deu a comer o pão do céu, a comer o pão do céu\n\n​      Em                       Am\n​Tudo aquilo que ouvimos e aprendemos\n\n​   D                              G\n​E transmitiram para nós os nossos pais\n\n​Em                                 Am\n​Não haveremos de ocultar a nossos filhos\n\n​        D\n​Mas à nova geração nós contaremos\n\n​                   C      D    G   D7\n​As grandezas do Senhor e seu poder\n\n​   Em                               Am\n​Ordenou, então, às nuvens lá dos céus\n\n​        D                       G\n​E as comportas das alturas fez abrir\n\n​ Em                             Am\n​Fez chover-lhes o maná e alimentou-os\n\n​       D                         G\n​E lhes deu para comer o pão do céu\n\n​ Em                           Am\n​O homem se nutriu do pão dos anjos\n\n​     D                        G\n​E mandou-lhes alimento em abundância\n\n​ Em                           Am\n​Conduziu-os para a Terra Prometida\n\n​       D                          G\n​Para o Monte que seu braço conquistou",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3249,7 +3222,7 @@ window.SongsCatalogOrdinario = [
     "id": "fraternidade-caminho-agnus-dei-cordeiro-de-deus",
     "title": "Agnus Dei (Cordeiro de Deus)",
     "composer": "Fraternidade O Caminho",
-    "liturgicalMoment": "Cordeiro",
+    "liturgicalMoment": "Cordeiro de Deus",
     "liturgicalSeason": "Qualquer",
     "originalKey": "Gm",
     "bpm": 72,
@@ -3271,7 +3244,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​Dm    Gm\n​Agnus Dei\n\n​     A              Dm\n​Qui tollis peccata mundi\n\n​Bb9      C9\n​Miserere nobis\n\n​Bb9      C9\n​Miserere nobis\n\n​Dm    Gm\n​Agnus Dei\n\n​     A              Dm\n​Qui tollis peccata mundi\n\n​Bb9      C9\n​Miserere nobis\n\n​Bb9      C9     D#°\n​Miserere nobis\n\n​Em    C9\n​Agnus Dei\n\n​     D                Em\n​Qui tollis peccata mundi\n\n​C9          D\n​Dona nobis pacem\n\n​C9          D\n​Dona nobis pacem\n\n​C9          D   E\n​Dona nobis Pacem",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3279,7 +3252,7 @@ window.SongsCatalogOrdinario = [
     "id": "frei-fabreti-aclamacao-do-evangelho",
     "title": "Aclamação Do Evangelho",
     "composer": "Frei Fabreti",
-    "liturgicalMoment": "Aclamação",
+    "liturgicalMoment": "Aclamação ao Evangelho",
     "liturgicalSeason": "Qualquer",
     "originalKey": "A",
     "bpm": 104,
@@ -3301,7 +3274,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​[Intro] A  E  A  D\n\n​        A  E  A\n\n​A                D\n​Aleluia, ALELUIA ALELUIA, ALELUIA!\n\n​     A      E7         A\n​Aleluia, ALELUIA, ALELUIA!\n\n​   D        A        E7         A\n​Aleluia, ALELUIA! ALELUIA, ALELUIA!\n\n​F#m.                                Bm\n​Vinde A MIM, TODOS VÓS QUE ESTAIS CANSADOS\n\n​E                         A\n​E PENAIS A CARREGAR PESADO FARDO\n\n​F#m                          Bm\n​E DESCANSO EU VOS DAREI, DIZ O SENHOR\n\n​E                        A\n​E DESCANSO EU VOS DAREI, DIZ O SENHOR\n\n​A                D\n​Aleluia, ALELUIA ALELUIA, ALELUIA!\n\n​     A      E7         A\n​Aleluia, ALELUIA, ALELUIA!\n\n​   D        A        E7         A\n​Aleluia, ALELUIA! ALELUIA, ALELUIA!",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3309,7 +3282,7 @@ window.SongsCatalogOrdinario = [
     "id": "frei-fabreti-ale-ale-aleluia",
     "title": "Alê, Alê, Aleluia",
     "composer": "Frei Fabreti",
-    "liturgicalMoment": "Aclamação",
+    "liturgicalMoment": "Aclamação ao Evangelho",
     "liturgicalSeason": "Qualquer",
     "originalKey": "D",
     "bpm": 108,
@@ -3331,7 +3304,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​ D    A   G    D\n​Alê, alê, aleluia\n\n​ D    A             G        D\n​Alê, alê, aleluia, alê, aleluia\n\n​        A   G     D            A  G     D\n​Vamos ouvir, aleluia. Jesus falar, aleluia\n\n​       A                G              D\n​O Evangelho, aleluia, alê, vai nos libertar\n\n​       A                G               D\n​O Evangelho, aleluia, alê, vai nos libertar",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3339,7 +3312,7 @@ window.SongsCatalogOrdinario = [
     "id": "frei-fabreti-aleluia-bendizei-ao-senhor-deus-os-seus-poderes",
     "title": "Aleluia - Bendizei ao Senhor Deus, os seus poderes",
     "composer": "Frei Fabreti",
-    "liturgicalMoment": "Aclamação",
+    "liturgicalMoment": "Aclamação ao Evangelho",
     "liturgicalSeason": "Qualquer",
     "originalKey": "F#m",
     "bpm": 108,
@@ -3361,7 +3334,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​A  F#m    D  E\n​Alelu-ia, ALELU-IA!\n\n​   A  F#m    D  A\n​Alelu-ia, ALELU-IA!\n\n​     A                             E\n​Bendizei AO SENHOR DEUS, OS SEUS PODERES\n\n​Bm                               E\n​Seus MINISTROS QUE FAZEIS SUA VONTADE!\n\n​   A  F#m    D  E\n​Alelu-ia, ALELU-IA!\n\n​   A  F#m    D  A\n​Alelu-ia, ALELU-IA!",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3369,7 +3342,7 @@ window.SongsCatalogOrdinario = [
     "id": "frei-fabreti-aleluia-convertei-vos-e-crede-no-evangelho",
     "title": "Aleluia - Convertei Vos e Crede No Evangelho",
     "composer": "Frei Fabreti",
-    "liturgicalMoment": "Aclamação",
+    "liturgicalMoment": "Aclamação ao Evangelho",
     "liturgicalSeason": "Qualquer",
     "originalKey": "D",
     "bpm": 108,
@@ -3391,7 +3364,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​D           D7    G\n​Aleluia, aleluia, aleluia, aleluia!\n\n​     D      A7         D\n​Aleluia, aleluia, aleluia!\n\n​   G        D        A7         D\n​Aleluia, aleluia, aleluia, aleluia!\n\n​Bm                           Em\n​Convertei-vos e crede no evangelho\n\n​G                             A7\n​Pois, o reino de deus está chegando!\n\n​D           D7    G\n​Aleluia, aleluia, aleluia, aleluia!\n\n​     D      A7         D\n​Aleluia, aleluia, aleluia!\n\n​   G        D        A7         D\n​Aleluia, aleluia, aleluia, aleluia!",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3399,7 +3372,7 @@ window.SongsCatalogOrdinario = [
     "id": "frei-fabreti-aleluia-disse-a-mae-de-jesus-aos-serventes",
     "title": "Aleluia! Disse a Mãe de Jesus Aos Serventes",
     "composer": "Frei Fabreti",
-    "liturgicalMoment": "Aclamação",
+    "liturgicalMoment": "Aclamação ao Evangelho",
     "liturgicalSeason": "Qualquer",
     "originalKey": "D",
     "bpm": 108,
@@ -3421,7 +3394,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​D              D7         G\n​Aleluia, aleluia,      aleluia, aleluia!\n\n​   D        A7            D\n​Aleluia, aleluia, aleluia!\n\n​  G           D          A7            D\n​Aleluia, aleluia, aleluia, aleluia!\n\n​Bm                                  Em\n​    Disse a Mãe de Jesus aos serventes\n\n​G                                  A\n​   “Fazei tudo o que Ele disser!”\n\n​D              D7         G\n​Aleluia, aleluia,      aleluia, aleluia!\n\n​     D        A7         D\n​Aleluia, aleluia, aleluia!\n\n​    G       D          A7            D\n​Aleluia, aleluia, aleluia, aleluia!",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3429,7 +3402,7 @@ window.SongsCatalogOrdinario = [
     "id": "frei-fabreti-aleluia-jesus-vai-falar",
     "title": "Aleluia, Jesus vai falar!",
     "composer": "Frei Fabreti",
-    "liturgicalMoment": "Aclamação",
+    "liturgicalMoment": "Aclamação ao Evangelho",
     "liturgicalSeason": "Qualquer",
     "originalKey": "G",
     "bpm": 108,
@@ -3451,7 +3424,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​[Refrão]\n\n​   G        C         D    G\n​Aleluia, Aleluia, Aleluuuuia!\n\n​   G        C         D    G\n​Aleluia, Aleluia, Aleluuuuia!\n\n​  C\n​Jesus vai falar!\n\n​  G\n​Eu vou escutar!\n\n​     D            G\n​E guardar no coração!\n\n​   C\n​Jesus vai falar!\n\n​  G\n​Eu vou escutar!\n\n​     D            G\n​E guardar no coração!\n\n​[Refrão]\n\n​G        C         D    G\n​Aleluia, Aleluia, Aleluuuuia!\n\n​G        C         D    G\n​Aleluia, Aleluia, Aleluuuuia!",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3459,7 +3432,7 @@ window.SongsCatalogOrdinario = [
     "id": "frei-fabreti-aleluia-pelo-evangelho-o-pai-nos-chamou",
     "title": "Aleluia - Pelo Evangelho o Pai Nos Chamou",
     "composer": "Frei Fabreti",
-    "liturgicalMoment": "Aclamação",
+    "liturgicalMoment": "Aclamação ao Evangelho",
     "liturgicalSeason": "Qualquer",
     "originalKey": "E",
     "bpm": 108,
@@ -3481,7 +3454,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​A    E7     A        E      E7  A\n​Aleluia, aleluia, aleluia, aleluia.\n\n​A    E7     A        E      E7  A\n​Aleluia, aleluia, aleluia, aleluia.\n\n​A\n​Pelo Evangelho o Pai nos chamou\n\n​                         D\n​A fim de alcançarmos a glória\n\n​E7                       A\n​De Nosso Senhor Jesus Cristo",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3489,7 +3462,7 @@ window.SongsCatalogOrdinario = [
     "id": "frei-fabreti-aleluia-sois-a-luz-que-brilhara-para-os-gentios",
     "title": "Aleluia - Sois a Luz Que Brilhará Para Os Gentios",
     "composer": "Frei Fabreti",
-    "liturgicalMoment": "Aclamação",
+    "liturgicalMoment": "Aclamação ao Evangelho",
     "liturgicalSeason": "Qualquer",
     "originalKey": "D",
     "bpm": 108,
@@ -3511,7 +3484,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​D           D7    G\n​Aleluia, aleluia, aleluia, aleluia\n\n​     D      A7         D\n​Aleluia, aleluia, aleluia\n\n​   G        D        A7         D\n​Aleluia, aleluia, aleluia, aleluia!\n\n​Bm                                 Em\n​  Sois a luz que brilhará para os gentios\n\n​G                                    A7\n​  E para a glória de israel, o vosso povo\n\n​D           D7    G\n​Aleluia, aleluia, aleluia, aleluia\n\n​     D      A7         D\n​Aleluia, aleluia, aleluia\n\n​   G        D        A7         D\n​Aleluia, aleluia, aleluia, aleluia!",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3519,7 +3492,7 @@ window.SongsCatalogOrdinario = [
     "id": "frei-fabreti-aleluia-tomai-sobre-vos",
     "title": "ALELUIA - TOMAI SOBRE VÓS",
     "composer": "Frei Fabreti",
-    "liturgicalMoment": "Aclamação",
+    "liturgicalMoment": "Aclamação ao Evangelho",
     "liturgicalSeason": "Qualquer",
     "originalKey": "C",
     "bpm": 108,
@@ -3541,7 +3514,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​[Intro] C\n\n​C           C7    F\n​Aleluia, ALELUIA, ALELUIA, ALELUIA\n\n​     C      G          C\n​Aleluia, ALELUIA, ALELUIA\n\n​   F        C        G          C\n​Aleluia, ALELUIA, ALELUIA, ALELUIA\n\n​Am           Dm\n​ Tomai SOBRE VÓS\n\n​F\n​ O MEU JULGO E DE MIM APRENDEI\n\n​                                G\n​ Que SOU DE MANSO E HUMILDE CORAÇÃO\n\n​C           C7    F\n​Aleluia, ALELUIA, ALELUIA, ALELUIA\n\n​     C      G          C\n​Aleluia, ALELUIA, ALELUIA\n\n​   F        C        G          C\n​Aleluia, ALELUIA, ALELUIA, ALELUIA",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3549,7 +3522,7 @@ window.SongsCatalogOrdinario = [
     "id": "frei-fabreti-aleluia-tu-es-pedro",
     "title": "Aleluia, Tu És Pedro",
     "composer": "Frei Fabreti",
-    "liturgicalMoment": "Aclamação",
+    "liturgicalMoment": "Aclamação ao Evangelho",
     "liturgicalSeason": "Qualquer",
     "originalKey": "C",
     "bpm": 108,
@@ -3571,7 +3544,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​C           C7    F\n​Aleluia, Aleluia! Aleluia, Aleluia!\n\n​      C      G       C           F        C        G            C\n​Aleluiá, Aleluia, Aleluiá... Aleluia, Aleluia, Aleluia, A le lui á\n\n​      F      C         G           C\n​Aleluia, Aleluia, Aleluia, A le lui á\n\n​Am                                               Dm7\n​Tu és Pedro e sobre essa pedra edificarei a minha Igreja\n\n​F                                                       G\n​E os poderes do reino das trevas jamais poderão contra ela!",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3579,7 +3552,7 @@ window.SongsCatalogOrdinario = [
     "id": "frei-fabreti-gloria-gloria-gloria-aleluia",
     "title": "Glória, Glória, Glória, Aleluia",
     "composer": "Frei Fabreti",
-    "liturgicalMoment": "Aclamação",
+    "liturgicalMoment": "Aclamação ao Evangelho",
     "liturgicalSeason": "Qualquer",
     "originalKey": "E",
     "bpm": 108,
@@ -3601,7 +3574,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​  E                          B7\n​Glória, glória, glória, Aleluia!\n\n​                            E\n​Glória, glória, glória, Aleluia!\n\n​E7                        A\n​Glória, glória, glória a Deus nos altos Céus\n\n​       E       B7     E\n​Paz na terra a todos nós!\n\n​   E                      B7\n​1. Deus e Pai nós vos louvamos: (Glória a Deus!)\n\n​                E\n​Adoramos, bendizemos (Glória a Deus!)\n\n​E7                     A\n​Damos glória ao vosso nome: (Glória a Deus!)\n\n​       E     B7    E\n​Vossos dons agradecemos\n\n​    E                 B7\n​2. Senhor nosso Jesus Cristo: (Glória a Deus!)\n\n​             E\n​Unigênito do Pai, (Glória a Deus!)\n\n​E7                   A\n​Vós de Deus Cordeiro Santo, (Glória a Deus!)\n\n​       E      B7    E\n​Nossas culpas perdoai\n\n​   E                       B7\n​3. Vós que estais junto do Pai, (Glória a Deus!)\n\n​                  E\n​Como nosso intercessor. (Glória a Deus!)\n\n​E7             A\n​Acolhei nossos pedidos, (Glória a Deus!)\n\n​     E     B7     E\n​Atendei nosso clamor\n\n​   E                  B7\n​4. Vós somente sois o Santo, (Glória a Deus!)\n\n​              E\n​O Altíssimo Senhor. (Glória a Deus!)\n\n​E7              A\n​Com o Espírito Divino, (Glória a Deus!)\n\n​         E     B7     E\n​De Deus Pai no esplendor",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3631,7 +3604,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​       F                   Gm\n​Minha alma se esvai em tristeza\n\n​        C7              F\n​E meus anos se vão em gemidos\n\n​ C7 F   F7             Bb Bbm\n​Enganados por meus opressores\n\n​      F        Gm    C7 F   C7\n​Só em ti eu encontro abrigo!\n\n​         F  F7    Bb\n​Atende Senhor o clamor do meu coração\n\n​        Am  Dm    G       C7    F\n​O meu espírito entrego em tuas mãos\n\n​           F                   Gm\n​Quanta angustia,Meus olhos são tristes\n\n​         C7              F\n​E me vejo qual vaso partido\n\n​ C7 F   F7             Bb Bbm\n​Mas tua face é a luz que procuro\n\n​      F        Gm    C7 F    C7\n​De tua vista eu não seja excluído\n\n​       F                   Gm\n​Às ocultas me dizem blasfêmias\n\n​               C7              F\n​Por tua graça tão plena me salves\n\n​ C7 F   F7             Bb Bbm\n​Em correntes pesadas me ataram\n\n​       F        Gm       C7   F   C7\n​Vem depressa, Senhor, libertar-me\n\n​       F                   Gm\n​Tem piedade de mim, Senhor Santo\n\n​               C7          F\n​Se a casa que posso abrigar-me\n\n​ C7 F   F7             Bb Bbm\n​Ao meu lado só tramam a morte\n\n​       F        Gm       C7   F  C7\n​Mas confio que vens libertar-me",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3661,7 +3634,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​Intro: Em C D Em\n\n​   Em      C      D      Em\n​Kyrie, kyrie, kyrie eleison\n\n​   Em      C      D      Em\n​Kyrie, kyrie, kyrie eleison\n\n​     Em        C        D       G\n​Christe, christe, christe christe\n\n​     Em        C        D      Em\n​Christe, christe, christe eleison\n\n​   Em      C      D      Em\n​Kyrie, kyrie, kyrie eleison\n\n​   Em      C      D      Em\n​Kyrie, kyrie, kyrie eleison",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3680,18 +3653,9 @@ window.SongsCatalogOrdinario = [
     "isSimple": false,
     "chordCount": 7,
     "youtubeUrl": "",
-    "liturgicalAnalysis": {
-      "status": "Aprovado para Liturgia",
-      "score": 92,
-      "documentRef": "IGMR / Hinário Litúrgico CNBB",
-      "biblicalRef": "",
-      "justification": "Canto litúrgico adequado ao momento ritual indicado.",
-      "repertoireType": "liturgical",
-      "specialDay": "Missa Dominical e Celebrações",
-      "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
-    },
+    "liturgicalAnalysis": "Fora da Missa: canto de invocação/louvor, não reproduz o texto oficial do Sanctus (IGMR 79).",
     "cifra": "​A9                  D  A9\n​O Santo dos Santos está aqui\n\n​          D    E   A   E\n​Com sua glória e poder\n\n​  A9                D   A9\n​Joelhos dobrados em adoração\n\n​    D F#m7  E\n​Ao único Senhor\n\n​    F#m7 E  D          A9\n​Tua glória está neste lugar\n\n​    F#m7 E  D          A9\n​Tua glória está neste lugar\n\n​      F#m7   E   D A9\n​Anjos cantam saaaanto\n\n​      F#m7   E   A9     E\n​Anjos cantam saaaanto\n\n​       A9   E       F#m      E\n​Ao Deus poderoso glória e louvor\n\n​  D        A9     E\n​Para todo sempre amém\n\n​        A9   E    F#m       E\n​Ao Deus poderoso glória e louvor\n\n​  D       F#m   E  A\n​Para todo sempre amém\n\n​           D   F#m   E\n​E não há outro como Deus\n\n​       D  F#m  E\n​Digno de adoração\n\n​           D   F#m      E\n​Rendido estou a ti meu Deus\n\n​        F#m\n​Rei dos Reis\n\n​        D   F#m   E\n​Todo joelho se dobrará\n\n​        D       F#m   E\n​E toda língua proclamará\n\n​       D   F#m   E   F#m\n​Que Jesus Cristo é o Senhor\n\n​ D7M    F#m7   D7M    A9\n​Santo, Santo, Santo, Santo, Santo\n\n​ D7M    F#m7   D7M    A9\n​Santo, Santo, Santo, Santo, Santo\n\n​ D7M                    F#m7   D7M    A9\n​Santo, Só tu és Santo, Santo, Santo, Santo, Santo\n\n​          D7M   F#m7                     D7M    A9\n​Só tu és Santo, Santo, Santo és Senhor, Santo, Santo, Santo",
-    "repertoireType": "liturgical",
+    "repertoireType": "popular",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3721,7 +3685,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​Em      C  D   Em    G        Em     D\n​Senhor, nossa paz, tende piedade de nós\n\n​Am               Em   D     Em\n​Senhor, tende pieda___de de nós\n\n​Em       C  D   Em      G        Em      D\n​Cristo, nossa Páscoa, tende piedade de nós\n\n​ Am               Em   D     Em\n​Cristo, tende pieda___de de nós\n\n​Em      C  D   Em       G        Em     D\n​Senhor, nossa vida, tende piedade de nós\n\n​Am                Em   D     Em\n​Senhor, tende pieda___de de nós",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3751,7 +3715,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​ F     C       F                             C\n​Santo, Santo, Santo, é o Senhor, Deus do universo\n\n​Dm        F  Bb      F    C     F\n​O céu e a terra proclamam o louvor\n\n​[Refrão]\n\n​  C           F       Bb  Dm     C\n​Hosana nas alturas, Hosana e louvor\n\n​   Am        Dm      F    C7     F\n​Bendito o que vem em nome do Senhor",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3781,7 +3745,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​Bm       F#m\n​Vosso perdao vem renovar\n\n​      G             A7     Bm\n​Vem renovar o nosso ser senhor\n\n​Bm        F#m\n​Vosso perdão vem libertar, vem\n\n​      G                  D\n​Devolver ao coração o amor\n\n​     G                  A7\n​Misericórdia nosso Deus\n\n​       D   Bm\n​Perdão!\n\n​           Em         A         D\n​Misericórdia tende compaixão!\n\n​ Bm          F#m\n​Vosso perdão vem nos erguer, vem\n\n​       G       A7       Bm\n​Nos erguer e fazer andar\n\n​       Bm         F#m\n​Vosso perdão vem reunir e quer\n\n​ G           A7       D\n​Fazer o povo mais feliz",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3789,7 +3753,7 @@ window.SongsCatalogOrdinario = [
     "id": "frei-telles-ramon-o-de-m-cantai-ao-senhor-aleluia",
     "title": "Cantai Ao Senhor, Aleluia!",
     "composer": "Frei Telles Ramon",
-    "liturgicalMoment": "Aclamação",
+    "liturgicalMoment": "Aclamação ao Evangelho",
     "liturgicalSeason": "Qualquer",
     "originalKey": "C",
     "bpm": 114,
@@ -3811,37 +3775,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​[Intro] F  G  C  G  F#º  G  G/D\n\n​F9  C       G/B      F/A F  C\n​Cantai ao Senhor, alelui____a!\n\n​     Dm     E  Am    Dm  C  F#m7(5-) G\n​Bendizei o Seu nome, alelui__________a!\n\n​   C        G/B      F/A F  C\n​Cantai ao Senhor, alelui____a!\n\n​    F        C/E     Dm  G C\n​Com hinos de glória, aleluia!\n\n​       F        G            C  Dm C/E\n​1. Cantai ao Senhor um canto no____vo\n\n​   F      G  Am          G/B D G\n​Cantai ao Senhor, toda a Ter___ra\n\n​      F       Em7          F9 G7/B C\n​Bendizei para sempre o Seu no______me\n\n​E7/B Am         Dm         F/A F#m7(5-) G\n​Can__tai, povos todos, sua gló__________ria\n\n​        F          G           C   Dm C/E\n​2. Deus reina glorioso sobre a Ter____ra\n\n​   F     G Am          G/B D G\n​Terrível e digno de louvor\n\n​      F     Em7          F9 G7/B C\n​Dai a Ele a glória que mere______ce\n\n​E7/B Am         Dm          F/A F#m7(5-) G\n​Pros_trai-vos diante de sua ma___jes_____tade\n\n​    F           G       C  Dm  C/E\n​3. Alegrem-se o céu e a Ter____ra\n\n​  F    G  Am           G/B D G\n​Diante de Deus que vem vin___do\n\n​     F      Em7          F9 G7/B C\n​Ele julga o mundo com justi______ça\n\n​E7/B Am       Dm            F/A F#m7(5-) G\n​E    com a verdade julga os po___________vos",
-    "repertoireType": "liturgical",
-    "specialDay": "Missa Dominical e Celebrações",
-    "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
-  },
-  {
-    "id": "frei-telles-ramon-o-de-m-cantao-ao-senhor-aleluia",
-    "title": "Cantao Ao Senhor, Aleluia!",
-    "composer": "Frei Telles Ramon",
-    "liturgicalMoment": "Aclamação",
-    "liturgicalSeason": "Qualquer",
-    "originalKey": "C",
-    "bpm": 114,
-    "timeSignature": "4/4",
-    "rhythmName": "Canto Litúrgico",
-    "rhythmPattern": "↓   ↓ ↑   ↑ ↓ ↑",
-    "isMostUsed": false,
-    "isSimple": false,
-    "chordCount": 9,
-    "youtubeUrl": "",
-    "liturgicalAnalysis": {
-      "status": "Aprovado para Liturgia",
-      "score": 92,
-      "documentRef": "IGMR / Hinário Litúrgico CNBB",
-      "biblicalRef": "",
-      "justification": "Canto litúrgico adequado ao momento ritual indicado.",
-      "repertoireType": "liturgical",
-      "specialDay": "Missa Dominical e Celebrações",
-      "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
-    },
-    "cifra": "​[Intro] F  G  C  G  F#º  G  G/D\n\n​F9  C       G/B      F/A F  C\n​Cantai ao Senhor, alelui____a!\n\n​     Dm    E   Am    Dm  C  F#m7(5-) G\n​Bendizei o Seu nome, alelui__________a!\n\n​   C        G/B      F/A F  C\n​Cantai ao Senhor, alelui____a!\n\n​    F        C/E     Dm G  C\n​Com hinos de glória, aleluia!",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3871,7 +3805,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​     D             A7                    D  G D\n​É assim a geração dos que procuram o senhor!\n\n​ D                                        A7\n​Ao senhor pertence a terra e o que ela encerra\n\n​                                     D\n​O mundo inteiro com os seres que o povoam\n\n​ D                                  G\n​Porque ele a tornou firme sobre os mares\n\n​ Em                         G    D\n​E sobre as águas a mantém inabalável\n\n​D                              A7\n​Quem subirá até o monte do senhor\n\n​                                 D\n​Quem ficará em sua santa habitação\n\n​D                                G\n​Quem tem mãos puras e inocente coração\n\n​Em                        G       D\n​Quem não dirige sua mente para o crime\n\n​D                                A7\n​Sobre este desce a benção do senhor\n\n​                                     D\n​E a recompensa de seu deus e salvador\n\n​D                                G\n​É assim a geração dos que o procuram\n\n​Em                       G    D\n​E do deus de israel buscam a face",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3901,7 +3835,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​      F         D7             Gm\n​O Senhor é o pastor que me conduz\n\n​       C      C7   F\n​Não me falta coi-sa alguma\n\n​F                              C7\n​O Senhor é o pastor que me conduz\n\n​C7                    F\n​Não me falta coisa alguma\n\n​F                              C7\n​Pelos prados e campinas verdejantes\n\n​C7                   F\n​Ele me leva a descansar\n\n​F7                                Bb\n​Para as águas repousantes me encaminha\n\n​C7                    F\n​E restaura as minhas forças\n\n​F                             C7\n​Ele me guia no caminho mais seguro\n\n​C7                   F\n​Pela honra do seu nome\n\n​F                                 C7\n​Mesmo que eu passe pelo vale tenebroso\n\n​C7                 F\n​Nenhum mal eu temerei\n\n​F7                               Bb\n​Estais comigo com bastão e com cajado\n\n​C7                   F\n​Eles me dão a segurança!\n\n​F                             C7\n​Preparais à minha frente uma mesa\n\n​C7                F\n​Bem à vista do inimigo\n\n​F7                         Bb\n​Com óleo vós ungis minha cabeça\n\n​C7                   F\n​E o meu cálice transborda\n\n​F                              C7\n​Felicidade e todo bem hão de seguir-me\n\n​C7                F\n​Por toda a minha vida\n\n​F7                         Bb\n​E, na casa do Senhor, habitarei\n\n​C7                F\n​Pelos tempos infinitos",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3931,7 +3865,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​      Bm        A        D   Em\n​A minh'alma tem sede de vós\n\n​        Bm      F#7          Bm\n​Como a terra sedenta, ó meu Deus!\n\n​Bm                   F#7   Bm\n​Sois vós, ó Senhor, o meu Deus!\n\n​A7                            D\n​Desde a aurora ansioso vos busco!\n\n​Em                     Bm\n​A minh'alma tem sede de vós\n\n​C#7                     F#7\n​Minha carne também vos deseja\n\n​ Bm    F#7           Bm\n​Como terra sedenta e sem água\n\n​Venho, assim, contemplar-vos no templo\n\n​A7                        D\n​Para ver vossa glória e poder\n\n​Em                             Bm\n​Vosso amor vale mais do que a vida\n\n​C#7                           F#7\n​E por isso meus lábios vos louvam\n\n​Bm                    F#7   Bm\n​Quero, pois vos louvar pela vida\n\n​A7                        D\n​E elevar para vós minhas mãos!\n\n​Bm             F#7   Bm\n​A minh'alma será saciada\n\n​A7                          D\n​Como em grande banquete de fest\n\n​Em                         Bm\n​Cantará a alegria em meus lábios\n\n​C#7                       F#7\n​Ao cantar para vós meu louvor!\n\n​Bm                     F#7   Bm\n​Para mim fostes sempre um socorro\n\n​A7                            D\n​De vossas asas á sombra eu exulto!\n\n​Em                     Bm\n​Minha alma se agarra em vós\n\n​C#7                        F#7\n​Com poder vossa mão me sustenta",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3961,7 +3895,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​C        G7    C             G7            C\n​Santo, Santo, Santo, Senhor, Deus do universo!\n\n​G                          Am    D\n​Céus e a terra cantam seu imenso amor\n\n​ C G  C   F   G  C          F G C\n​Hosana, Hosana, Hosana nas alturas!\n\n​C  G7     C           G7    C\n​E Bendito seja Cristo Salvador\n\n​G                     C   Am   D\n​Que em seu nome veio ser o redentor",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3991,7 +3925,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​E  A7   E\n​   Deus pai Criador\n\n​                         B7\n​Tende compaixão do vosso povo\n\n​                 E    E7\n​Que é santo e pecador\n\n​           A\n​Deus uno e trino\n\n​        B7      E\n​Pedimos numa só voz\n\n​                 B7\n​Tende piedade de nós\n\n​                 E\n​Tende piedade de nós!\n\n​E  A7   E\n​   Deus filho salvador\n\n​                         B7\n​Tende compaixão do vosso povo\n\n​                 E    E7\n​Que é santo e pecador\n\n​           A\n​Deus uno e trino\n\n​        B7      E\n​Pedimos numa só voz\n\n​                 B7\n​Tende piedade de nós\n\n​                 E\n​Tende piedade de nós!\n\n​E  A7   E\n​   Deus filho salvador\n\n​                         B7\n​Tende compaixão do vosso povo\n\n​                 E    E7\n​Que é santo e pecador\n\n​           A\n​Deus uno e trino\n\n​        B7      E\n​Pedimos numa só voz\n\n​                 B7\n​Tende piedade de nós\n\n​                 E\n​Tende piedade de nós!\n\n​E  A7   E\n​   Espírito de amor\n\n​                         B7\n​Tende compaixão do vosso povo\n\n​                 E    E7\n​Que é santo e pecador\n\n​           A\n​Deus uno e trino\n\n​        B7      E\n​Pedimos numa só voz\n\n​                 B7\n​Tende piedade de nós\n\n​                 E\n​Tende piedade de nós!",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -3999,7 +3933,7 @@ window.SongsCatalogOrdinario = [
     "id": "marco-frisina-aleluia-eu-sou-o-pao-vivo",
     "title": "Aleluia, Eu Sou o Pão Vivo",
     "composer": "Marco Frisina",
-    "liturgicalMoment": "Aclamação",
+    "liturgicalMoment": "Aclamação ao Evangelho",
     "liturgicalSeason": "Qualquer",
     "originalKey": "Cm",
     "bpm": 114,
@@ -4021,7 +3955,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​Gm   Cm    Eb Gm Dm5-  Dm Bb Dm Gm\n​Aleluia,___aleluia      A--le--lu-ia\n\n​Gm           Dm6(5-) Cm9     Gm          Gm7       Eb      Dm\n​Eu Sou o pão vivo descido do céu; quem come deste pão viverá\n\n​      Gm\n​Eternamente\n\n​Gm   Cm    Eb Gm Dm5-  Dm Bb Dm Gm\n​Aleluia,___aleluia      A--le--lu-ia",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -4051,7 +3985,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​Cm                  Fm\n​Senhor, que viestes salvar\n\n​        Cm         Ab  G\n​Os corações arrependidos\n\n​Cm        Ab       G\n​Tende piedade de nós\n\n​     Ab Bb       Cm    Ab     Gm  Cm\n​Senhor, tende piedade, piedade de nós\n\n​Cm             Ab      G\n​Cristo, que viestes chamar\n\n​       Fm Cm          Ab       G\n​Os pecadores, tende piedade de nós\n\n​    Ab Bb       Cm    Ab      Gm  Cm\n​Cristo, tende piedade, piedade de nós\n\n​Cm                         Fm\n​Senhor, que intercedeis por nós\n\n​          Cm         Ab         G\n​Junto do Pai, tende piedade de nós\n\n​     Ab Bb       Cm    Ab     Gm  Cm\n​Senhor, tende piedade, piedade de nós",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -4081,7 +4015,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​F        C/E     Dm      C\n​Ky-ri-e,  e-lei-son\n\n​Bb       F/A     Gm   C    F\n​Ky-ri-e,  e-lei-son\n\n​F        C/E     Dm      C\n​Ky-ri-e,  e-lei-son\n\n​Bb       F/A     Gm   C    F\n​Ky-ri-e,  e-lei-son\n\n​Bb       F/A     Gm      C\n​Chris-te,  e-lei-son\n\n​Bb       F/A     Gm   C    F\n​Chris-te,  e-lei-son\n\n​Bb       F/A     Gm      C\n​Chris-te,  e-lei-son\n\n​Bb       F/A     Gm   C    F\n​Chris-te,  e-lei-son\n\n​F        C/E     Dm      C\n​Ky-ri-e,  e-lei-son\n\n​Bb       F/A     Gm   C    F\n​Ky-ri-e,  e-lei-son\n\n​F        C/E     Dm      C\n​Ky-ri-e,  e-lei-son\n\n​Bb       F/A     Gm   C    F\n​Ky-ri-e,  e-lei-son\n\n​F\n​Ky-ri-e, e-lei-son",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -4111,7 +4045,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​D       A     Em     Bm\n​Eis-me aqui, eis-me aqui\n\n​G   D           A4  A\n​Senhor, eis que venho\n\n​Bm       F#m    G       D/F#\n​Eis-me aqui, eis-me aqui!\n\n​Em         Bm           G A D\n​Faça-se em mim a tua vontade\n\n​ D      G             D  A\n​No meu Senhor eu esperei\n\n​Bm         G9         A\n​Ele se inclinou para mim\n\n​Em    A          Bm\n​E, ouvindo o meu grito\n\n​G       E      A9\n​Me libertou da morte\n\n​D       G         D   A\n​Os meus pés ele apoiou\n\n​Bm         G9      A\n​Os meus passos firmou\n\n​Em      A            Bm\n​Ele colocou na minha boca\n\n​G        E       A9\n​Um canto novo de louvor\n\n​D       G           D  A\n​O sacrifício não quiseste\n\n​Bm         G9      A\n​Mas me abriste o ouvido\n\n​Em     A        Bm\n​Não pediste holocausto\n\n​G           E             A9\n​E então eu disse: “Eis que venho!”",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -4141,7 +4075,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​C       G     Am E\n​Santo, Santo, Santo\n\n​D#        C        Dm G\n​El Señor Dios del universo\n\n​ Gm              Dm\n​El cielo y la tierra\n\n​   F C      Dm      F  G\n​Están llenos de tu gloria\n\n​  C     G    Am Em\n​Hosanna in excelsis\n\n​  F     C    G C\n​Hosanna in excelsis\n\n​  E7           Am E7\n​Bendito el que viene\n\n​ Am F              G\n​En el nombre del Señor\n\n​ C     G    Am Em\n​Hosanna in excelsis\n\n​  F     C    G C\n​Hosanna in excelsis",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -4171,7 +4105,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​Dm    Am   C  Bb        F\n​Santo, santo, santo, Senhor\n\n​Bb       C Dm  A  A7\n​Deus do universo\n\n​Dm    Am   C  Bb        F\n​Santo, santo, santo, Senhor\n\n​Bb       C Dm  A  A7\n​Deus do universo\n\n​  Bb      F        Gm              F\n​O céu e a terra proclamam a vossa glória\n\n​  Eb      Cm       Gm  D\n​Hosana nas alturas\n\n​   Gm         Dm     C         Dm\n​Bendito o que vem em nome do Senhor\n\n​   Bb         F      Gm        F\n​Bendito o que vem em nome do Senhor\n\n​  Eb      Cm       Gm  D\n​Hosana nas alturas",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -4222,7 +4156,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​        E         G#m         A  B      E\n​Pelos prados e campinas verdejantes eu vou\n\n​      G#m         A            B  B7\n​É o Senhor que me leva a descansar\n\n​          E              G#m         A  B      E\n​Junto às fontes de águas puras repousantes eu vou\n\n​       G#m         A            B  B7\n​Minhas forças o Senhor vai animar\n\n​[Refrão]\n\n​   A      B       E      C#m\n​Tu és, Senhor, o meu pastor\n\n​         F#m           Bm         E E7\n​Por isso nada em minha vida faltará\n\n​   A      B       E      C#m\n​Tu és, Senhor, o meu pastor\n\n​         F#m           B         E\n​Por isso nada em minha vida faltará\n\n​       E             G#m         A  B     E\n​Nos caminhos mais seguros junto d'Ele eu vou\n\n​      G#m           A            B  B7\n​E pra sempre o seu nome eu honrarei\n\n​         E           G#m          A  B      E\n​Se eu encontro mil abismos nos caminhos eu vou\n\n​     G#m          A            B   B7\n​Segurança sempre tenho em suas mãos\n\n​[Refrão]\n\n​   A      B       E      C#m\n​Tu és, Senhor, o meu pastor\n\n​         F#m           Bm         E E7\n​Por isso nada em minha vida faltará\n\n​   A      B       E      C#m\n​Tu és, Senhor, o meu pastor\n\n​         F#m           B         E\n​Por isso nada em minha vida faltará\n\n​       E            G#m         A  B     E\n​Ao banquete em sua casa muito alegre eu vou\n\n​     G#m         A            B  B7\n​Um lugar em sua mesa me preparou\n\n​    E           G#m         A   B     E\n​Ele unge minha fronte e me faz ser feliz\n\n​       G#m          A            B   B7\n​E transborda minha taça em seu amor\n\n​[Refrão]\n\n​   A      B       E      C#m\n​Tu és, Senhor, o meu pastor\n\n​         F#m           Bm         E E7\n​Por isso nada em minha vida faltará\n\n​   A      B       E      C#m\n​Tu és, Senhor, o meu pastor\n\n​         F#m           B         E\n​Por isso nada em minha vida faltará\n\n​         E         G#m        A  B     E\n​Com alegria e esperança caminhando eu vou\n\n​      G#m        A              B  B7\n​Minha vida está sempre em suas mãos\n\n​      E         G#m      A   B     E\n​E na casa do Senhor eu irei habitar\n\n​       G#m         A             B   B7\n​E este canto para sempre irei cantar\n\n​[Refrão Final]\n\n​   A      B       E      C#m\n​Tu és, Senhor, o meu pastor\n\n​         F#m           Bm         E E7\n​Por isso nada em minha vida faltará\n\n​   A      B       E      C#m\n​Tu és, Senhor, o meu pastor\n\n​         F#m           B         E\n​Por isso nada em minha vida faltará",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -4230,7 +4164,7 @@ window.SongsCatalogOrdinario = [
     "id": "reginaldo-veloso-aleluia-aleluia-aleluia",
     "title": "Aleluia, Aleluia, Aleluia",
     "composer": "Padre Reginaldo Veloso",
-    "liturgicalMoment": "Aclamação",
+    "liturgicalMoment": "Aclamação ao Evangelho",
     "liturgicalSeason": "Qualquer",
     "originalKey": "Gm",
     "bpm": 108,
@@ -4252,7 +4186,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​    Gm    F    Gm\n​Aleluia, aleluia!\n\n​   Dm         Gm\n​Aleluia, aleluia!\n\n​          Cm        Bb  Cm\n​Eis que a virgem conceberá\n\n​          Cm        Bb  Cm\n​Eis que a virgem conceberá\n\n​     Gm      Dm    Gm\n​E um filho a luz dará!\n\n​     Gm      Dm    Gm\n​E um filho a luz dará!\n\n​Cm     Gm      Dm  Gm\n​Deus-conosco: Emanuel\n\n​Cm     Gm      Dm  Gm\n​Deus-conosco: Emanuel",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -4260,7 +4194,7 @@ window.SongsCatalogOrdinario = [
     "id": "reginaldo-veloso-aleluia-deus-nosso-pai",
     "title": "Aleluia - Deus, Nosso Pai",
     "composer": "Padre Reginaldo Veloso",
-    "liturgicalMoment": "Aclamação",
+    "liturgicalMoment": "Aclamação ao Evangelho",
     "liturgicalSeason": "Qualquer",
     "originalKey": "Em",
     "bpm": 108,
@@ -4282,7 +4216,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​D             Em     A           D\n​Aleluia! Aleluia! Aleluia! Aleluia!\n\n​D7          G                      Em\n​Deus nosso pai, nesse seu imenso amor\n\n​           A7                          D\n​Foi quem gerou-nos com a palavra da verdade\n\n​D7          G              A7       D\n​Nós, as primícias do seu gesto criador\n\n​D7          G              A7       D\n​Nós, as primícias do seu gesto criador\n\n​D             Em     A           D\n​Aleluia! Aleluia! Aleluia! Aleluia!",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -4290,7 +4224,7 @@ window.SongsCatalogOrdinario = [
     "id": "reginaldo-veloso-aleluia-eis-a-serva-do-senhor",
     "title": "Aleluia! Eis a Serva do Senhor!",
     "composer": "Padre Reginaldo Veloso",
-    "liturgicalMoment": "Aclamação",
+    "liturgicalMoment": "Aclamação ao Evangelho",
     "liturgicalSeason": "Qualquer",
     "originalKey": "Gm",
     "bpm": 108,
@@ -4312,7 +4246,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​ Gm     Dm          Gm\n​Solo: Aleluia, aleluia!\n\n​         Dm        Gm\n​Todos: Aleluia, aleluia!\n\n​          Cm   Bb   Cm\n​S. Eis a serva do Senhor!\n\n​          Cm   Bb   Cm\n​T. Eis a serva do Senhor!\n\n​          Cm   Dm       Gm\n​S. Que em mim venha cumprir-se!\n\n​          Cm   Dm       Gm\n​T. Que em mim venha cumprir-se!\n\n​     Cm    Gm  Dm     Gm\n​S. Tudo quanto me disseste!\n\n​     Cm    Gm  Dm     Gm\n​T. Tudo quanto me disseste!",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -4342,7 +4276,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​      G                G7            C          D7      G\n​Por melhor que seja alguém, chega o dia em que há de faltar\n\n​                           Em7                 A7      D7\n​Só o Deus vivo a palavra mantém e jamais Ele há de falhar\n\n​G     B7          C       Am7                 D7\n​Quero cantar ao Senhor,    sempre, enquanto eu viver\n\n​Bm                Em       Am7      G  D7  G\n​Hei de provar seu amor, seu valor e seu  poder\n\n​      G               G7             C           D7     G\n​Nosso Deus põe-se do lado dos famintos e injustiçados\n\n​                           Em7                A7  D7\n​Dos pobres e oprimidos, dos injustamente vencidos\n\n​       G              G7            C         D7   G\n​Ele barra o caminho dos maus, que exploram sem compaixão\n\n​                              Em7               A7    D7\n​Mas dá força ao braço dos bons, que sustentam o peso do irmão\n\n​        G             G7            C        D7  G\n​Esse é o Nosso Deus. Seu poder permanece sempre\n\n​                               Em7               A7     D7\n​Sua força é a força da gente. Vamos todos louvar nosso Deus",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -4350,7 +4284,7 @@ window.SongsCatalogOrdinario = [
     "id": "toca-de-assis-abraco-de-paz-cordeiro-de-deus",
     "title": "Abraço de Paz / Cordeiro de Deus",
     "composer": "Fraternidade Toca de Assis",
-    "liturgicalMoment": "Cordeiro",
+    "liturgicalMoment": "Cordeiro de Deus",
     "liturgicalSeason": "Qualquer",
     "originalKey": "F#",
     "bpm": 78,
@@ -4393,7 +4327,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​[Intro] F  Bb7M  C7(4/9)\n\n​        F  Bb7M  C7(4/9)\n\n​[Refrão]\n\n​F    C/E  Dm   Gm  Dm  Eb7M C9\n​Glória a Deus  nas al..tu..ras\n\n​F  C/E   Dm        Bb7M       Bb/C  F9   Bb7M  C\n​E paz na terra aos homens por ele amados\n\n​F    C/E  Dm   Gm  Dm  Eb7M C9\n​Glória a Deus  nas al..tu..ras\n\n​F  C/E   Dm        Bb7M       Bb/C  F9    C#º\n​E paz na terra aos homens por ele amados\n\n​       Dm            Am9        Dm\n​Senhor Deus, Rei dos céus, Deus Pai\n\n​        Am9  C\n​Todo-poderoso\n\n​F   C       Gm    Bb7M         C9 A/C#\n​Nós vos louvamos, nós vos bendizemos\n\n​Dm         Am9   Dm             Am9  C\n​Nós vos adoramos,nós vos glorificamos\n\n​F       C      Gm        Bb7M\n​Nós vos damos graças por vossa imensa\n\n​Eb7M  C9\n​Gló..ria\n\n​[Refrão]\n\n​F    C/E  Dm   Gm  Dm  Eb7M C9\n​Glória a Deus  nas al..tu..ras\n\n​F  C/E   Dm        Bb7M       Bb/C  F9   Bb7M  C\n​E paz na terra aos homens por ele amados\n\n​F    C/E  Dm   Gm  Dm  Eb7M C9\n​Glória a Deus  nas al..tu..ras\n\n​F  C/E   Dm        Bb7M       Bb/C  F9    C#º\n​E paz na terra aos homens por ele amados\n\n​   Dm         Am9    Dm       Am9  C\n​Senhor Jesus Cristo, Filho Unigênito\n\n​ F  C   Gm     Bb7M       C9  A/C#\n​Senhor Deus, Cordeiro de Deus\n\n​Dm            Am9\n​Filho de Deus Pai\n\n​Dm         Am9  C       F   C     Gm\n​Vós que tirais     o peca...do do mundo\n\n​Bb7M     Eb7M    C7(4)   C\n​Tende piedade de nós\n\n​[Refrão]\n\n​Dm         Am9     Dm        Am9  C\n​Vós que tirais  o pecado do mundo\n\n​F  C   Gm  Bb7M      C9 A/C#\n​A..colhei   a nossa suplica\n\n​Dm        Am9    Dm          Am9  C\n​Vós que estai    a direita do Pai\n\n​F   C    Gm    Bb7M     Eb7M    C7(4)   C\n​Tende piedade Tende  piedade de nós\n\n​[Refrão]\n\n​   Dm         Am9       Gm        Dm\n​Só vós sois o Santo. Só vós, o Senhor\n\n​   Bb        F       Eb7M   Dm\n​Só vós, o Altíssimo. Jesus Cristo\n\n​         Bb    G/B\n​Com o Espírito Santo\n\n​    G#/C          D#\n​Na glória de Deus Pai\n\n​ C7     C#       D#\n​Amé..............ém\n\n​G#  D#/G  Fm   Bbm Fm  F#  Eb/G\n​Glória a Deus  nas al..tu..ras\n\n​G#  D#    Fm        C#7M       D#4  G#   C# D#\n​E  paz na terra aos homens por Ele amados\n\n​G#  D#/G  Fm   Bbm Fm  F#  D#/G\n​Glória a Deus  nas al..tu..ras\n\n​G#  D#    Fm        C#7M\n​E  paz na terra aos homens por\n\n​D#4  E°   Fm   D#/G  C#7M  F#\n​E....le amados\n\n​    C#7M       F# ( Eb7(4/9)  Ab )\n​Aos homens por Ele amados",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -4423,7 +4357,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​[Intro] E  F#m  C#m  B9  A\n\n​E  F#m      C#m  B9   A      D     A/C#    E  D A\n​Santo,      Santo,           Santo é o Senhor\n\n​E  F#m      C#m  B9   A      D     A/C#    B\n​Santo,      Santo,           Santo é o Senhor\n\n​B7              Bsus4\n​Senhor Deus do Universo,\n\n​F#m                   C#m       D      A/C#          B\n​O céu e a terra estão cheios da vossa glóoooooooria, glória\n\n​E  F#m          C#m B9  A       D   A/C#      E         D A\n​Hosana,         Hosana,         Hosana      nas Alturas\n\n​E  F#m          C#m B9  A       D   A/C#           B\n​Hosana,         Hosana,         Hosana      nas Alturas\n\n​B7              Bsus4\n​Bendito o que vem,\n\n​F#m                  C#m     D      A/C#         B   C\n​Bendito é aquele que vem em nome do Senhor, Senhor\n\n​F  Gm          Dm C9 Bb        D#    A#/D      F        D# A#\n​Hosana,         Hosana,         Hosana      nas Alturas\n\n​F  Gm          Dm C9 Bb        D#    A#/D          C      F\n​Hosana,         Hosana,         Hosana      nas Alturas",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   },
@@ -4453,7 +4387,7 @@ window.SongsCatalogOrdinario = [
       "normExplanation": "Canto Litúrgico Próprio para a Santa Missa."
     },
     "cifra": "​     F                F7            Bb        C7       F\n​Por melhor que seja alguém, chega o dia em que há de faltar.\n\n​                          Dm7        G7              C7\n​Só o Deus vivo a palavra mantém e jamais Ele há de falhar.\n\n​  F     A7        Bb   D7    Gm7               C7\n​Quero cantar ao Senhor,    sempre, enquanto eu viver\n\n​Am                 Dm       Gm7      F   C7 F\n​Hei de provar seu amor, seu valor e seu  poder.\n\n​                      F7        Bb       C7     F\n​ Nosso Deus põe-se do lado dos famintos e injustiçados,\n\n​                 Dm            G7          C7\n​Dos pobres e oprimidos, dos injustamente vencidos.\n\n​F      A7           Bb D7 Gm7                C7\n​Quero cantar ao Senhor, sempre, enquanto eu viver\n\n​Am                Dm        Gm7      F C7 F\n​Hei de provar seu amor, seu valor e seu poder.\n\n​Ele barra o caminho dos maus, que exploram sem compaixão;\n​Mas dá força ao braço dos bons, que sustentam o peso do irmão.\n\n​Quero cantar ao Senhor, sempre, enquanto eu viver\n​Hei de provar seu amor, seu valor e seu poder.\n\n​Esse é o Nosso Deus. Seu poder permanece sempre,\n​Sua força é a força da gente. Vamos todos louvar nosso Deus.\n\n​Quero cantar ao Senhor, sempre, enquanto eu viver\n​Hei de provar seu amor, seu valor e seu poder.",
-    "repertoireType": "liturgical",
+    "repertoireType": "liturgica",
     "specialDay": "Missa Dominical e Celebrações",
     "liturgicalNormNote": "Canto Litúrgico Próprio para a Santa Missa."
   }

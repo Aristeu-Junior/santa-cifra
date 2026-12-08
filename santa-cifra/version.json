@@ -1,10 +1,10 @@
 {
-  "version": "4.1.4",
-  "apkVersionCode": 38,
-  "buildId": "sc-v4.1.4-walmir-cifraclub-assisted-scroll-v45",
-  "totalSongs": 2107,
-  "liturgicalSongs": 384,
-  "popularSongs": 1723,
+  "version": "4.1.5",
+  "apkVersionCode": 39,
+  "buildId": "sc-v4.1.5-liturgical-order-priest-ux-v46",
+  "totalSongs": 2106,
+  "liturgicalSongs": 346,
+  "popularSongs": 1760,
   "apkDownloadUrl": "https://santa-cifra.surge.sh/santa-cifra.apk",
   "liveUrl": "https://santa-cifra.surge.sh"
 }

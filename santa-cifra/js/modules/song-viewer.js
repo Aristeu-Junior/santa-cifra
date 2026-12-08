@@ -96,6 +96,15 @@ window.SantaCifra.openSongView = function openSongView(songOrId, opts) {
   const sanitizeUrl = (window.SantaCifra.security && window.SantaCifra.security.sanitizeUrl) || ((u) => u);
   dom.youtubeLink.href = sanitizeUrl(song.youtubeUrl || defaultYt, defaultYt);
 
+  if (dom.btnPriestSuggestSong) {
+    const authApi = window.SantaCifra.auth;
+    const curUser = authApi && authApi.getCurrentUser ? authApi.getCurrentUser() : null;
+    const parishApi = window.SantaCifra.parish;
+    const activeParish = parishApi && parishApi.getActiveParish ? parishApi.getActiveParish() : null;
+    const isPriest = Boolean(curUser && (curUser.role === 'padre' || curUser.role === 'paroco'));
+    dom.btnPriestSuggestSong.hidden = !(isPriest && activeParish);
+  }
+
   window.SantaCifra.updateFavoriteButtonState();
   window.SantaCifra.renderCifraAndChords();
 };
@@ -472,6 +481,15 @@ window.SantaCifra.bindSongViewerEvents = function bindSongViewerEvents() {
   }
 
   dom.btnPrint.addEventListener('click', () => window.print());
+
+  if (dom.btnPriestSuggestSong) {
+    dom.btnPriestSuggestSong.addEventListener('click', () => {
+      if (!state.currentSong) return;
+      if (window.SantaCifra.parish && window.SantaCifra.parish.openQuickSuggestCurrentSong) {
+        window.SantaCifra.parish.openQuickSuggestCurrentSong(state.currentSong);
+      }
+    });
+  }
 
   dom.btnBack.addEventListener('click', () => {
     if (window.SantaCifra.AssistedScroll && window.SantaCifra.AssistedScroll.isActive()) {

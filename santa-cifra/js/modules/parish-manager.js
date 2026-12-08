@@ -26,6 +26,44 @@ window.SantaCifra = window.SantaCifra || {};
   const safeParse = sec.safeJsonParse || ((raw, fb) => { try { return JSON.parse(raw); } catch (_) { return fb; } });
   const sanitize = sec.sanitizeText || ((str, max = 80) => (typeof str === 'string' ? str.slice(0, max).trim() : ''));
 
+  const CANONICAL_LITURGICAL_ORDER = [
+    'Entrada',
+    'Ato Penitencial',
+    'Glória',
+    'Salmo',
+    'Aclamação ao Evangelho',
+    'Ofertório',
+    'Santo',
+    'Cordeiro de Deus',
+    'Comunhão',
+    'Ação de Graças',
+    'Final'
+  ];
+
+  let parishActiveSubtab = 'masses';
+  let toastTimer = null;
+
+  function showToast(message) {
+    if (!message) return;
+    let el = document.getElementById('scQuietToast');
+    if (!el) {
+      el = document.createElement('div');
+      el.id = 'scQuietToast';
+      el.className = 'sc-quiet-toast';
+      el.setAttribute('role', 'status');
+      el.setAttribute('aria-live', 'polite');
+      document.body.appendChild(el);
+    }
+    el.textContent = String(message);
+    el.classList.add('is-visible');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {
+      el.classList.remove('is-visible');
+    }, 3200);
+  }
+
+  window.SantaCifra.showToast = showToast;
+
   const OFFICIAL_PARISH_SANTO_ANTONIO = {
     id: 'paroquia-santo-antonio-de-padua-fv13',
     name: 'Paróquia Santo Antônio de Pádua - Ferraz de Vasconcelos',
@@ -286,6 +324,7 @@ window.SantaCifra = window.SantaCifra || {};
         claimedBy: null,
         status: 'open',
         priestNotes: cleanNotes,
+        suggestionMode: 'suggested',
         priestSuggestions: [],
         createdAt: new Date().toISOString()
       };
@@ -332,17 +371,50 @@ window.SantaCifra = window.SantaCifra || {};
     return true;
   }
 
+  function sortSuggestionsLiturgically(list) {
+    return (Array.isArray(list) ? list : []).slice().sort((a, b) => {
+      const idxA = CANONICAL_LITURGICAL_ORDER.indexOf(a.moment);
+      const idxB = CANONICAL_LITURGICAL_ORDER.indexOf(b.moment);
+      return (idxA === -1 ? 99 : idxA) - (idxB === -1 ? 99 : idxB);
+    });
+  }
+
   function addPriestSuggestion(scheduleId, { moment, songTitle, songId }) {
     const list = getSchedules();
     const item = list.find(s => s.id === scheduleId);
     if (!item) return false;
 
-    item.priestSuggestions = item.priestSuggestions || [];
+    const cleanMoment = sanitize(moment, 40);
+    item.priestSuggestions = (item.priestSuggestions || []).filter(s => s.moment !== cleanMoment);
     item.priestSuggestions.push({
-      moment: sanitize(moment, 40),
+      moment: cleanMoment,
       songTitle: sanitize(songTitle, 80),
       songId: sanitize(songId, 80)
     });
+    item.priestSuggestions = sortSuggestionsLiturgically(item.priestSuggestions);
+    item.suggestionMode = 'suggested';
+    saveSchedules(list);
+    return true;
+  }
+
+  function savePriestMassRepertoire(scheduleId, { suggestionMode, priestSuggestions, priestNotes }) {
+    const list = getSchedules();
+    const item = list.find(s => s.id === scheduleId);
+    if (!item) return false;
+
+    item.suggestionMode = suggestionMode === 'free' ? 'free' : 'suggested';
+    if (typeof priestNotes === 'string') {
+      item.priestNotes = sanitize(priestNotes, 250);
+    }
+    if (Array.isArray(priestSuggestions)) {
+      item.priestSuggestions = sortSuggestionsLiturgically(
+        priestSuggestions.map(s => ({
+          moment: sanitize(s.moment, 40),
+          songTitle: sanitize(s.songTitle, 80),
+          songId: sanitize(s.songId, 80)
+        }))
+      );
+    }
     saveSchedules(list);
     return true;
   }
@@ -557,7 +629,7 @@ window.SantaCifra = window.SantaCifra || {};
         form.reset();
 
         renderParishView();
-        alert('Paróquia "' + newParish.name + '" cadastrada com sucesso! Bem-vindo, ' + name + '.');
+        showToast('Paróquia "' + newParish.name + '" cadastrada. Acesso pastoral liberado.');
       } catch (err) {
         if (alertBox) {
           alertBox.textContent = 'Erro ao cadastrar: ' + (err.message || 'Tente novamente.');
@@ -688,7 +760,7 @@ window.SantaCifra = window.SantaCifra || {};
         if (dlg) dlg.close();
 
         renderParishView();
-        alert('Paróquia vinculada com sucesso!');
+        showToast('Paróquia vinculada.');
       });
     });
   }
@@ -762,7 +834,7 @@ window.SantaCifra = window.SantaCifra || {};
       if (dlg) dlg.close();
 
       renderParishView();
-      alert('Dados da Paróquia atualizados com sucesso!');
+      showToast('Dados da paróquia atualizados.');
     });
   }
 
@@ -837,7 +909,7 @@ window.SantaCifra = window.SantaCifra || {};
         renderParishView();
       }
 
-      alert('Parabéns, ' + name + '! Você agora integra o ministério de música.');
+      showToast('Você agora integra o ministério "' + pendingJoinMinistry.ministryName + '".');
     });
   }
 
@@ -946,7 +1018,7 @@ window.SantaCifra = window.SantaCifra || {};
         e.preventDefault();
         const parish = getActiveParish();
         if (!parish) {
-          alert('Por favor, selecione sua paróquia primeiro.');
+          showToast('Selecione sua paróquia primeiro.');
           return;
         }
 
@@ -982,9 +1054,9 @@ window.SantaCifra = window.SantaCifra || {};
         renderParishView();
 
         if (newMin.status === 'approved') {
-          alert('Ministério registrado com sucesso!');
+          showToast('Ministério registrado.');
         } else {
-          alert('Solicitação de filiação enviada com sucesso! Aguardando autorização pastoral do ' + parish.priestName + '.');
+          showToast('Solicitação enviada ao Pároco.');
         }
       });
     }
@@ -1093,12 +1165,12 @@ window.SantaCifra = window.SantaCifra || {};
         e.preventDefault();
         const parish = getActiveParish();
         if (!parish) {
-          alert('Por favor, selecione ou cadastre uma paróquia primeiro.');
+          showToast('Selecione ou cadastre uma paróquia primeiro.');
           return;
         }
 
         if (selectedMassTimes.length === 0) {
-          alert('Por favor, selecione ao menos um horário para a missa.');
+          showToast('Marque ao menos um horário.');
           return;
         }
 
@@ -1117,7 +1189,7 @@ window.SantaCifra = window.SantaCifra || {};
         if (dlg) dlg.close();
 
         renderParishView();
-        alert(selectedMassTimes.length + ' missa(s) lançadas com sucesso no calendário da paróquia!');
+        showToast(selectedMassTimes.length + ' missa(s) adicionada(s) ao calendário.');
       });
     }
   }
@@ -1186,13 +1258,13 @@ window.SantaCifra = window.SantaCifra || {};
       const selectMin = document.getElementById('selectClaimMinistry');
       const ministryId = selectMin ? selectMin.value : null;
       if (!ministryId) {
-        alert('Por favor, selecione um ministério aprovado. Se você cadastrou seu grupo recentemente, aguarde a autorização pastoral do Pároco.');
+        showToast('Aguarde a aprovação pastoral do ministério.');
         return;
       }
       const parish = getActiveParish();
       const min = getMinistries().find(m => m.id === ministryId);
       if (!min || min.status !== 'approved') {
-        alert('Este ministério está aguardando aprovação pastoral do Pároco para assumir escalas.');
+        showToast('Este ministério aguarda autorização do Pároco.');
         return;
       }
       const contact = document.getElementById('claimLeaderContact')?.value.trim();
@@ -1204,85 +1276,543 @@ window.SantaCifra = window.SantaCifra || {};
       pendingClaimScheduleId = null;
 
       renderParishView();
-      alert('Ministério "' + min.name + '" confirmado na escala desta celebração com sucesso!');
+      showToast('Ministério "' + min.name + '" confirmado na celebração.');
     });
   }
 
   // ---------------------------------------------------------------------------
-  // 14. Diálogo de Indicação de Cantos pelo Pároco
+  // 14. Diálogo Sereno de Indicação de Cantos pelo Pároco + Atalhos Pastorais
   // ---------------------------------------------------------------------------
 
-  function openAddSuggestionDialog(scheduleId) {
-    const moment = prompt('Informe o Momento Litúrgico da indicação (ex: Entrada, Comunhão, Ação de Graças):', 'Comunhão');
-    if (!moment) return;
+  const CALENDAR_MOMENT_MAP = {
+    'Entrada': 'Entrada',
+    'Salmo': 'Salmo',
+    'Aclamação': 'Aclamação ao Evangelho',
+    'Ofertório': 'Ofertório',
+    'Comunhão': 'Comunhão',
+    'Final': 'Final'
+  };
 
-    const query = prompt('Digite o nome ou trecho da música que você deseja indicar:');
-    if (!query) return;
+  let suggestDraft = {
+    scheduleId: null,
+    mode: 'suggested',
+    byMoment: {},
+    notes: '',
+    activePickerMoment: null,
+    pickerLitOnly: true
+  };
 
-    const songs = window.SongsCatalog || (window.SantaCifra.state ? window.SantaCifra.state.songs : []);
-    const cleanQ = query.toLowerCase().trim();
-    const found = songs.find(s => (s.title && s.title.toLowerCase().includes(cleanQ)) || (s.composer && s.composer.toLowerCase().includes(cleanQ)));
+  function getCatalogSongs() {
+    if (Array.isArray(window.SongsCatalog) && window.SongsCatalog.length) return window.SongsCatalog;
+    if (window.SantaCifra.state && Array.isArray(window.SantaCifra.state.songs)) return window.SantaCifra.state.songs;
+    return [];
+  }
 
-    if (!found) {
-      alert('Nenhuma música encontrada com o termo "' + query + '". Tente buscar pelo título oficial.');
+  function openPriestSuggestDialog(scheduleId) {
+    const dlg = document.getElementById('priestSuggestSongDialog');
+    if (!dlg) return;
+
+    const sched = getSchedules().find(s => s.id === scheduleId);
+    if (!sched) return;
+
+    const subEl = document.getElementById('priestSuggestSubtitle');
+    if (subEl) {
+      subEl.textContent = `${sched.celebrationTitle} — ${formatDateBR(sched.date)} às ${sched.time}`;
+    }
+
+    const byMoment = {};
+    (sched.priestSuggestions || []).forEach(s => {
+      if (s && s.moment && s.songTitle) {
+        byMoment[s.moment] = { songId: s.songId || '', songTitle: s.songTitle };
+      }
+    });
+
+    suggestDraft = {
+      scheduleId,
+      mode: sched.suggestionMode === 'free' ? 'free' : 'suggested',
+      byMoment,
+      notes: sched.priestNotes || '',
+      activePickerMoment: null,
+      pickerLitOnly: true
+    };
+
+    const notesEl = document.getElementById('priestSuggestNotesInput');
+    if (notesEl) notesEl.value = suggestDraft.notes;
+
+    const inlinePicker = document.getElementById('priestInlinePicker');
+    if (inlinePicker) inlinePicker.style.display = 'none';
+
+    renderPriestSuggestMode();
+    renderPriestMomentsRoadmap();
+    dlg.showModal();
+  }
+
+  function renderPriestSuggestMode() {
+    const btnSuggested = document.getElementById('btnModeSuggested');
+    const btnFree = document.getElementById('btnModeFree');
+    const freeNote = document.getElementById('priestModeFreeNote');
+    const workflow = document.getElementById('priestSuggestWorkflow');
+
+    const isFree = suggestDraft.mode === 'free';
+    if (btnSuggested) btnSuggested.classList.toggle('active', !isFree);
+    if (btnFree) btnFree.classList.toggle('active', isFree);
+    if (freeNote) freeNote.style.display = isFree ? 'block' : 'none';
+    if (workflow) workflow.style.display = isFree ? 'none' : 'block';
+  }
+
+  function renderPriestMomentsRoadmap() {
+    const roadmap = document.getElementById('priestMomentsRoadmap');
+    if (!roadmap) return;
+
+    roadmap.innerHTML = CANONICAL_LITURGICAL_ORDER.map((moment, idx) => {
+      const picked = suggestDraft.byMoment[moment];
+      const isEditing = suggestDraft.activePickerMoment === moment;
+      return `
+        <div class="roadmap-row ${isEditing ? 'is-editing' : ''}" data-moment="${window.SantaCifra.esc(moment)}">
+          <div class="roadmap-moment-label">
+            <span class="roadmap-num">${idx + 1}.</span>
+            <span class="roadmap-name">${window.SantaCifra.esc(moment)}</span>
+          </div>
+          <div class="roadmap-song-cell">
+            ${picked ? `
+              <span class="roadmap-song-title">${window.SantaCifra.esc(picked.songTitle)}</span>
+              <div class="roadmap-row-btns">
+                <button type="button" class="btn-roadmap-pick" data-pick-moment="${window.SantaCifra.esc(moment)}">Trocar</button>
+                <button type="button" class="btn-roadmap-clear" data-clear-moment="${window.SantaCifra.esc(moment)}" aria-label="Remover canto">&times;</button>
+              </div>
+            ` : `
+              <button type="button" class="btn-roadmap-choose" data-pick-moment="${window.SantaCifra.esc(moment)}">Escolher canto</button>
+            `}
+          </div>
+        </div>
+      `;
+    }).join('');
+
+    roadmap.querySelectorAll('[data-pick-moment]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        openInlineSongPicker(btn.getAttribute('data-pick-moment'));
+      });
+    });
+
+    roadmap.querySelectorAll('[data-clear-moment]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const m = btn.getAttribute('data-clear-moment');
+        delete suggestDraft.byMoment[m];
+        renderPriestMomentsRoadmap();
+      });
+    });
+  }
+
+  function openInlineSongPicker(moment) {
+    suggestDraft.activePickerMoment = moment;
+    renderPriestMomentsRoadmap();
+
+    const picker = document.getElementById('priestInlinePicker');
+    const titleEl = document.getElementById('pickerMomentTitle');
+    const searchEl = document.getElementById('priestPickerSearchInput');
+    if (titleEl) titleEl.textContent = 'Canto para: ' + moment;
+    if (picker) picker.style.display = 'block';
+    if (searchEl) {
+      searchEl.value = '';
+      searchEl.focus();
+    }
+    renderInlinePickerResults();
+    if (picker && picker.scrollIntoView) {
+      picker.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  }
+
+  function renderInlinePickerResults() {
+    const listEl = document.getElementById('priestPickerResultsList');
+    const searchEl = document.getElementById('priestPickerSearchInput');
+    const btnLit = document.getElementById('btnPickerLitOnly');
+    const btnAll = document.getElementById('btnPickerAllSongs');
+    if (!listEl) return;
+
+    if (btnLit) btnLit.classList.toggle('active', suggestDraft.pickerLitOnly);
+    if (btnAll) btnAll.classList.toggle('active', !suggestDraft.pickerLitOnly);
+
+    const moment = suggestDraft.activePickerMoment || 'Entrada';
+    const q = (searchEl ? searchEl.value : '').toLowerCase().trim();
+    const songs = getCatalogSongs();
+
+    let matches = songs.filter(s => {
+      if (suggestDraft.pickerLitOnly && s.repertoireType !== 'liturgica') return false;
+      if (q) {
+        const hay = ((s.title || '') + ' ' + (s.composer || '') + ' ' + (s.liturgicalMoment || '')).toLowerCase();
+        return hay.includes(q);
+      }
+      return s.liturgicalMoment === moment;
+    });
+
+    if (q) {
+      matches.sort((a, b) => {
+        const ma = a.liturgicalMoment === moment ? 0 : 1;
+        const mb = b.liturgicalMoment === moment ? 0 : 1;
+        if (ma !== mb) return ma - mb;
+        return (a.title || '').localeCompare(b.title || '', 'pt-BR');
+      });
+    } else if (matches.length === 0 && suggestDraft.pickerLitOnly) {
+      matches = songs.filter(s => s.liturgicalMoment === moment);
+    }
+
+    const slice = matches.slice(0, 15);
+    if (!slice.length) {
+      listEl.innerHTML = '<div class="picker-empty-hint">Nenhum canto encontrado. Tente outro termo ou clique em "Todo cancioneiro".</div>';
       return;
     }
 
-    addPriestSuggestion(scheduleId, {
-      moment: moment.trim(),
-      songTitle: found.title,
-      songId: found.id
+    listEl.innerHTML = slice.map(song => {
+      const isLit = song.repertoireType === 'liturgica';
+      return `
+        <button type="button" class="picker-song-option" data-song-id="${window.SantaCifra.esc(song.id)}" data-song-title="${window.SantaCifra.esc(song.title)}">
+          <div class="picker-song-main">
+            <span class="picker-song-name">${window.SantaCifra.esc(song.title)}</span>
+            <span class="picker-song-composer">${window.SantaCifra.esc(song.composer || '')}</span>
+          </div>
+          <span class="picker-song-badge ${isLit ? 'badge-lit' : 'badge-pop'}">${isLit ? 'Para a Missa' : 'Fora da Missa'}</span>
+        </button>
+      `;
+    }).join('');
+
+    listEl.querySelectorAll('.picker-song-option').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const songId = btn.getAttribute('data-song-id');
+        const songTitle = btn.getAttribute('data-song-title');
+        suggestDraft.byMoment[moment] = { songId, songTitle };
+        suggestDraft.activePickerMoment = null;
+        const picker = document.getElementById('priestInlinePicker');
+        if (picker) picker.style.display = 'none';
+        renderPriestMomentsRoadmap();
+      });
+    });
+  }
+
+  function autoFillDraftFromLiturgicalCalendar() {
+    const sched = getSchedules().find(s => s.id === suggestDraft.scheduleId);
+    if (!sched || typeof window.SantaCifra.getLiturgicalDayInfo !== 'function') return;
+
+    const parts = String(sched.date || '').split('-').map(Number);
+    const dateObj = parts.length === 3 ? new Date(parts[0], parts[1] - 1, parts[2]) : new Date();
+    const info = window.SantaCifra.getLiturgicalDayInfo(dateObj);
+    if (!info || !Array.isArray(info.suggestions)) return;
+
+    info.suggestions.forEach(s => {
+      const canonicalMoment = CALENDAR_MOMENT_MAP[s.moment] || s.moment;
+      if (CANONICAL_LITURGICAL_ORDER.includes(canonicalMoment) && (s.title || s.songTitle)) {
+        suggestDraft.byMoment[canonicalMoment] = {
+          songId: s.songId || '',
+          songTitle: s.title || s.songTitle
+        };
+      }
     });
 
-    renderParishView();
-    alert('Canto "' + found.title + '" indicado para o momento de ' + moment + '!');
+    renderPriestMomentsRoadmap();
+    showToast('Roteiro preenchido com o Calendário Litúrgico (' + (info.season || 'Tempo Comum') + ').');
+  }
+
+  function bindPriestSuggestEvents() {
+    const dlg = document.getElementById('priestSuggestSongDialog');
+    if (!dlg || dlg.dataset.bound) return;
+    dlg.dataset.bound = 'true';
+
+    const btnSuggested = document.getElementById('btnModeSuggested');
+    const btnFree = document.getElementById('btnModeFree');
+    if (btnSuggested) {
+      btnSuggested.addEventListener('click', () => {
+        suggestDraft.mode = 'suggested';
+        renderPriestSuggestMode();
+      });
+    }
+    if (btnFree) {
+      btnFree.addEventListener('click', () => {
+        suggestDraft.mode = 'free';
+        renderPriestSuggestMode();
+      });
+    }
+
+    const btnAutoFill = document.getElementById('btnAutoFillCalendarSongs');
+    if (btnAutoFill) {
+      btnAutoFill.addEventListener('click', () => autoFillDraftFromLiturgicalCalendar());
+    }
+
+    const btnClear = document.getElementById('btnClearSuggestedSongs');
+    if (btnClear) {
+      btnClear.addEventListener('click', () => {
+        suggestDraft.byMoment = {};
+        suggestDraft.activePickerMoment = null;
+        const picker = document.getElementById('priestInlinePicker');
+        if (picker) picker.style.display = 'none';
+        renderPriestMomentsRoadmap();
+      });
+    }
+
+    const btnLit = document.getElementById('btnPickerLitOnly');
+    const btnAll = document.getElementById('btnPickerAllSongs');
+    if (btnLit) {
+      btnLit.addEventListener('click', () => {
+        suggestDraft.pickerLitOnly = true;
+        renderInlinePickerResults();
+      });
+    }
+    if (btnAll) {
+      btnAll.addEventListener('click', () => {
+        suggestDraft.pickerLitOnly = false;
+        renderInlinePickerResults();
+      });
+    }
+
+    const btnClosePicker = document.getElementById('btnCloseInlinePicker');
+    if (btnClosePicker) {
+      btnClosePicker.addEventListener('click', () => {
+        suggestDraft.activePickerMoment = null;
+        const picker = document.getElementById('priestInlinePicker');
+        if (picker) picker.style.display = 'none';
+        renderPriestMomentsRoadmap();
+      });
+    }
+
+    const searchEl = document.getElementById('priestPickerSearchInput');
+    if (searchEl) {
+      searchEl.addEventListener('input', () => renderInlinePickerResults());
+    }
+
+    const btnSave = document.getElementById('btnSavePriestSuggestions');
+    if (btnSave) {
+      btnSave.addEventListener('click', () => {
+        if (!suggestDraft.scheduleId) return;
+        const notesEl = document.getElementById('priestSuggestNotesInput');
+        const notes = notesEl ? notesEl.value.trim() : '';
+
+        const list = [];
+        CANONICAL_LITURGICAL_ORDER.forEach(moment => {
+          const picked = suggestDraft.byMoment[moment];
+          if (picked && picked.songTitle) {
+            list.push({
+              moment,
+              songTitle: picked.songTitle,
+              songId: picked.songId || ''
+            });
+          }
+        });
+
+        savePriestMassRepertoire(suggestDraft.scheduleId, {
+          suggestionMode: suggestDraft.mode,
+          priestSuggestions: list,
+          priestNotes: notes
+        });
+
+        dlg.close();
+        renderParishView();
+        showToast(suggestDraft.mode === 'free'
+          ? 'Missa definida com escolha livre do ministério.'
+          : 'Cantos da celebração salvos na ordem litúrgica.');
+      });
+    }
+  }
+
+  function openAddSuggestionDialog(scheduleId) {
+    openPriestSuggestDialog(scheduleId);
+  }
+
+  function openQuickSuggestCurrentSong(song) {
+    if (!song) return;
+    const dlg = document.getElementById('priestQuickSuggestDialog');
+    if (!dlg) return;
+
+    const parish = getActiveParish();
+    if (!parish) {
+      showToast('Selecione ou cadastre sua paróquia na aba Paróquia primeiro.');
+      return;
+    }
+
+    const titleEl = document.getElementById('priestQuickSuggestSongTitle');
+    const momentSel = document.getElementById('quickSuggestMomentSelect');
+    const listEl = document.getElementById('quickSuggestMassesList');
+
+    if (titleEl) titleEl.textContent = song.title;
+    if (momentSel) {
+      momentSel.value = CANONICAL_LITURGICAL_ORDER.includes(song.liturgicalMoment)
+        ? song.liturgicalMoment
+        : 'Entrada';
+    }
+
+    const schedules = getSchedules()
+      .filter(s => s.parishId === parish.id)
+      .sort((a, b) => new Date(`${a.date}T${a.time}`) - new Date(`${b.date}T${b.time}`));
+
+    if (listEl) {
+      if (!schedules.length) {
+        listEl.innerHTML = `
+          <div class="empty-hint-card" style="text-align: center; padding: 18px;">
+            <p style="margin: 0 0 10px; color: var(--text-secondary);">Nenhuma missa cadastrada nesta paróquia ainda.</p>
+            <button type="button" class="btn-primary-solid btn-sm" id="btnQuickCreateMass">+ Criar Missa</button>
+          </div>
+        `;
+        const btnCreate = listEl.querySelector('#btnQuickCreateMass');
+        if (btnCreate) {
+          btnCreate.addEventListener('click', () => {
+            dlg.close();
+            if (window.SantaCifra.switchTab) window.SantaCifra.switchTab('parish');
+            openLaunchMassDialog();
+          });
+        }
+      } else {
+        listEl.innerHTML = schedules.map(sched => `
+          <button type="button" class="quick-mass-pick-btn" data-sched-id="${window.SantaCifra.esc(sched.id)}">
+            <div>
+              <strong>${window.SantaCifra.esc(sched.celebrationTitle)}</strong>
+              <span>${formatDateBR(sched.date)} às ${window.SantaCifra.esc(sched.time)}</span>
+            </div>
+            <span class="quick-pick-action">Indicar</span>
+          </button>
+        `).join('');
+
+        listEl.querySelectorAll('.quick-mass-pick-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const schedId = btn.getAttribute('data-sched-id');
+            const chosenMoment = momentSel ? momentSel.value : 'Entrada';
+            addPriestSuggestion(schedId, {
+              moment: chosenMoment,
+              songTitle: song.title,
+              songId: song.id
+            });
+            dlg.close();
+            showToast('"' + song.title + '" indicado em ' + chosenMoment + '.');
+          });
+        });
+      }
+    }
+
+    dlg.showModal();
+  }
+
+  function activatePriestSessionOnParish(parish) {
+    const authApi = window.SantaCifra.auth;
+    if (!authApi || !authApi.getCurrentUser) return false;
+    const curUser = authApi.getCurrentUser();
+    if (!curUser) return false;
+
+    curUser.role = 'padre';
+    if (parish) {
+      curUser.parish = parish.name;
+      curUser.parishId = parish.id;
+    }
+    if (authApi.setSession) authApi.setSession(curUser);
+    if (authApi.updateAuthUI) authApi.updateAuthUI();
+    return true;
+  }
+
+  function openPriestQuickAccessDialog() {
+    const dlg = document.getElementById('priestQuickAccessDialog');
+    const body = document.getElementById('priestQuickAccessBody');
+    if (!dlg || !body) {
+      openPriestRegisterDialog();
+      return;
+    }
+
+    const authApi = window.SantaCifra.auth;
+    const curUser = authApi && authApi.getCurrentUser ? authApi.getCurrentUser() : null;
+    const activeParish = getActiveParish();
+
+    if (curUser) {
+      body.innerHTML = `
+        <p class="priest-qa-desc">
+          Olá, <strong>${window.SantaCifra.esc(curUser.name)}</strong>. Ative o Modo Pastoral para organizar as missas, aprovar ministérios e indicar cantos em <strong>${window.SantaCifra.esc(activeParish ? activeParish.name : 'sua paróquia')}</strong>.
+        </p>
+        <div class="priest-qa-actions">
+          ${activeParish ? `
+            <button type="button" class="btn-primary-solid btn-block" id="btnQaActivateHere">Ativar Modo Pastoral nesta Paróquia</button>
+          ` : ''}
+          <button type="button" class="btn-outline btn-block" id="btnQaRegisterParish">Cadastrar Nova Paróquia como Pároco</button>
+        </div>
+      `;
+      const btnHere = body.querySelector('#btnQaActivateHere');
+      if (btnHere) {
+        btnHere.addEventListener('click', () => {
+          activatePriestSessionOnParish(activeParish);
+          dlg.close();
+          renderParishView();
+          showToast('Modo Pastoral ativado em ' + activeParish.name + '.');
+        });
+      }
+      const btnReg = body.querySelector('#btnQaRegisterParish');
+      if (btnReg) {
+        btnReg.addEventListener('click', () => {
+          dlg.close();
+          openPriestRegisterDialog();
+        });
+      }
+    } else {
+      body.innerHTML = `
+        <p class="priest-qa-desc">
+          Escolha como deseja acessar a área pastoral da paróquia:
+        </p>
+        <div class="priest-qa-actions">
+          <button type="button" class="btn-primary-solid btn-block" id="btnQaLogin">Entrar com Conta de Pároco</button>
+          <button type="button" class="btn-outline btn-block" id="btnQaRegisterParish">Cadastrar Nova Paróquia</button>
+        </div>
+      `;
+      const btnLogin = body.querySelector('#btnQaLogin');
+      if (btnLogin) {
+        btnLogin.addEventListener('click', () => {
+          dlg.close();
+          if (authApi && authApi.openAuthDialog) {
+            authApi.openAuthDialog('login', 'Entre com seu e-mail pastoral para abrir a gestão de cantos e missas.');
+          }
+        });
+      }
+      const btnReg = body.querySelector('#btnQaRegisterParish');
+      if (btnReg) {
+        btnReg.addEventListener('click', () => {
+          dlg.close();
+          openPriestRegisterDialog();
+        });
+      }
+    }
+
+    dlg.showModal();
   }
 
   // ---------------------------------------------------------------------------
-  // 15. Renderização Principal da Aba Paróquia (renderParishView)
+  // 15. Renderização Principal da Aba Paróquia (Serena, Direta e Alinhada)
   // ---------------------------------------------------------------------------
 
   function renderParishView() {
     const container = document.getElementById('parishSection');
     if (!container) return;
 
-    const parishes = getParishes();
     const activeParish = getActiveParish();
-
     const user = (window.SantaCifra.auth && window.SantaCifra.auth.getCurrentUser)
       ? window.SantaCifra.auth.getCurrentUser()
       : null;
 
-    const isPriest = user && (user.role === 'padre' || user.role === 'paroco');
+    const isPriest = Boolean(user && (user.role === 'padre' || user.role === 'paroco'));
 
-    // -------------------------------------------------------------------------
-    // CASO 1: BASE NÃO-FILIADA (Silenciosa / Sem Paróquia Forçada)
-    // -------------------------------------------------------------------------
     if (!activeParish) {
       container.innerHTML = `
         <div class="parish-layout">
           <div class="parish-unaffiliated-view">
             <div class="unaffiliated-card">
               <div class="unaffiliated-icon-wrap" aria-hidden="true">
-                <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M12 2v20M2 12h20M12 2l-7 7v13h14V9z"/>
                 </svg>
               </div>
               <h1 class="unaffiliated-title">Comunidade Paroquial</h1>
               <p class="unaffiliated-subtitle">
-                Vincule sua paróquia de fé para acompanhar o calendário de missas, ministérios de música e escalas litúrgicas.
+                Acompanhe as missas, escalas de ministérios e cantos orientados pelo Pároco em um só lugar.
               </p>
 
-              <div class="unaffiliated-actions-stack">
+              <div class="unaffiliated-dual-routes">
                 <button type="button" class="btn-primary-solid btn-lg" id="btnUnaffiliatedSearch">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
                   <span>Localizar Minha Paróquia</span>
                 </button>
-
-                <div class="unaffiliated-priest-prompt">
-                  <span>É sacerdote ou pároco responsável?</span>
-                  <button type="button" class="btn-text-action" id="btnUnaffiliatedPriestAccess">Acessar pastoral do Pároco</button>
-                </div>
+                <button type="button" class="btn-outline btn-lg" id="btnUnaffiliatedPriestAccess">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M7 8h10"/></svg>
+                  <span>Sou Padre / Área Pastoral</span>
+                </button>
               </div>
             </div>
           </div>
@@ -1292,13 +1822,10 @@ window.SantaCifra = window.SantaCifra || {};
       const btnSearch = container.querySelector('#btnUnaffiliatedSearch');
       const btnPriest = container.querySelector('#btnUnaffiliatedPriestAccess');
       if (btnSearch) btnSearch.onclick = () => openSearchParishDialog();
-      if (btnPriest) btnPriest.onclick = () => openPriestRegisterDialog();
+      if (btnPriest) btnPriest.onclick = () => openPriestQuickAccessDialog();
       return;
     }
 
-    // -------------------------------------------------------------------------
-    // CASO 2: PARÓQUIA VINCULADA / ATIVA
-    // -------------------------------------------------------------------------
     const parish = activeParish;
     const ministries = getMinistries().filter(m => m.parishId === parish.id);
     const approvedMinistries = ministries.filter(m => m.status === 'approved');
@@ -1307,16 +1834,18 @@ window.SantaCifra = window.SantaCifra || {};
 
     schedules.sort((a, b) => new Date(`${a.date}T${a.time}`) - new Date(`${b.date}T${b.time}`));
 
-    const openCount = schedules.filter(s => s.status === 'open').length;
+    const showMasses = parishActiveSubtab !== 'ministries';
 
     container.innerHTML = `
       <div class="parish-layout">
 
-        <!-- Card Resumido e Nobre da Paróquia -->
         <header class="parish-summary-card">
           <div class="parish-summary-header">
             <div class="parish-summary-text">
-              <h1 class="parish-title">${window.SantaCifra.esc(parish.name)}</h1>
+              <div class="parish-title-row">
+                <h1 class="parish-title">${window.SantaCifra.esc(parish.name)}</h1>
+                ${isPriest ? '<span class="parish-pastoral-pill">Modo Pastoral</span>' : ''}
+              </div>
               <p class="parish-meta-line">
                 <span>${window.SantaCifra.esc(parish.diocese)}</span>
                 <span class="meta-sep" aria-hidden="true"></span>
@@ -1330,215 +1859,209 @@ window.SantaCifra = window.SantaCifra || {};
 
           <div class="parish-summary-actions">
             <button type="button" class="btn-text-action" id="btnChangeParish">Trocar de Paróquia</button>
-            ${isPriest ? `<button type="button" class="btn-text-action" id="btnEditParishData">Editar Dados</button>` : ''}
-            ${parish.facebookUrl ? `<a href="${parish.facebookUrl}" target="_blank" rel="noopener noreferrer" class="btn-text-action">Página no Facebook</a>` : ''}
-          </div>
-
-          <div class="parish-stats-pills">
-            <div class="stat-pill-item" id="btnPillMinistries" role="button" tabindex="0">
-              <span class="stat-pill-num">${approvedMinistries.length}</span>
-              <span class="stat-pill-label">Ministérios de Música</span>
-            </div>
-            <div class="stat-pill-item" id="btnPillSchedules" role="button" tabindex="0">
-              <span class="stat-pill-num">${schedules.length}</span>
-              <span class="stat-pill-label">Missas na Escala (${openCount} ${openCount === 1 ? "vaga aberta" : "vagas abertas"})</span>
-            </div>
+            ${isPriest ? `
+              <button type="button" class="btn-text-action" id="btnEditParishData">Editar Paróquia</button>
+              <button type="button" class="btn-text-action" id="btnInviteMusiciansLink">Convidar Músicos</button>
+            ` : `
+              <button type="button" class="btn-text-action" id="btnQuickSwitchPriest">Sou o Pároco</button>
+              <button type="button" class="btn-text-action" id="btnInvitePriestAgain">Convidar Pároco</button>
+            `}
           </div>
         </header>
 
-        <!-- Barra de Ações -->
-        <div class="parish-toolbar">
-          <button type="button" class="btn-parish-action btn-parish-primary" id="btnOpenMinistriesModal">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
-            <span>Ministérios (${approvedMinistries.length})</span>
+        <nav class="parish-subtabs" role="tablist" aria-label="Seções da Paróquia">
+          <button type="button" class="parish-subtab ${showMasses ? 'active' : ''}" id="btnSubtabMasses" role="tab" aria-selected="${showMasses}">
+            <span>Missas e Cantos</span>
+            <span class="subtab-count">${schedules.length}</span>
           </button>
+          <button type="button" class="parish-subtab ${!showMasses ? 'active' : ''}" id="btnSubtabMinistries" role="tab" aria-selected="${!showMasses}">
+            <span>Ministérios</span>
+            <span class="subtab-count">${approvedMinistries.length}</span>
+            ${(isPriest && pendingMinistries.length > 0) ? `<span class="subtab-pending-dot" title="${pendingMinistries.length} pendente(s)">${pendingMinistries.length}</span>` : ''}
+          </button>
+        </nav>
 
-          ${isPriest ? `
-            <button type="button" class="btn-parish-action btn-gold-solid" id="btnOpenLaunchMassModal">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="12" y1="14" x2="12" y2="18"/><line x1="10" y1="16" x2="14" y2="16"/></svg>
-              <span>+ Lançar Missas no Calendário</span>
-            </button>
-            <button type="button" class="btn-parish-action" id="btnInviteMusiciansLink">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg>
-              <span>Convidar Músicos</span>
-            </button>
-          ` : `
-            <button type="button" class="btn-parish-action" id="btnInvitePriestAgain">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-              <span>Convidar Pároco</span>
-            </button>
-          `}
-        </div>
-
-        <!-- Solicitações de Filiação Pendentes (Exclusivo Pároco) -->
-        ${(isPriest && pendingMinistries.length > 0) ? `
-          <section class="parish-pending-card">
-            <div class="pending-card-header">
-              <h2 class="pending-card-title">Solicitações de Filiação de Ministérios (${pendingMinistries.length})</h2>
-              <p class="pending-card-sub">Grupos musicais que aguardam autorização pastoral para assumir escalas de missas:</p>
-            </div>
-            <div class="pending-list">
-              ${pendingMinistries.map(m => `
-                <div class="pending-min-item">
-                  <div class="pending-min-info">
-                    <h3 class="pending-min-name">${window.SantaCifra.esc(m.name)}</h3>
-                    <p class="pending-min-meta">
-                      <span><strong>Responsável:</strong> ${window.SantaCifra.esc(m.leaderName)}</span>
-                      ${m.leaderPhone ? ` • <span><strong>WhatsApp:</strong> ${window.SantaCifra.esc(m.leaderPhone)}</span>` : ''}
-                      ${m.instruments ? ` • <span><strong>Instrumentos:</strong> ${window.SantaCifra.esc(m.instruments)}</span>` : ''}
-                    </p>
-                  </div>
-                  <div class="pending-min-actions">
-                    <button type="button" class="btn-approve-min" data-min-id="${m.id}">Aprovar Filiação</button>
-                    <button type="button" class="btn-reject-min" data-min-id="${m.id}">Recusar</button>
-                  </div>
-                </div>
-              `).join('')}
-            </div>
-          </section>
-        ` : ''}
-
-        <!-- Seção: Calendário das Missas & Escalas -->
-        <section class="parish-schedules-section" id="parishScheduleArea">
-          <div class="schedules-header">
-            <div>
-              <h2 class="section-title">Calendário das Missas & Escalas</h2>
-              <p class="section-desc">Horários disponibilizados pelo Padre para os ministérios filiados</p>
-            </div>
-            ${isPriest ? `
-              <button type="button" class="btn-primary-solid btn-sm" id="btnHeaderLaunchMass">
-                + Lançar Missas
-              </button>
-            ` : ''}
-          </div>
-
-          ${schedules.length === 0 ? `
-            <div class="empty-hint-card" style="padding: 28px; text-align: center;">
-              <p style="font-size: 1.1rem; font-weight: 700; color: var(--text-main); margin-bottom: 6px;">Nenhuma missa lançada na escala ainda.</p>
-              <p class="empty-hint-sub">O Padre pode selecionar o dia (ex: Domingo) e lançar múltiplos horários (08:00, 10:00, 19:00) para os grupos se candidatarem.</p>
+        ${showMasses ? `
+          <section class="parish-schedules-section" id="parishScheduleArea">
+            <div class="schedules-header">
+              <div>
+                <h2 class="section-title">Missas e Roteiros Litúrgicos</h2>
+                <p class="section-desc">Indique os cantos na ordem da Missa ou deixe a escolha livre ao ministério</p>
+              </div>
               ${isPriest ? `
-                <button type="button" class="btn-primary-solid" id="btnEmptyLaunchMass" style="margin-top: 14px;">
-                  + Lançar Missas no Calendário
-                </button>
+                <button type="button" class="btn-primary-solid btn-sm" id="btnHeaderLaunchMass">+ Nova Missa</button>
               ` : ''}
             </div>
-          ` : `
-            <div class="schedules-list">
-              ${schedules.map(sched => {
-                const isClaimed = sched.status === 'confirmed';
-                const suggestions = sched.priestSuggestions || [];
-                return `
-                  <article class="schedule-card ${isClaimed ? 'is-claimed' : 'is-open'}">
-                    <div class="sched-date-badge">
-                      <span class="sched-day">${sched.date.split('-')[2]}</span>
-                      <span class="sched-month">${getMonthAbbr(sched.date)}</span>
-                      <span class="sched-time">${sched.time}</span>
-                    </div>
 
-                    <div class="sched-main-info">
-                      <div class="sched-title-row">
-                        <h3 class="sched-celebration-title">${window.SantaCifra.esc(sched.celebrationTitle)}</h3>
-                        <span class="sched-status-chip ${isClaimed ? 'chip-confirmed' : 'chip-open'}">
-                          ${isClaimed ? 'Confirmado' : 'Vaga Aberta'}
-                        </span>
+            ${schedules.length === 0 ? `
+              <div class="empty-hint-card" style="padding: 32px 24px; text-align: center;">
+                <p style="font-size: 1.05rem; font-weight: 700; color: var(--text-main); margin: 0 0 6px;">Nenhuma missa agendada ainda.</p>
+                <p class="empty-hint-sub" style="margin: 0;">${isPriest ? 'Crie a primeira missa para escolher os cantos ou abrir vaga aos ministérios.' : 'O Pároco ainda não publicou os horários das próximas celebrações.'}</p>
+                ${isPriest ? `
+                  <button type="button" class="btn-primary-solid" id="btnEmptyLaunchMass" style="margin-top: 16px;">+ Nova Missa</button>
+                ` : ''}
+              </div>
+            ` : `
+              <div class="schedules-list">
+                ${schedules.map(sched => {
+                  const isClaimed = sched.status === 'confirmed';
+                  const isFreeMode = sched.suggestionMode === 'free';
+                  const suggestions = sortSuggestionsLiturgically(sched.priestSuggestions || []);
+                  return `
+                    <article class="schedule-card ${isClaimed ? 'is-claimed' : 'is-open'}">
+                      <div class="sched-date-badge">
+                        <span class="sched-day">${sched.date.split('-')[2]}</span>
+                        <span class="sched-month">${getMonthAbbr(sched.date)}</span>
+                        <span class="sched-time">${sched.time}</span>
                       </div>
 
-                      <p class="sched-date-full">${formatDateBR(sched.date)} às ${sched.time}</p>
-
-                      ${sched.priestNotes ? `
-                        <div class="sched-priest-callout">
-                          <span class="priest-callout-text"><strong>Orientações do Pároco:</strong> ${window.SantaCifra.esc(sched.priestNotes)}</span>
+                      <div class="sched-main-info">
+                        <div class="sched-title-row">
+                          <h3 class="sched-celebration-title">${window.SantaCifra.esc(sched.celebrationTitle)}</h3>
+                          <span class="sched-status-chip ${isClaimed ? 'chip-confirmed' : 'chip-open'}">
+                            ${isClaimed ? 'Confirmado' : 'Vaga aberta'}
+                          </span>
                         </div>
-                      ` : ''}
 
-                      ${suggestions.length > 0 ? `
-                        <div class="sched-suggestions-box">
-                          <span class="sugg-header">Cantos indicados pelo Pároco para esta Missa:</span>
-                          <div class="sugg-chips-row">
-                            ${suggestions.map((sugg, sIdx) => `
-                              <span class="sugg-pill">
-                                <strong>${window.SantaCifra.esc(sugg.moment)}:</strong>
-                                <button type="button" class="sugg-song-link" data-song-id="${window.SantaCifra.esc(sugg.songId)}">${window.SantaCifra.esc(sugg.songTitle)}</button>
-                                ${isPriest ? `<button type="button" class="btn-del-sugg" data-sched-id="${sched.id}" data-sugg-idx="${sIdx}" title="Remover sugestão" aria-label="Remover sugestão">${window.SantaCifra.ICONS.close}</button>` : ''}
-                              </span>
-                            `).join('')}
+                        <p class="sched-date-full">${formatDateBR(sched.date)} às ${sched.time}</p>
+
+                        ${sched.priestNotes ? `
+                          <div class="sched-priest-callout">
+                            <span class="priest-callout-text"><strong>Orientação pastoral:</strong> ${window.SantaCifra.esc(sched.priestNotes)}</span>
                           </div>
-                        </div>
-                      ` : ''}
+                        ` : ''}
 
-                      <div class="sched-bottom-row">
-                        ${isClaimed ? `
-                          <div class="sched-claimed-info">
-                            <span><strong>Ministério:</strong> ${window.SantaCifra.esc(sched.ministryName)}</span>
-                            <button type="button" class="btn-release-schedule" data-action="release" data-id="${sched.id}">
-                              Liberar Vaga
+                        ${isFreeMode ? `
+                          <div class="sched-repertoire-free-pill">
+                            <span>Cantos: Escolha livre do ministério (seguir o tempo litúrgico)</span>
+                          </div>
+                        ` : (suggestions.length > 0 ? `
+                          <div class="sched-suggestions-box">
+                            <span class="sugg-header">Cantos indicados pelo Pároco (ordem litúrgica):</span>
+                            <div class="sugg-chips-row">
+                              ${suggestions.map((sugg) => `
+                                <span class="sugg-pill">
+                                  <strong>${window.SantaCifra.esc(sugg.moment)}:</strong>
+                                  <button type="button" class="sugg-song-link" data-song-id="${window.SantaCifra.esc(sugg.songId)}">${window.SantaCifra.esc(sugg.songTitle)}</button>
+                                </span>
+                              `).join('')}
+                            </div>
+                          </div>
+                        ` : '')}
+
+                        <div class="sched-bottom-row">
+                          ${isClaimed ? `
+                            <div class="sched-claimed-info">
+                              <span><strong>Ministério:</strong> ${window.SantaCifra.esc(sched.ministryName)}</span>
+                              <button type="button" class="btn-release-schedule" data-action="release" data-id="${sched.id}">Liberar vaga</button>
+                            </div>
+                          ` : `
+                            <button type="button" class="btn-claim-schedule" data-action="claim" data-id="${sched.id}">
+                              <span>Candidatar ministério</span>
                             </button>
-                          </div>
-                        ` : `
-                          <button type="button" class="btn-claim-schedule" data-action="claim" data-id="${sched.id}">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
-                            <span>Candidatar-se / Tocar nesta Missa</span>
-                          </button>
-                        `}
+                          `}
 
-                        <div class="sched-priest-actions">
                           ${isPriest ? `
-                            <button type="button" class="btn-add-suggestion" data-action="add-suggestion" data-id="${sched.id}">
-                              + Indicar Canto
-                            </button>
-                            <button type="button" class="btn-delete-sched-sm" data-action="delete-sched" data-id="${sched.id}" title="Excluir celebração">
-                              Excluir
-                            </button>
+                            <div class="sched-priest-actions">
+                              <button type="button" class="btn-add-suggestion" data-action="add-suggestion" data-id="${sched.id}">
+                                ${(suggestions.length > 0 || isFreeMode) ? 'Editar cantos' : 'Sugerir cantos'}
+                              </button>
+                              <button type="button" class="btn-delete-sched-sm" data-action="delete-sched" data-id="${sched.id}">Excluir</button>
+                            </div>
                           ` : ''}
                         </div>
                       </div>
-                    </div>
-                  </article>
-                `;
-              }).join('')}
+                    </article>
+                  `;
+                }).join('')}
+              </div>
+            `}
+          </section>
+        ` : `
+          <section class="parish-ministries-section">
+            <div class="schedules-header">
+              <div>
+                <h2 class="section-title">Ministérios de Música</h2>
+                <p class="section-desc">Grupos filiados e pedidos de participação na paróquia</p>
+              </div>
+              <button type="button" class="btn-outline btn-sm" id="btnOpenMinistriesModal">Solicitar filiação</button>
             </div>
-          `}
-        </section>
+
+            ${(isPriest && pendingMinistries.length > 0) ? `
+              <section class="parish-pending-card">
+                <div class="pending-card-header">
+                  <h3 class="pending-card-title">Aguardando aprovação pastoral (${pendingMinistries.length})</h3>
+                </div>
+                <div class="pending-list">
+                  ${pendingMinistries.map(m => `
+                    <div class="pending-min-item">
+                      <div class="pending-min-info">
+                        <h4 class="pending-min-name">${window.SantaCifra.esc(m.name)}</h4>
+                        <p class="pending-min-meta">
+                          <span><strong>Responsável:</strong> ${window.SantaCifra.esc(m.leaderName)}</span>
+                          ${m.leaderPhone ? ` • <span>${window.SantaCifra.esc(m.leaderPhone)}</span>` : ''}
+                          ${m.instruments ? ` • <span>${window.SantaCifra.esc(m.instruments)}</span>` : ''}
+                        </p>
+                      </div>
+                      <div class="pending-min-actions">
+                        <button type="button" class="btn-approve-min" data-min-id="${m.id}">Aprovar</button>
+                        <button type="button" class="btn-reject-min" data-min-id="${m.id}">Recusar</button>
+                      </div>
+                    </div>
+                  `).join('')}
+                </div>
+              </section>
+            ` : ''}
+
+            ${approvedMinistries.length === 0 ? `
+              <div class="empty-hint-card" style="padding: 28px; text-align: center;">
+                <p style="margin: 0 0 6px; font-weight: 700;">Nenhum ministério aprovado nesta paróquia ainda.</p>
+                <p class="empty-hint-sub" style="margin: 0;">Clique em "Solicitar filiação" acima para cadastrar seu ministério.</p>
+              </div>
+            ` : `
+              <div class="ministries-inline-list">
+                ${approvedMinistries.map(min => `
+                  <div class="min-item-card">
+                    <div class="min-item-left">
+                      <div>
+                        <h4 class="min-item-name">${window.SantaCifra.esc(min.name)}</h4>
+                        <p class="min-item-sub"><strong>Responsável:</strong> ${window.SantaCifra.esc(min.leaderName || 'Líder')}${min.instruments ? ' • ' + window.SantaCifra.esc(min.instruments) : ''}</p>
+                      </div>
+                    </div>
+                    <button type="button" class="btn-invite-min-musicians" data-min-id="${window.SantaCifra.esc(min.id)}" data-min-name="${window.SantaCifra.esc(min.name)}">
+                      <span>Convidar músicos</span>
+                    </button>
+                  </div>
+                `).join('')}
+              </div>
+            `}
+          </section>
+        `}
       </div>
     `;
 
-    // -------------------------------------------------------------------------
-    // VINCULAÇÃO DE EVENTOS NA VIEW
-    // -------------------------------------------------------------------------
-
-    // Trocar Paróquia
     const btnChange = container.querySelector('#btnChangeParish');
     if (btnChange) btnChange.onclick = () => openSearchParishDialog();
 
-    // Editar Paróquia (Pároco)
     const btnEdit = container.querySelector('#btnEditParishData');
     if (btnEdit) btnEdit.onclick = () => openEditParishDialog();
 
-    // Pills de Acesso Rápido
-    const pillMin = container.querySelector('#btnPillMinistries');
-    if (pillMin) pillMin.onclick = () => openParishMinistriesDialog();
+    const btnQuickPriest = container.querySelector('#btnQuickSwitchPriest');
+    if (btnQuickPriest) btnQuickPriest.onclick = () => openPriestQuickAccessDialog();
 
-    const pillSched = container.querySelector('#btnPillSchedules');
-    if (pillSched) {
-      pillSched.onclick = () => {
-        const area = document.getElementById('parishScheduleArea');
-        if (area) area.scrollIntoView({ behavior: 'smooth' });
-      };
-    }
+    const btnSubMasses = container.querySelector('#btnSubtabMasses');
+    const btnSubMinistries = container.querySelector('#btnSubtabMinistries');
+    if (btnSubMasses) btnSubMasses.onclick = () => { parishActiveSubtab = 'masses'; renderParishView(); };
+    if (btnSubMinistries) btnSubMinistries.onclick = () => { parishActiveSubtab = 'ministries'; renderParishView(); };
 
-    // Modal de ministérios
     const btnOpenMin = container.querySelector('#btnOpenMinistriesModal');
-    if (btnOpenMin) btnOpenMin.onclick = () => openParishMinistriesDialog();
+    if (btnOpenMin) btnOpenMin.onclick = () => { openParishMinistriesDialog(); switchMinistryTab('create'); };
 
-    // Lançar missas
-    const btnLaunch = container.querySelector('#btnOpenLaunchMassModal');
     const btnHdrLaunch = container.querySelector('#btnHeaderLaunchMass');
     const btnEmptyLaunch = container.querySelector('#btnEmptyLaunchMass');
-    if (btnLaunch) btnLaunch.onclick = () => openLaunchMassDialog();
     if (btnHdrLaunch) btnHdrLaunch.onclick = () => openLaunchMassDialog();
     if (btnEmptyLaunch) btnEmptyLaunch.onclick = () => openLaunchMassDialog();
 
-    // Convidar Pároco / Músicos
     const btnInvPriest = container.querySelector('#btnInvitePriestAgain');
     if (btnInvPriest) btnInvPriest.onclick = () => openSharePriestInviteDialog();
 
@@ -1551,87 +2074,85 @@ window.SantaCifra = window.SantaCifra || {};
         openShareInviteDialog({
           title: 'Convidar Músicos para a Paróquia',
           subtitle: `${parish.name}`,
-          desc: 'Envie o link da paróquia para os músicos cadastrarem seus ministérios e assumirem as escalas:',
+          desc: 'Envie o link da paróquia para os músicos cadastrarem seus ministérios:',
           url: origin + '?paroquia=' + parish.id,
-          whatsappText: 'Olá! Acesse a nossa comunidade ' + parish.name + ' no Santa Cifra para cadastrar o seu ministério de música e assumir escalas de missas: ' + origin + '?paroquia=' + parish.id
+          whatsappText: 'Olá! Acesse a nossa comunidade ' + parish.name + ' no Santa Cifra para cadastrar o seu ministério de música e acompanhar as missas: ' + origin + '?paroquia=' + parish.id
         });
       };
     }
 
-    // Aprovações Pastorais (Pároco)
-    container.querySelectorAll('.btn-approve-min').forEach(btn => {
+    container.querySelectorAll('.btn-invite-min-musicians').forEach(btn => {
       btn.addEventListener('click', () => {
-        const mId = btn.getAttribute('data-min-id');
-        approveMinistry(mId);
-        renderParishView();
-        alert('Ministério aprovado com sucesso! Agora o grupo está filiado e pode assumir escalas.');
+        openShareMinistryInviteDialog(btn.getAttribute('data-min-id'), parish.id, btn.getAttribute('data-min-name'));
       });
     });
+
+    container.querySelectorAll('.btn-approve-min').forEach(btn => {
+      btn.addEventListener('click', () => {
+        approveMinistry(btn.getAttribute('data-min-id'));
+        renderParishView();
+        showToast('Ministério aprovado na paróquia.');
+      });
+    });
+
+    function handleTwoTapConfirm(btn, confirmLabel, onConfirm) {
+      if (btn.dataset.confirming === '1') {
+        onConfirm();
+        return;
+      }
+      btn.dataset.confirming = '1';
+      const prev = btn.textContent;
+      btn.textContent = confirmLabel;
+      setTimeout(() => {
+        if (btn.isConnected && btn.dataset.confirming === '1') {
+          delete btn.dataset.confirming;
+          btn.textContent = prev;
+        }
+      }, 3000);
+    }
 
     container.querySelectorAll('.btn-reject-min').forEach(btn => {
       btn.addEventListener('click', () => {
-        const mId = btn.getAttribute('data-min-id');
-        if (confirm('Deseja recusar a filiação deste ministério?')) {
-          rejectMinistry(mId);
+        handleTwoTapConfirm(btn, 'Confirmar recusa?', () => {
+          rejectMinistry(btn.getAttribute('data-min-id'));
           renderParishView();
-        }
+          showToast('Solicitação recusada.');
+        });
       });
     });
 
-    // Ações de Escala: Candidatar-se
     container.querySelectorAll('[data-action="claim"]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const sId = btn.getAttribute('data-id');
-        openClaimScheduleDialog(sId);
-      });
+      btn.addEventListener('click', () => openClaimScheduleDialog(btn.getAttribute('data-id')));
     });
 
-    // Ações de Escala: Liberar Vaga
     container.querySelectorAll('[data-action="release"]').forEach(btn => {
       btn.addEventListener('click', () => {
-        const sId = btn.getAttribute('data-id');
-        if (confirm('Deseja liberar a vaga desta missa para outro ministério se candidatar?')) {
-          releaseSchedule(sId);
+        handleTwoTapConfirm(btn, 'Confirmar liberação?', () => {
+          releaseSchedule(btn.getAttribute('data-id'));
           renderParishView();
-        }
+          showToast('Vaga da celebração liberada.');
+        });
       });
     });
 
-    // Ações de Escala: Excluir celebração
     container.querySelectorAll('[data-action="delete-sched"]').forEach(btn => {
       btn.addEventListener('click', () => {
-        const sId = btn.getAttribute('data-id');
-        if (confirm('Tem certeza que deseja excluir esta celebração do calendário?')) {
-          deleteSchedule(sId);
+        handleTwoTapConfirm(btn, 'Confirmar?', () => {
+          deleteSchedule(btn.getAttribute('data-id'));
           renderParishView();
-        }
+          showToast('Celebração removida.');
+        });
       });
     });
 
-    // Ações de Escala: Indicar canto
     container.querySelectorAll('[data-action="add-suggestion"]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const sId = btn.getAttribute('data-id');
-        openAddSuggestionDialog(sId);
-      });
+      btn.addEventListener('click', () => openPriestSuggestDialog(btn.getAttribute('data-id')));
     });
 
-    // Ações de Escala: Remover sugestão de canto
-    container.querySelectorAll('.btn-del-sugg').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const sId = btn.getAttribute('data-sched-id');
-        const idx = parseInt(btn.getAttribute('data-sugg-idx'), 10);
-        removePriestSuggestion(sId, idx);
-        renderParishView();
-      });
-    });
-
-    // Abrir cifra ao clicar na sugestão do padre
     container.querySelectorAll('.sugg-song-link').forEach(btn => {
       btn.addEventListener('click', () => {
         const songId = btn.getAttribute('data-song-id');
-        const songs = window.SongsCatalog || (window.SantaCifra.state ? window.SantaCifra.state.songs : []);
-        const found = songs.find(s => s.id === songId);
+        const found = getCatalogSongs().find(s => s.id === songId);
         if (found && window.SantaCifra.openSongView) {
           window.SantaCifra.openSongView(found);
         }
@@ -1675,6 +2196,7 @@ window.SantaCifra = window.SantaCifra || {};
     bindJoinMinistryEvents();
     bindSearchParishEvents();
     bindEditParishEvents();
+    bindPriestSuggestEvents();
 
     checkUrlForInvites();
 
@@ -1702,6 +2224,7 @@ window.SantaCifra = window.SantaCifra || {};
     releaseSchedule,
     deleteSchedule,
     addPriestSuggestion,
+    savePriestMassRepertoire,
     removePriestSuggestion,
     buildPriestInviteUrl,
     buildMinistryInviteUrl,
@@ -1709,11 +2232,14 @@ window.SantaCifra = window.SantaCifra || {};
     openSharePriestInviteDialog,
     openShareMinistryInviteDialog,
     openPriestRegisterDialog,
+    openPriestQuickAccessDialog,
     openParishMinistriesDialog,
     openLaunchMassDialog,
     openClaimScheduleDialog,
     openJoinMinistryDialog,
     openAddSuggestionDialog,
+    openPriestSuggestDialog,
+    openQuickSuggestCurrentSong,
     openSearchParishDialog,
     openEditParishDialog,
     renderParishView,

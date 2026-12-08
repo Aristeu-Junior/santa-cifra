@@ -635,40 +635,40 @@ window.SantaCifra = window.SantaCifra || {};
     const isMarian = /(nossa senhora|maria|imaculada|assunção|aparecida|fátima|guadalupe)/i.test(titleLower);
 
     const allLiturgical = Array.isArray(SC.state && SC.state.songs)
-      ? SC.state.songs.filter(s => s && s.repertoireType !== 'popular')
+      ? SC.state.songs.filter(s => s && (s.repertoireType === 'liturgica' || s.repertoireType === 'liturgical'))
       : [];
 
     const SLOT_DEFS = [
       {
         moment: 'Entrada',
-        match: m => m === 'Entrada' || m === 'Entrada / Acolhida' || m === 'Entrada / Vocacional' || m === 'Entrada / Missões' || m === 'Entrada / Advento' || m === 'Entrada / Natal' || m === 'Natal / Entrada' || m === 'Entrada / Final' || m === 'Entrada / Campanha da Fraternidade',
+        match: m => m === 'Entrada',
         whyDefault: 'Canto processional de abertura que congrega a assembleia para a celebração.'
       },
       {
         moment: 'Salmo',
-        match: m => m === 'Salmo' || m === 'Salmo / Meditação',
+        match: m => m === 'Salmo',
         whyDefault: 'Salmo Responsorial meditativo que responde à Palavra proclamada.'
       },
       {
         moment: 'Aclamação',
-        match: m => m === 'Aclamação' || m === 'Aclamação ao Evangelho' || m === 'Aclamação / Comunhão',
+        match: m => m === 'Aclamação ao Evangelho' || m === 'Aclamação',
         whyDefault: isLent
           ? 'Aclamação quaresmal ao Evangelho sem Aleluia, conforme determina a IGMR (n. 62).'
           : 'Aclamação festiva para acolher a proclamação do Santo Evangelho.'
       },
       {
         moment: 'Ofertório',
-        match: m => m === 'Ofertório' || m === 'Oferendas' || m === 'Ofertório / Comunhão',
+        match: m => m === 'Ofertório',
         whyDefault: 'Canto de preparação das oferendas (pão e vinho) levadas ao altar.'
       },
       {
         moment: 'Comunhão',
-        match: m => m === 'Comunhão' || m === 'Comunhão / Ação de Graças' || m === 'Comunhão / Semana Santa' || m === 'Comunhão / Lava-Pés' || m === 'Comunhão / Matrimônio' || m === 'Comunhão / Quaresma' || m === 'Acolhida / Comunhão' || m === 'Família / Comunhão' || m === 'Comunhão / Batismo' || m === 'Comunhão / Vocacional' || m === 'Comunhão / Emaús' || m === 'Vocacional / Comunhão' || m === 'Matrimônio / Comunhão' || m === 'Comunhão / Adoração' || m === 'Comunhão / Meditação',
+        match: m => m === 'Comunhão',
         whyDefault: 'Canto eucarístico que acompanha a procissão e partilha do Corpo e Sangue de Cristo.'
       },
       {
         moment: 'Final',
-        match: m => m === 'Final' || m === 'Final / Envio' || m === 'Final e Envio' || m === 'Final e Envio / Mariano' || m === 'Ação de Graças',
+        match: m => m === 'Final' || m === 'Ação de Graças',
         whyDefault: 'Canto de envio missionário que conclui a celebração com louvor.'
       }
     ];
